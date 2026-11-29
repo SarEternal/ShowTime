@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-28T21:52:08+00:00",
+"updated": "2026-11-29T03:10:28+00:00",
 "cinemas": {
 "jaroslaw": {
 "name": "Kino na Biegunach",
@@ -266,7 +266,7 @@
 "min": 158,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62211&typetran=0",
 "room": 1,
-"free": 160,
+"free": 163,
 "total": 164
 },
 {
@@ -1454,7 +1454,7 @@
 "min": 170,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61978&typetran=0",
 "room": 4,
-"free": 104,
+"free": 100,
 "total": 142
 },
 {
@@ -1514,7 +1514,7 @@
 "min": 175,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61984&typetran=0",
 "room": 2,
-"free": 127,
+"free": 123,
 "total": 142
 },
 {
@@ -1620,286 +1620,6 @@
 "city": "Rzeszów",
 "shows": [
 {
-"date": "2026-11-28",
-"time": "10:10",
-"title": "Igrzyska śmierci: Wschód słońca w dniu dożynek",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002525/98763"
-},
-{
-"date": "2026-11-28",
-"time": "12:45",
-"title": "Igrzyska śmierci: Wschód słońca w dniu dożynek",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002525/98987"
-},
-{
-"date": "2026-11-28",
-"time": "13:35",
-"title": "Igrzyska śmierci: Wschód słońca w dniu dożynek",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002525/98761"
-},
-{
-"date": "2026-11-28",
-"time": "16:10",
-"title": "Igrzyska śmierci: Wschód słońca w dniu dożynek",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002525/98989"
-},
-{
-"date": "2026-11-28",
-"time": "17:00",
-"title": "Igrzyska śmierci: Wschód słońca w dniu dożynek",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002525/98762"
-},
-{
-"date": "2026-11-28",
-"time": "18:50",
-"title": "Igrzyska śmierci: Wschód słońca w dniu dożynek",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002525/99021"
-},
-{
-"date": "2026-11-28",
-"time": "19:35",
-"title": "Igrzyska śmierci: Wschód słońca w dniu dożynek",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002525/98988"
-},
-{
-"date": "2026-11-28",
-"time": "20:25",
-"title": "Igrzyska śmierci: Wschód słońca w dniu dożynek",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002525/98764"
-},
-{
-"date": "2026-11-28",
-"time": "10:20",
-"title": "Hokus: Królestwo magii",
-"lang": "",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002827/98864"
-},
-{
-"date": "2026-11-28",
-"time": "11:00",
-"title": "Hokus: Królestwo magii",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002827/98137"
-},
-{
-"date": "2026-11-28",
-"time": "13:30",
-"title": "Hokus: Królestwo magii",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002827/98136"
-},
-{
-"date": "2026-11-28",
-"time": "15:10",
-"title": "Hokus: Królestwo magii",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002827/98865"
-},
-{
-"date": "2026-11-28",
-"time": "16:00",
-"title": "Hokus: Królestwo magii",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002827/98139"
-},
-{
-"date": "2026-11-28",
-"time": "18:30",
-"title": "Hokus: Królestwo magii",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002827/98832"
-},
-{
-"date": "2026-11-28",
-"time": "10:00",
-"title": "Ebenezer Scrooge. Opowieść wigilijna",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002885/98797"
-},
-{
-"date": "2026-11-28",
-"time": "12:40",
-"title": "Ebenezer Scrooge. Opowieść wigilijna",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002885/98799"
-},
-{
-"date": "2026-11-28",
-"time": "15:20",
-"title": "Ebenezer Scrooge. Opowieść wigilijna",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002885/98798"
-},
-{
-"date": "2026-11-28",
-"time": "18:05",
-"title": "Ebenezer Scrooge. Opowieść wigilijna",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002885/98796"
-},
-{
-"date": "2026-11-28",
-"time": "20:45",
-"title": "Ebenezer Scrooge. Opowieść wigilijna",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002885/98800"
-},
-{
-"date": "2026-11-28",
-"time": "10:20",
-"title": "Struś Pędziwiatr i zemsta Kojota",
-"lang": "",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002789/98898"
-},
-{
-"date": "2026-11-28",
-"time": "12:50",
-"title": "Struś Pędziwiatr i zemsta Kojota",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002789/98901"
-},
-{
-"date": "2026-11-28",
-"time": "15:20",
-"title": "Struś Pędziwiatr i zemsta Kojota",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002789/98902"
-},
-{
-"date": "2026-11-28",
-"time": "17:55",
-"title": "Struś Pędziwiatr i zemsta Kojota",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002789/98899"
-},
-{
-"date": "2026-11-28",
-"time": "10:05",
-"title": "Pikkuli i Świąteczny Renifer",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003001/98931"
-},
-{
-"date": "2026-11-28",
-"time": "11:10",
-"title": "Pikkuli i Świąteczny Renifer",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003001/99022"
-},
-{
-"date": "2026-11-28",
-"time": "13:10",
-"title": "Pikkuli i Świąteczny Renifer",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003001/99023"
-},
-{
-"date": "2026-11-28",
-"time": "17:45",
-"title": "Poznaj swojego teścia",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002739/98145"
-},
-{
-"date": "2026-11-28",
-"time": "20:15",
-"title": "Poznaj swojego teścia",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002739/98144"
-},
-{
-"date": "2026-11-28",
-"time": "12:00",
-"title": "Nasza rewolucja",
-"lang": "",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002790/98930"
-},
-{
-"date": "2026-11-28",
-"time": "21:00",
-"title": "Nasza rewolucja",
-"lang": "",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002790/98831"
-},
-{
-"date": "2026-11-28",
-"time": "14:50",
-"title": "Jestem Rocky",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002902/98929"
-},
-{
-"date": "2026-11-28",
-"time": "20:25",
-"title": "Jestem Rocky",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002902/98900"
-},
-{
-"date": "2026-11-28",
-"time": "17:05",
-"title": "Violetta Villas",
-"lang": "",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002735/98960"
-},
-{
-"date": "2026-11-28",
-"time": "20:10",
-"title": "Violetta Villas",
-"lang": "",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002735/98867"
-},
-{
-"date": "2026-11-28",
-"time": "15:00",
-"title": "Skrzypek na dachu",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003024/97475"
-},
-{
-"date": "2026-11-28",
-"time": "20:05",
-"title": "Zobaczysz wszystko",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002997/98961"
-},
-{
-"date": "2026-11-28",
-"time": "14:35",
-"title": "Kot Prot",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002309/98959"
-},
-{
-"date": "2026-11-28",
-"time": "17:35",
-"title": "Przepis na święta",
-"lang": "",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002839/98866"
-},
-{
-"date": "2026-11-28",
-"time": "11:05",
-"title": "Lalka",
-"lang": "",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002537/98962"
-},
-{
-"date": "2026-11-28",
-"time": "12:50",
-"title": "Asteriks i Obeliks: Królestwo Nubii",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002853/98863"
-},
-{
 "date": "2026-11-29",
 "time": "10:10",
 "title": "Igrzyska śmierci: Wschód słońca w dniu dożynek",
@@ -1985,13 +1705,6 @@
 },
 {
 "date": "2026-11-29",
-"time": "16:00",
-"title": "Hokus: Królestwo magii",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002827/98818"
-},
-{
-"date": "2026-11-29",
 "time": "17:30",
 "title": "Hokus: Królestwo magii",
 "lang": "DUB",
@@ -1999,7 +1712,7 @@
 },
 {
 "date": "2026-11-29",
-"time": "18:30",
+"time": "18:35",
 "title": "Hokus: Królestwo magii",
 "lang": "DUB",
 "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002827/98819"
@@ -2090,6 +1803,27 @@
 },
 {
 "date": "2026-11-29",
+"time": "15:45",
+"title": "Violetta Villas",
+"lang": "",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002735/99120"
+},
+{
+"date": "2026-11-29",
+"time": "17:05",
+"title": "Violetta Villas",
+"lang": "",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002735/98947"
+},
+{
+"date": "2026-11-29",
+"time": "20:20",
+"title": "Violetta Villas",
+"lang": "",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002735/98883"
+},
+{
+"date": "2026-11-29",
 "time": "17:45",
 "title": "Poznaj swojego teścia",
 "lang": "DUB",
@@ -2129,20 +1863,6 @@
 "title": "Lalka",
 "lang": "",
 "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002537/98849"
-},
-{
-"date": "2026-11-29",
-"time": "17:05",
-"title": "Violetta Villas",
-"lang": "",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002735/98947"
-},
-{
-"date": "2026-11-29",
-"time": "20:20",
-"title": "Violetta Villas",
-"lang": "",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002735/98883"
 },
 {
 "date": "2026-11-29",
@@ -3221,6 +2941,118 @@
 "title": "Spider-Man: Całkiem nowy dzień",
 "lang": "NAP",
 "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003066/98437"
+},
+{
+"date": "2026-12-05",
+"time": "10:00",
+"title": "Chmurka i Burza",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002869/99081"
+},
+{
+"date": "2026-12-05",
+"time": "11:25",
+"title": "Chmurka i Burza",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002869/99082"
+},
+{
+"date": "2026-12-05",
+"time": "12:50",
+"title": "Chmurka i Burza",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002869/99083"
+},
+{
+"date": "2026-12-05",
+"time": "14:25",
+"title": "Chmurka i Burza",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002869/99084"
+},
+{
+"date": "2026-12-05",
+"time": "16:00",
+"title": "Chmurka i Burza",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002869/99085"
+},
+{
+"date": "2026-12-05",
+"time": "10:30",
+"title": "Hokus: Królestwo magii",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002827/99093"
+},
+{
+"date": "2026-12-05",
+"time": "13:00",
+"title": "Hokus: Królestwo magii",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002827/99094"
+},
+{
+"date": "2026-12-05",
+"time": "15:30",
+"title": "Hokus: Królestwo magii",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002827/99095"
+},
+{
+"date": "2026-12-05",
+"time": "18:00",
+"title": "Hokus: Królestwo magii",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002827/99096"
+},
+{
+"date": "2026-12-05",
+"time": "11:45",
+"title": "Asteriks i Obeliks: Królestwo Nubii",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002853/99101"
+},
+{
+"date": "2026-12-05",
+"time": "14:00",
+"title": "Asteriks i Obeliks: Królestwo Nubii",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002853/99102"
+},
+{
+"date": "2026-12-05",
+"time": "16:15",
+"title": "Asteriks i Obeliks: Królestwo Nubii",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002853/99103"
+},
+{
+"date": "2026-12-05",
+"time": "18:30",
+"title": "Asteriks i Obeliks: Królestwo Nubii",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002853/99104"
+},
+{
+"date": "2026-12-05",
+"time": "17:20",
+"title": "Buddy",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003038/98427"
+},
+{
+"date": "2026-12-05",
+"time": "19:40",
+"title": "Buddy",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003038/98426"
+},
+{
+"date": "2026-12-05",
+"time": "17:35",
+"title": "Spider-Man: Całkiem nowy dzień",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003066/98430"
 }
 ]
 }
