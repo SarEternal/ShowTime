@@ -1,178 +1,10 @@
 {
-"updated": "2026-11-30T03:34:01+00:00",
+"updated": "2026-11-30T15:42:53+00:00",
 "cinemas": {
 "jaroslaw": {
 "name": "Kino na Biegunach",
 "city": "Jarosław",
 "shows": [
-{
-"id": "62232",
-"date": "2026-11-30",
-"time": "09:00",
-"title": "IGRZYSKA ŚMIERCI: WSCHÓD SŁOŃCA W DNIU DOŻYNEK",
-"lang": "DUB",
-"min": 158,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62232&typetran=0",
-"room": 1,
-"free": 126,
-"total": 164
-},
-{
-"id": "62241",
-"date": "2026-11-30",
-"time": "10:00",
-"title": "KOT PROT",
-"lang": "DUB",
-"min": 107,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62241&typetran=0",
-"room": 3,
-"free": 130,
-"total": 130
-},
-{
-"id": "62246",
-"date": "2026-11-30",
-"time": "10:00",
-"title": "EBENEZER SCROOGE. OPOWIEŚĆ WIGILIJNA",
-"lang": "DUB",
-"min": 116,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62246&typetran=0",
-"room": 4,
-"free": 142,
-"total": 142
-},
-{
-"id": "62236",
-"date": "2026-11-30",
-"time": "10:15",
-"title": "STRUŚ PĘDZIWIATR I ZEMSTA KOJOTA",
-"lang": "DUB",
-"min": 105,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62236&typetran=0",
-"room": 2,
-"free": 78,
-"total": 142
-},
-{
-"id": "62251",
-"date": "2026-11-30",
-"time": "10:15",
-"title": "HOKUS: KRÓLESTWO MAGII",
-"lang": "DUB",
-"min": 110,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62251&typetran=0",
-"room": 5,
-"free": 157,
-"total": 157
-},
-{
-"id": "62242",
-"date": "2026-11-30",
-"time": "12:30",
-"title": "POZNAJ SWOJEGO TEŚCIA",
-"lang": "DUB",
-"min": 106,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62242&typetran=0",
-"room": 3,
-"free": 130,
-"total": 130
-},
-{
-"id": "62247",
-"date": "2026-11-30",
-"time": "12:40",
-"title": "PIKKULI I ŚWIĄTECZNY RENIFER",
-"lang": "DUB",
-"min": 80,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62247&typetran=0",
-"room": 4,
-"free": 142,
-"total": 142
-},
-{
-"id": "62237",
-"date": "2026-11-30",
-"time": "12:45",
-"title": "STRUŚ PĘDZIWIATR I ZEMSTA KOJOTA",
-"lang": "DUB",
-"min": 105,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62237&typetran=0",
-"room": 2,
-"free": 142,
-"total": 142
-},
-{
-"id": "62252",
-"date": "2026-11-30",
-"time": "13:00",
-"title": "HOKUS: KRÓLESTWO MAGII",
-"lang": "DUB",
-"min": 110,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62252&typetran=0",
-"room": 5,
-"free": 157,
-"total": 157
-},
-{
-"id": "62233",
-"date": "2026-11-30",
-"time": "13:30",
-"title": "IGRZYSKA ŚMIERCI: WSCHÓD SŁOŃCA W DNIU DOŻYNEK",
-"lang": "DUB",
-"min": 158,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62233&typetran=0",
-"room": 1,
-"free": 163,
-"total": 164
-},
-{
-"id": "62248",
-"date": "2026-11-30",
-"time": "14:30",
-"title": "HOKUS: KRÓLESTWO MAGII",
-"lang": "DUB",
-"min": 110,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62248&typetran=0",
-"room": 4,
-"free": 142,
-"total": 142
-},
-{
-"id": "62243",
-"date": "2026-11-30",
-"time": "14:55",
-"title": "KOT PROT",
-"lang": "DUB",
-"min": 107,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62243&typetran=0",
-"room": 3,
-"free": 130,
-"total": 130
-},
-{
-"id": "62238",
-"date": "2026-11-30",
-"time": "15:00",
-"title": "EBENEZER SCROOGE. OPOWIEŚĆ WIGILIJNA",
-"lang": "DUB",
-"min": 116,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62238&typetran=0",
-"room": 2,
-"free": 140,
-"total": 142
-},
-{
-"id": "62253",
-"date": "2026-11-30",
-"time": "16:15",
-"title": "HOKUS: KRÓLESTWO MAGII",
-"lang": "DUB",
-"min": 110,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62253&typetran=0",
-"room": 5,
-"free": 149,
-"total": 157
-},
 {
 "id": "62234",
 "date": "2026-11-30",
@@ -182,7 +14,7 @@
 "min": 158,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62234&typetran=0",
 "room": 1,
-"free": 163,
+"free": 158,
 "total": 164
 },
 {
@@ -194,7 +26,7 @@
 "min": 135,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62249&typetran=0",
 "room": 4,
-"free": 138,
+"free": 129,
 "total": 142
 },
 {
@@ -254,7 +86,7 @@
 "min": 135,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62250&typetran=0",
 "room": 4,
-"free": 142,
+"free": 130,
 "total": 142
 },
 {
@@ -266,7 +98,7 @@
 "min": 158,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62235&typetran=0",
 "room": 1,
-"free": 161,
+"free": 163,
 "total": 164
 },
 {
@@ -290,7 +122,7 @@
 "min": 110,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62255&typetran=0",
 "room": 5,
-"free": 157,
+"free": 153,
 "total": 157
 },
 {
@@ -602,7 +434,7 @@
 "min": 116,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62294&typetran=0",
 "room": 4,
-"free": 51,
+"free": 73,
 "total": 142
 },
 {
@@ -614,7 +446,7 @@
 "min": 158,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62280&typetran=0",
 "room": 1,
-"free": 163,
+"free": 132,
 "total": 164
 },
 {
@@ -770,7 +602,7 @@
 "min": 135,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62297&typetran=0",
 "room": 4,
-"free": 134,
+"free": 127,
 "total": 142
 },
 {
@@ -902,7 +734,7 @@
 "min": 105,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62308&typetran=0",
 "room": 2,
-"free": 118,
+"free": 98,
 "total": 142
 },
 {
@@ -1166,7 +998,7 @@
 "min": 170,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61978&typetran=0",
 "room": 4,
-"free": 94,
+"free": 91,
 "total": 142
 },
 {
@@ -1214,7 +1046,7 @@
 "min": 175,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61983&typetran=0",
 "room": 2,
-"free": 142,
+"free": 135,
 "total": 142
 },
 {
@@ -1480,6 +1312,13 @@
 },
 {
 "date": "2026-11-30",
+"time": "11:25",
+"title": "Pikkuli i Świąteczny Renifer",
+"lang": "",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003001/99020"
+},
+{
+"date": "2026-11-30",
 "time": "13:15",
 "title": "Pikkuli i Świąteczny Renifer",
 "lang": "DUB",
@@ -1503,7 +1342,7 @@
 "date": "2026-11-30",
 "time": "10:15",
 "title": "Kot Prot",
-"lang": "DUB",
+"lang": "",
 "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002309/98984"
 },
 {
@@ -1994,7 +1833,7 @@
 "time": "11:50",
 "title": "Pikkuli i Świąteczny Renifer",
 "lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003001/98998"
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003001/99122"
 },
 {
 "date": "2026-12-02",
@@ -2002,20 +1841,6 @@
 "title": "Pikkuli i Świąteczny Renifer",
 "lang": "DUB",
 "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003001/98996"
-},
-{
-"date": "2026-12-02",
-"time": "10:00",
-"title": "Niesamowite przygody skarpetek 4: Do roboty!",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002905/98997"
-},
-{
-"date": "2026-12-02",
-"time": "11:40",
-"title": "Niesamowite przygody skarpetek 4: Do roboty!",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002905/99061"
 },
 {
 "date": "2026-12-02",
@@ -2205,6 +2030,13 @@
 "title": "Igrzyska śmierci: Wschód słońca w dniu dożynek",
 "lang": "NAP",
 "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002525/98739"
+},
+{
+"date": "2026-12-03",
+"time": "10:35",
+"title": "Struś Pędziwiatr i zemsta Kojota",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002789/98936"
 },
 {
 "date": "2026-12-03",
