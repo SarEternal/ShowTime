@@ -1,250 +1,10 @@
 {
-"updated": "2026-12-05T10:57:31+00:00",
+"updated": "2026-12-05T20:45:03+00:00",
 "cinemas": {
 "jaroslaw": {
 "name": "Kino na Biegunach",
 "city": "Jarosław",
 "shows": [
-{
-"id": "62370",
-"date": "2026-12-05",
-"time": "12:15",
-"title": "HOKUS: KRÓLESTWO MAGII",
-"lang": "DUB",
-"min": 110,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62370&typetran=0",
-"room": 4,
-"free": 142,
-"total": 142
-},
-{
-"id": "62360",
-"date": "2026-12-05",
-"time": "12:30",
-"title": "ASTERIKS I OBELIKS: KRÓLESTWO NUBII",
-"lang": "DUB",
-"min": 87,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62360&typetran=0",
-"room": 2,
-"free": 136,
-"total": 142
-},
-{
-"id": "62365",
-"date": "2026-12-05",
-"time": "12:30",
-"title": "PIKKULI I ŚWIĄTECZNY RENIFER",
-"lang": "DUB",
-"min": 80,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62365&typetran=0",
-"room": 3,
-"free": 118,
-"total": 130
-},
-{
-"id": "62355",
-"date": "2026-12-05",
-"time": "12:45",
-"title": "NARODZENIE KRÓLA. ZERO A.D. 2D LEKTOR",
-"lang": "DUB",
-"min": 115,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62355&typetran=0",
-"room": 1,
-"free": 163,
-"total": 164
-},
-{
-"id": "62375",
-"date": "2026-12-05",
-"time": "13:20",
-"title": "HOKUS: KRÓLESTWO MAGII",
-"lang": "DUB",
-"min": 110,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62375&typetran=0",
-"room": 5,
-"free": 157,
-"total": 157
-},
-{
-"id": "62371",
-"date": "2026-12-05",
-"time": "14:40",
-"title": "HOKUS: KRÓLESTWO MAGII",
-"lang": "DUB",
-"min": 110,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62371&typetran=0",
-"room": 4,
-"free": 133,
-"total": 142
-},
-{
-"id": "62366",
-"date": "2026-12-05",
-"time": "14:45",
-"title": "EBENEZER SCROOGE. OPOWIEŚĆ WIGILIJNA",
-"lang": "DUB",
-"min": 116,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62366&typetran=0",
-"room": 3,
-"free": 123,
-"total": 130
-},
-{
-"id": "62356",
-"date": "2026-12-05",
-"time": "15:25",
-"title": "CHMURKA I BURZA",
-"lang": "DUB",
-"min": 50,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62356&typetran=0",
-"room": 1,
-"free": 163,
-"total": 164
-},
-{
-"id": "62376",
-"date": "2026-12-05",
-"time": "15:40",
-"title": "HOKUS: KRÓLESTWO MAGII",
-"lang": "DUB",
-"min": 110,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62376&typetran=0",
-"room": 5,
-"free": 157,
-"total": 157
-},
-{
-"id": "62361",
-"date": "2026-12-05",
-"time": "15:50",
-"title": "ASTERIKS I OBELIKS: KRÓLESTWO NUBII",
-"lang": "DUB",
-"min": 87,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62361&typetran=0",
-"room": 2,
-"free": 139,
-"total": 142
-},
-{
-"id": "62357",
-"date": "2026-12-05",
-"time": "16:45",
-"title": "IGRZYSKA ŚMIERCI: WSCHÓD SŁOŃCA W DNIU DOŻYNEK",
-"lang": "NAP",
-"min": 158,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62357&typetran=0",
-"room": 1,
-"free": 163,
-"total": 164
-},
-{
-"id": "62372",
-"date": "2026-12-05",
-"time": "17:00",
-"title": "VIOLETTA VILLAS",
-"lang": "ORYG",
-"min": 135,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62372&typetran=0",
-"room": 4,
-"free": 136,
-"total": 142
-},
-{
-"id": "62367",
-"date": "2026-12-05",
-"time": "17:15",
-"title": "POZNAJ SWOJEGO TEŚCIA",
-"lang": "DUB",
-"min": 106,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62367&typetran=0",
-"room": 3,
-"free": 126,
-"total": 130
-},
-{
-"id": "62362",
-"date": "2026-12-05",
-"time": "17:50",
-"title": "NARODZENIE KRÓLA. ZERO A.D. 2D LEKTOR",
-"lang": "DUB",
-"min": 115,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62362&typetran=0",
-"room": 2,
-"free": 132,
-"total": 142
-},
-{
-"id": "62377",
-"date": "2026-12-05",
-"time": "18:00",
-"title": "HOKUS: KRÓLESTWO MAGII",
-"lang": "DUB",
-"min": 110,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62377&typetran=0",
-"room": 5,
-"free": 157,
-"total": 157
-},
-{
-"id": "62368",
-"date": "2026-12-05",
-"time": "19:40",
-"title": "POZNAJ SWOJEGO TEŚCIA",
-"lang": "NAP",
-"min": 106,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62368&typetran=0",
-"room": 3,
-"free": 120,
-"total": 130
-},
-{
-"id": "62373",
-"date": "2026-12-05",
-"time": "19:45",
-"title": "VIOLETTA VILLAS",
-"lang": "ORYG",
-"min": 135,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62373&typetran=0",
-"room": 4,
-"free": 138,
-"total": 142
-},
-{
-"id": "62358",
-"date": "2026-12-05",
-"time": "20:00",
-"title": "IGRZYSKA ŚMIERCI: WSCHÓD SŁOŃCA W DNIU DOŻYNEK",
-"lang": "NAP",
-"min": 158,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62358&typetran=0",
-"room": 1,
-"free": 163,
-"total": 164
-},
-{
-"id": "62363",
-"date": "2026-12-05",
-"time": "20:15",
-"title": "NARODZENIE KRÓLA. ZERO A.D.",
-"lang": "NAP",
-"min": 115,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62363&typetran=0",
-"room": 2,
-"free": 142,
-"total": 142
-},
-{
-"id": "62378",
-"date": "2026-12-05",
-"time": "20:20",
-"title": "EBENEZER SCROOGE. OPOWIEŚĆ WIGILIJNA",
-"lang": "NAP",
-"min": 116,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62378&typetran=0",
-"room": 5,
-"free": 157,
-"total": 157
-},
 {
 "id": "62379",
 "date": "2026-12-06",
@@ -338,7 +98,7 @@
 "min": 80,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62390&typetran=0",
 "room": 3,
-"free": 120,
+"free": 115,
 "total": 130
 },
 {
@@ -374,7 +134,7 @@
 "min": 110,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62396&typetran=0",
 "room": 4,
-"free": 142,
+"free": 140,
 "total": 142
 },
 {
@@ -386,7 +146,7 @@
 "min": 116,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62391&typetran=0",
 "room": 3,
-"free": 130,
+"free": 128,
 "total": 130
 },
 {
@@ -422,7 +182,7 @@
 "min": 87,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62386&typetran=0",
 "room": 2,
-"free": 135,
+"free": 119,
 "total": 142
 },
 {
@@ -446,7 +206,7 @@
 "min": 135,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62397&typetran=0",
 "room": 4,
-"free": 138,
+"free": 125,
 "total": 142
 },
 {
@@ -458,7 +218,7 @@
 "min": 106,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62392&typetran=0",
 "room": 3,
-"free": 128,
+"free": 117,
 "total": 130
 },
 {
@@ -470,7 +230,7 @@
 "min": 115,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62387&typetran=0",
 "room": 2,
-"free": 142,
+"free": 135,
 "total": 142
 },
 {
@@ -1406,7 +1166,7 @@
 "min": 115,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62461&typetran=0",
 "room": 2,
-"free": 142,
+"free": 141,
 "total": 142
 },
 {
@@ -1742,7 +1502,7 @@
 "min": 175,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61980&typetran=0",
 "room": 2,
-"free": 131,
+"free": 127,
 "total": 142
 },
 {
@@ -1790,7 +1550,7 @@
 "min": 175,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61984&typetran=0",
 "room": 2,
-"free": 113,
+"free": 109,
 "total": 142
 },
 {
@@ -1826,7 +1586,7 @@
 "min": 175,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61987&typetran=0",
 "room": 2,
-"free": 91,
+"free": 82,
 "total": 142
 },
 {
@@ -1838,7 +1598,7 @@
 "min": 471,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62502&typetran=0",
 "room": 5,
-"free": 148,
+"free": 141,
 "total": 157
 },
 {
@@ -1850,7 +1610,7 @@
 "min": 175,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61988&typetran=0",
 "room": 1,
-"free": 97,
+"free": 95,
 "total": 164
 },
 {
@@ -1886,7 +1646,7 @@
 "min": 175,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61990&typetran=0",
 "room": 1,
-"free": 151,
+"free": 150,
 "total": 164
 },
 {
