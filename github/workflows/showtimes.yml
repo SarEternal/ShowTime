@@ -1,6 +1,7 @@
-# put this file at .github/workflows/showtimes.yml
 name: showtimes
 on:
+  push:
+    paths: ['scrape.py', '.github/workflows/showtimes.yml']
   schedule: [{cron: '17 */2 * * *'}]
   workflow_dispatch:
 permissions: {contents: write}
