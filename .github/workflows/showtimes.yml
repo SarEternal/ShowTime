@@ -1,10 +1,10 @@
+# put this file at .github/workflows/showtimes.yml
 name: showtimes
 on:
-  push:
-    paths: ['scrape.py', '.github/workflows/showtimes.yml']
   schedule: [{cron: '17 */2 * * *'}]
   workflow_dispatch:
 permissions: {contents: write}
+concurrency: {group: showtimes, cancel-in-progress: false}
 jobs:
   scrape:
     runs-on: ubuntu-latest
@@ -18,4 +18,9 @@ jobs:
           git config user.name showtimes-bot
           git config user.email bot@users.noreply.github.com
           git add showtimes.json helios-probe.txt
-          git diff --cached --quiet || (git commit -m "Update showtimes" && git push)
+          git diff --cached --quiet || git commit -m "Update showtimes"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push && exit 0
+            sleep 5
+          done
+          exit 1
