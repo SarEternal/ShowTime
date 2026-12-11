@@ -1,71 +1,11 @@
 {
-"updated": "2026-12-11T17:18:09+00:00",
+"updated": "2026-12-11T20:09:08+00:00",
 "cinemas": {
 "jaroslaw": {
 "name": "Kino na Biegunach",
 "short": "Biegunach",
 "city": "Jarosław",
 "shows": [
-{
-"id": "62506",
-"date": "2026-12-11",
-"time": "19:45",
-"title": "IGRZYSKA ŚMIERCI: WSCHÓD SŁOŃCA W DNIU DOŻYNEK",
-"lang": "NAP",
-"min": 158,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62506&typetran=0",
-"room": 1,
-"free": 155,
-"total": 164
-},
-{
-"id": "62511",
-"date": "2026-12-11",
-"time": "19:45",
-"title": "VIOLETTA VILLAS",
-"lang": "ORYG",
-"min": 135,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62511&typetran=0",
-"room": 2,
-"free": 140,
-"total": 142
-},
-{
-"id": "62516",
-"date": "2026-12-11",
-"time": "19:55",
-"title": "NARODZENIE KRÓLA. ZERO A.D.",
-"lang": "NAP",
-"min": 115,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62516&typetran=0",
-"room": 3,
-"free": 130,
-"total": 130
-},
-{
-"id": "62520",
-"date": "2026-12-11",
-"time": "20:15",
-"title": "POZNAJ SWOJEGO TEŚCIA",
-"lang": "NAP",
-"min": 106,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62520&typetran=0",
-"room": 4,
-"free": 142,
-"total": 142
-},
-{
-"id": "62525",
-"date": "2026-12-11",
-"time": "20:15",
-"title": "DIUNA: CZĘŚĆ DRUGA",
-"lang": "NAP",
-"min": 166,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62525&typetran=0",
-"room": 5,
-"free": 153,
-"total": 157
-},
 {
 "id": "62526",
 "date": "2026-12-12",
@@ -74,6 +14,7 @@
 "lang": "DUB",
 "min": 158,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62526&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22018&mode=thumb",
 "room": 1,
 "free": 163,
 "total": 164
@@ -86,6 +27,7 @@
 "lang": "DUB",
 "min": 110,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62530&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22022&mode=thumb",
 "room": 2,
 "free": 142,
 "total": 142
@@ -98,6 +40,7 @@
 "lang": "DUB",
 "min": 50,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62545&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22031&mode=thumb",
 "room": 5,
 "free": 157,
 "total": 157
@@ -110,6 +53,7 @@
 "lang": "DUB",
 "min": 87,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62535&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
 "room": 3,
 "free": 130,
 "total": 130
@@ -122,6 +66,7 @@
 "lang": "DUB",
 "min": 116,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62540&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22013&mode=thumb",
 "room": 4,
 "free": 142,
 "total": 142
@@ -134,6 +79,7 @@
 "lang": "DUB",
 "min": 110,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62531&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22022&mode=thumb",
 "room": 2,
 "free": 142,
 "total": 142
@@ -146,6 +92,7 @@
 "lang": "ORYG",
 "min": 135,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62546&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22025&mode=thumb",
 "room": 5,
 "free": 157,
 "total": 157
@@ -158,6 +105,7 @@
 "lang": "DUB",
 "min": 105,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62541&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22020&mode=thumb",
 "room": 4,
 "free": 142,
 "total": 142
@@ -170,8 +118,9 @@
 "lang": "DUB",
 "min": 87,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62536&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
 "room": 3,
-"free": 128,
+"free": 125,
 "total": 130
 },
 {
@@ -182,6 +131,7 @@
 "lang": "DUB",
 "min": 115,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62527&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22028&mode=thumb",
 "room": 1,
 "free": 163,
 "total": 164
@@ -194,6 +144,7 @@
 "lang": "DUB",
 "min": 110,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62532&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22022&mode=thumb",
 "room": 2,
 "free": 138,
 "total": 142
@@ -206,6 +157,7 @@
 "lang": "DUB",
 "min": 105,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62542&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22020&mode=thumb",
 "room": 4,
 "free": 142,
 "total": 142
@@ -218,6 +170,7 @@
 "lang": "DUB",
 "min": 87,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62537&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
 "room": 3,
 "free": 130,
 "total": 130
@@ -230,6 +183,7 @@
 "lang": "DUB",
 "min": 50,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62547&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22031&mode=thumb",
 "room": 5,
 "free": 157,
 "total": 157
@@ -242,6 +196,7 @@
 "lang": "DUB",
 "min": 158,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62528&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22018&mode=thumb",
 "room": 1,
 "free": 163,
 "total": 164
@@ -254,6 +209,7 @@
 "lang": "NAP",
 "min": 166,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62548&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=21518&mode=thumb",
 "room": 5,
 "free": 157,
 "total": 157
@@ -266,6 +222,7 @@
 "lang": "DUB",
 "min": 110,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62533&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22022&mode=thumb",
 "room": 2,
 "free": 142,
 "total": 142
@@ -278,6 +235,7 @@
 "lang": "DUB",
 "min": 115,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62538&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22028&mode=thumb",
 "room": 3,
 "free": 130,
 "total": 130
@@ -290,8 +248,9 @@
 "lang": "DUB",
 "min": 116,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62543&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22013&mode=thumb",
 "room": 4,
-"free": 138,
+"free": 136,
 "total": 142
 },
 {
@@ -302,6 +261,7 @@
 "lang": "NAP",
 "min": 158,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62529&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22019&mode=thumb",
 "room": 1,
 "free": 163,
 "total": 164
@@ -314,6 +274,7 @@
 "lang": "ORYG",
 "min": 135,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62534&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22025&mode=thumb",
 "room": 2,
 "free": 142,
 "total": 142
@@ -326,6 +287,7 @@
 "lang": "NAP",
 "min": 115,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62539&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22029&mode=thumb",
 "room": 3,
 "free": 130,
 "total": 130
@@ -338,6 +300,7 @@
 "lang": "NAP",
 "min": 106,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62544&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22023&mode=thumb",
 "room": 4,
 "free": 142,
 "total": 142
@@ -350,6 +313,7 @@
 "lang": "NAP",
 "min": 155,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62549&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=21057&mode=thumb",
 "room": 5,
 "free": 157,
 "total": 157
@@ -362,6 +326,7 @@
 "lang": "DUB",
 "min": 158,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62550&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22018&mode=thumb",
 "room": 1,
 "free": 163,
 "total": 164
@@ -374,6 +339,7 @@
 "lang": "DUB",
 "min": 110,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62554&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22022&mode=thumb",
 "room": 2,
 "free": 142,
 "total": 142
@@ -386,6 +352,7 @@
 "lang": "DUB",
 "min": 50,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62567&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22031&mode=thumb",
 "room": 5,
 "free": 157,
 "total": 157
@@ -398,6 +365,7 @@
 "lang": "DUB",
 "min": 87,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62559&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
 "room": 3,
 "free": 130,
 "total": 130
@@ -410,6 +378,7 @@
 "lang": "DUB",
 "min": 116,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62564&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22013&mode=thumb",
 "room": 4,
 "free": 142,
 "total": 142
@@ -422,6 +391,7 @@
 "lang": "DUB",
 "min": 110,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62555&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22022&mode=thumb",
 "room": 2,
 "free": 142,
 "total": 142
@@ -434,6 +404,7 @@
 "lang": "DUB",
 "min": 105,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62565&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22020&mode=thumb",
 "room": 4,
 "free": 142,
 "total": 142
@@ -446,6 +417,7 @@
 "lang": "ORYG",
 "min": 135,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62568&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22025&mode=thumb",
 "room": 5,
 "free": 157,
 "total": 157
@@ -458,6 +430,7 @@
 "lang": "DUB",
 "min": 87,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62560&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
 "room": 3,
 "free": 130,
 "total": 130
@@ -470,6 +443,7 @@
 "lang": "DUB",
 "min": 115,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62551&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22028&mode=thumb",
 "room": 1,
 "free": 163,
 "total": 164
@@ -482,6 +456,7 @@
 "lang": "DUB",
 "min": 110,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62556&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22022&mode=thumb",
 "room": 2,
 "free": 142,
 "total": 142
@@ -494,6 +469,7 @@
 "lang": "NAP",
 "min": 170,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61978&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22014&mode=thumb",
 "room": 4,
 "free": 46,
 "total": 142
@@ -506,6 +482,7 @@
 "lang": "DUB",
 "min": 87,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62561&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
 "room": 3,
 "free": 130,
 "total": 130
@@ -518,6 +495,7 @@
 "lang": "DUB",
 "min": 50,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62569&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22031&mode=thumb",
 "room": 5,
 "free": 157,
 "total": 157
@@ -530,6 +508,7 @@
 "lang": "DUB",
 "min": 116,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62552&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22013&mode=thumb",
 "room": 1,
 "free": 163,
 "total": 164
@@ -542,6 +521,7 @@
 "lang": "NAP",
 "min": 155,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62570&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=21057&mode=thumb",
 "room": 5,
 "free": 157,
 "total": 157
@@ -554,6 +534,7 @@
 "lang": "DUB",
 "min": 110,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62557&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22022&mode=thumb",
 "room": 2,
 "free": 142,
 "total": 142
@@ -566,6 +547,7 @@
 "lang": "DUB",
 "min": 115,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62562&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22028&mode=thumb",
 "room": 3,
 "free": 130,
 "total": 130
@@ -578,6 +560,7 @@
 "lang": "NAP",
 "min": 158,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62553&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22019&mode=thumb",
 "room": 1,
 "free": 163,
 "total": 164
@@ -590,6 +573,7 @@
 "lang": "ORYG",
 "min": 135,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62558&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22025&mode=thumb",
 "room": 2,
 "free": 140,
 "total": 142
@@ -602,6 +586,7 @@
 "lang": "NAP",
 "min": 115,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62563&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22029&mode=thumb",
 "room": 3,
 "free": 128,
 "total": 130
@@ -614,6 +599,7 @@
 "lang": "NAP",
 "min": 106,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62566&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22023&mode=thumb",
 "room": 4,
 "free": 142,
 "total": 142
@@ -626,6 +612,7 @@
 "lang": "NAP",
 "min": 166,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62571&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=21518&mode=thumb",
 "room": 5,
 "free": 155,
 "total": 157
@@ -638,6 +625,7 @@
 "lang": "DUB",
 "min": 116,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62591&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22013&mode=thumb",
 "room": 5,
 "free": 56,
 "total": 157
@@ -650,6 +638,7 @@
 "lang": "DUB",
 "min": 110,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62576&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22022&mode=thumb",
 "room": 2,
 "free": 54,
 "total": 142
@@ -662,6 +651,7 @@
 "lang": "DUB",
 "min": 158,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62572&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22018&mode=thumb",
 "room": 1,
 "free": 163,
 "total": 164
@@ -674,6 +664,7 @@
 "lang": "DUB",
 "min": 50,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62586&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22031&mode=thumb",
 "room": 4,
 "free": 142,
 "total": 142
@@ -686,6 +677,7 @@
 "lang": "DUB",
 "min": 87,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62581&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
 "room": 3,
 "free": 130,
 "total": 130
@@ -698,6 +690,7 @@
 "lang": "DUB",
 "min": 110,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62577&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22022&mode=thumb",
 "room": 2,
 "free": 142,
 "total": 142
@@ -710,6 +703,7 @@
 "lang": "ORYG",
 "min": 135,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62592&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22025&mode=thumb",
 "room": 5,
 "free": 157,
 "total": 157
@@ -722,6 +716,7 @@
 "lang": "DUB",
 "min": 105,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62587&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22020&mode=thumb",
 "room": 4,
 "free": 142,
 "total": 142
@@ -734,6 +729,7 @@
 "lang": "DUB",
 "min": 87,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62582&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
 "room": 3,
 "free": 130,
 "total": 130
@@ -746,6 +742,7 @@
 "lang": "DUB",
 "min": 115,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62573&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22028&mode=thumb",
 "room": 1,
 "free": 163,
 "total": 164
@@ -758,6 +755,7 @@
 "lang": "DUB",
 "min": 110,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62578&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22022&mode=thumb",
 "room": 2,
 "free": 142,
 "total": 142
@@ -770,6 +768,7 @@
 "lang": "DUB",
 "min": 105,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62588&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22020&mode=thumb",
 "room": 4,
 "free": 142,
 "total": 142
@@ -782,6 +781,7 @@
 "lang": "DUB",
 "min": 87,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62583&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
 "room": 3,
 "free": 130,
 "total": 130
@@ -794,6 +794,7 @@
 "lang": "DUB",
 "min": 50,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62593&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22031&mode=thumb",
 "room": 5,
 "free": 157,
 "total": 157
@@ -806,6 +807,7 @@
 "lang": "DUB",
 "min": 158,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62574&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22018&mode=thumb",
 "room": 1,
 "free": 163,
 "total": 164
@@ -818,6 +820,7 @@
 "lang": "NAP",
 "min": 106,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62594&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22023&mode=thumb",
 "room": 5,
 "free": 157,
 "total": 157
@@ -830,6 +833,7 @@
 "lang": "DUB",
 "min": 110,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62579&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22022&mode=thumb",
 "room": 2,
 "free": 142,
 "total": 142
@@ -842,6 +846,7 @@
 "lang": "DUB",
 "min": 115,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62584&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22028&mode=thumb",
 "room": 3,
 "free": 130,
 "total": 130
@@ -854,6 +859,7 @@
 "lang": "DUB",
 "min": 116,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62589&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22013&mode=thumb",
 "room": 4,
 "free": 142,
 "total": 142
@@ -866,6 +872,7 @@
 "lang": "NAP",
 "min": 158,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62575&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22019&mode=thumb",
 "room": 1,
 "free": 163,
 "total": 164
@@ -878,6 +885,7 @@
 "lang": "ORYG",
 "min": 135,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62580&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22025&mode=thumb",
 "room": 2,
 "free": 142,
 "total": 142
@@ -890,6 +898,7 @@
 "lang": "NAP",
 "min": 115,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62585&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22029&mode=thumb",
 "room": 3,
 "free": 130,
 "total": 130
@@ -902,6 +911,7 @@
 "lang": "DUB",
 "min": 116,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62590&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22013&mode=thumb",
 "room": 4,
 "free": 142,
 "total": 142
@@ -914,6 +924,7 @@
 "lang": "NAP",
 "min": 106,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62595&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22023&mode=thumb",
 "room": 5,
 "free": 157,
 "total": 157
@@ -926,6 +937,7 @@
 "lang": "DUB",
 "min": 116,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62615&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22013&mode=thumb",
 "room": 5,
 "free": 21,
 "total": 157
@@ -938,6 +950,7 @@
 "lang": "DUB",
 "min": 158,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62596&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22018&mode=thumb",
 "room": 1,
 "free": 163,
 "total": 164
@@ -950,6 +963,7 @@
 "lang": "DUB",
 "min": 110,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62600&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22022&mode=thumb",
 "room": 2,
 "free": 142,
 "total": 142
@@ -962,6 +976,7 @@
 "lang": "DUB",
 "min": 50,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62610&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22031&mode=thumb",
 "room": 4,
 "free": 142,
 "total": 142
@@ -974,6 +989,7 @@
 "lang": "DUB",
 "min": 87,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62605&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
 "room": 3,
 "free": 62,
 "total": 130
@@ -986,6 +1002,7 @@
 "lang": "DUB",
 "min": 110,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62601&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22022&mode=thumb",
 "room": 2,
 "free": 142,
 "total": 142
@@ -998,6 +1015,7 @@
 "lang": "ORYG",
 "min": 135,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62616&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22025&mode=thumb",
 "room": 5,
 "free": 157,
 "total": 157
@@ -1010,6 +1028,7 @@
 "lang": "DUB",
 "min": 105,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62611&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22020&mode=thumb",
 "room": 4,
 "free": 142,
 "total": 142
@@ -1022,6 +1041,7 @@
 "lang": "DUB",
 "min": 87,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62606&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
 "room": 3,
 "free": 130,
 "total": 130
@@ -1034,6 +1054,7 @@
 "lang": "DUB",
 "min": 115,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62597&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22028&mode=thumb",
 "room": 1,
 "free": 163,
 "total": 164
@@ -1046,6 +1067,7 @@
 "lang": "DUB",
 "min": 110,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62602&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22022&mode=thumb",
 "room": 2,
 "free": 142,
 "total": 142
@@ -1058,6 +1080,7 @@
 "lang": "DUB",
 "min": 105,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62612&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22020&mode=thumb",
 "room": 4,
 "free": 142,
 "total": 142
@@ -1070,6 +1093,7 @@
 "lang": "DUB",
 "min": 87,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62607&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22033&mode=thumb",
 "room": 3,
 "free": 130,
 "total": 130
@@ -1082,6 +1106,7 @@
 "lang": "DUB",
 "min": 50,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62617&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22031&mode=thumb",
 "room": 5,
 "free": 157,
 "total": 157
@@ -1094,6 +1119,7 @@
 "lang": "DUB",
 "min": 158,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62598&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22018&mode=thumb",
 "room": 1,
 "free": 163,
 "total": 164
@@ -1106,6 +1132,7 @@
 "lang": "NAP",
 "min": 106,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62618&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22023&mode=thumb",
 "room": 5,
 "free": 157,
 "total": 157
@@ -1118,6 +1145,7 @@
 "lang": "DUB",
 "min": 110,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62603&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22022&mode=thumb",
 "room": 2,
 "free": 142,
 "total": 142
@@ -1130,6 +1158,7 @@
 "lang": "DUB",
 "min": 115,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62608&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22028&mode=thumb",
 "room": 3,
 "free": 130,
 "total": 130
@@ -1142,6 +1171,7 @@
 "lang": "DUB",
 "min": 116,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62613&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22013&mode=thumb",
 "room": 4,
 "free": 142,
 "total": 142
@@ -1154,6 +1184,7 @@
 "lang": "NAP",
 "min": 158,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62599&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22019&mode=thumb",
 "room": 1,
 "free": 163,
 "total": 164
@@ -1166,6 +1197,7 @@
 "lang": "ORYG",
 "min": 135,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62604&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22025&mode=thumb",
 "room": 2,
 "free": 142,
 "total": 142
@@ -1178,6 +1210,7 @@
 "lang": "NAP",
 "min": 115,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62609&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22029&mode=thumb",
 "room": 3,
 "free": 130,
 "total": 130
@@ -1190,6 +1223,7 @@
 "lang": "DUB",
 "min": 116,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62614&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22013&mode=thumb",
 "room": 4,
 "free": 142,
 "total": 142
@@ -1202,6 +1236,7 @@
 "lang": "NAP",
 "min": 106,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62619&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22023&mode=thumb",
 "room": 5,
 "free": 157,
 "total": 157
@@ -1214,6 +1249,7 @@
 "lang": "DUB",
 "min": 175,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62625&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
 "room": 2,
 "free": 80,
 "total": 142
@@ -1226,6 +1262,7 @@
 "lang": "ORYG",
 "min": 135,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62620&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22034&mode=thumb",
 "room": 1,
 "free": 123,
 "total": 164
@@ -1238,6 +1275,7 @@
 "lang": "DUB",
 "min": 50,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62636&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22031&mode=thumb",
 "room": 5,
 "free": 157,
 "total": 157
@@ -1250,6 +1288,7 @@
 "lang": "DUB",
 "min": 87,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62626&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
 "room": 3,
 "free": 130,
 "total": 130
@@ -1262,6 +1301,7 @@
 "lang": "DUB",
 "min": 116,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62631&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22013&mode=thumb",
 "room": 4,
 "free": 31,
 "total": 142
@@ -1274,6 +1314,7 @@
 "lang": "DUB",
 "min": 50,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62637&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22031&mode=thumb",
 "room": 5,
 "free": 157,
 "total": 157
@@ -1286,6 +1327,7 @@
 "lang": "DUB",
 "min": 110,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62621&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22022&mode=thumb",
 "room": 1,
 "free": 163,
 "total": 164
@@ -1298,8 +1340,9 @@
 "lang": "DUB",
 "min": 175,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61980&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
 "room": 2,
-"free": 66,
+"free": 65,
 "total": 142
 },
 {
@@ -1310,6 +1353,7 @@
 "lang": "DUB",
 "min": 105,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62632&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22020&mode=thumb",
 "room": 4,
 "free": 142,
 "total": 142
@@ -1322,6 +1366,7 @@
 "lang": "DUB",
 "min": 87,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62627&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
 "room": 3,
 "free": 130,
 "total": 130
@@ -1334,6 +1379,7 @@
 "lang": "DUB",
 "min": 151,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62638&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22036&mode=thumb",
 "room": 5,
 "free": 157,
 "total": 157
@@ -1346,6 +1392,7 @@
 "lang": "DUB",
 "min": 110,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62622&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22022&mode=thumb",
 "room": 1,
 "free": 163,
 "total": 164
@@ -1358,6 +1405,7 @@
 "lang": "DUB",
 "min": 87,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62628&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
 "room": 3,
 "free": 130,
 "total": 130
@@ -1370,6 +1418,7 @@
 "lang": "DUB",
 "min": 50,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62633&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22031&mode=thumb",
 "room": 4,
 "free": 142,
 "total": 142
@@ -1382,6 +1431,7 @@
 "lang": "DUB",
 "min": 175,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61981&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
 "room": 2,
 "free": 49,
 "total": 142
@@ -1394,8 +1444,9 @@
 "lang": "DUB",
 "min": 151,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62639&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22036&mode=thumb",
 "room": 5,
-"free": 152,
+"free": 153,
 "total": 157
 },
 {
@@ -1406,6 +1457,7 @@
 "lang": "ORYG",
 "min": 135,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62623&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22025&mode=thumb",
 "room": 1,
 "free": 163,
 "total": 164
@@ -1418,6 +1470,7 @@
 "lang": "DUB",
 "min": 115,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62629&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22028&mode=thumb",
 "room": 3,
 "free": 130,
 "total": 130
@@ -1430,6 +1483,7 @@
 "lang": "DUB",
 "min": 116,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62634&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22013&mode=thumb",
 "room": 4,
 "free": 140,
 "total": 142
@@ -1442,6 +1496,7 @@
 "lang": "NAP",
 "min": 115,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62630&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22029&mode=thumb",
 "room": 3,
 "free": 130,
 "total": 130
@@ -1454,6 +1509,7 @@
 "lang": "NAP",
 "min": 175,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61982&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22017&mode=thumb",
 "room": 2,
 "free": 51,
 "total": 142
@@ -1466,6 +1522,7 @@
 "lang": "NAP",
 "min": 158,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62624&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22019&mode=thumb",
 "room": 1,
 "free": 163,
 "total": 164
@@ -1478,6 +1535,7 @@
 "lang": "NAP",
 "min": 106,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62635&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22023&mode=thumb",
 "room": 4,
 "free": 142,
 "total": 142
@@ -1490,6 +1548,7 @@
 "lang": "NAP",
 "min": 151,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62640&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22035&mode=thumb",
 "room": 5,
 "free": 140,
 "total": 157
@@ -1502,6 +1561,7 @@
 "lang": "DUB",
 "min": 158,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62641&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22018&mode=thumb",
 "room": 1,
 "free": 163,
 "total": 164
@@ -1514,6 +1574,7 @@
 "lang": "DUB",
 "min": 175,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62646&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
 "room": 2,
 "free": 142,
 "total": 142
@@ -1526,6 +1587,7 @@
 "lang": "DUB",
 "min": 87,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62647&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
 "room": 3,
 "free": 56,
 "total": 130
@@ -1538,6 +1600,7 @@
 "lang": "DUB",
 "min": 50,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62657&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22031&mode=thumb",
 "room": 5,
 "free": 157,
 "total": 157
@@ -1550,6 +1613,7 @@
 "lang": "DUB",
 "min": 116,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62652&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22013&mode=thumb",
 "room": 4,
 "free": 120,
 "total": 142
@@ -1562,6 +1626,7 @@
 "lang": "DUB",
 "min": 116,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62658&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22013&mode=thumb",
 "room": 5,
 "free": 36,
 "total": 157
@@ -1574,6 +1639,7 @@
 "lang": "DUB",
 "min": 110,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62642&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22022&mode=thumb",
 "room": 1,
 "free": 163,
 "total": 164
@@ -1586,6 +1652,7 @@
 "lang": "DUB",
 "min": 175,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61983&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
 "room": 2,
 "free": 128,
 "total": 142
@@ -1598,6 +1665,7 @@
 "lang": "DUB",
 "min": 105,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62653&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22020&mode=thumb",
 "room": 4,
 "free": 142,
 "total": 142
@@ -1610,6 +1678,7 @@
 "lang": "DUB",
 "min": 87,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62648&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
 "room": 3,
 "free": 130,
 "total": 130
@@ -1622,6 +1691,7 @@
 "lang": "DUB",
 "min": 151,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62659&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22036&mode=thumb",
 "room": 5,
 "free": 155,
 "total": 157
@@ -1634,6 +1704,7 @@
 "lang": "DUB",
 "min": 110,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62643&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22022&mode=thumb",
 "room": 1,
 "free": 163,
 "total": 164
@@ -1646,6 +1717,7 @@
 "lang": "DUB",
 "min": 87,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62649&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
 "room": 3,
 "free": 130,
 "total": 130
@@ -1658,6 +1730,7 @@
 "lang": "DUB",
 "min": 50,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62654&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22031&mode=thumb",
 "room": 4,
 "free": 142,
 "total": 142
@@ -1670,6 +1743,7 @@
 "lang": "DUB",
 "min": 175,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61984&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
 "room": 2,
 "free": 93,
 "total": 142
@@ -1682,6 +1756,7 @@
 "lang": "DUB",
 "min": 151,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62660&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22036&mode=thumb",
 "room": 5,
 "free": 151,
 "total": 157
@@ -1694,6 +1769,7 @@
 "lang": "ORYG",
 "min": 135,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62644&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22025&mode=thumb",
 "room": 1,
 "free": 163,
 "total": 164
@@ -1706,6 +1782,7 @@
 "lang": "DUB",
 "min": 115,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62650&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22028&mode=thumb",
 "room": 3,
 "free": 130,
 "total": 130
@@ -1718,6 +1795,7 @@
 "lang": "DUB",
 "min": 116,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62655&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22013&mode=thumb",
 "room": 4,
 "free": 142,
 "total": 142
@@ -1730,6 +1808,7 @@
 "lang": "NAP",
 "min": 115,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62651&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22029&mode=thumb",
 "room": 3,
 "free": 130,
 "total": 130
@@ -1742,6 +1821,7 @@
 "lang": "NAP",
 "min": 175,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61985&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22017&mode=thumb",
 "room": 2,
 "free": 81,
 "total": 142
@@ -1754,6 +1834,7 @@
 "lang": "NAP",
 "min": 158,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62645&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22019&mode=thumb",
 "room": 1,
 "free": 163,
 "total": 164
@@ -1766,6 +1847,7 @@
 "lang": "NAP",
 "min": 106,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62656&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22023&mode=thumb",
 "room": 4,
 "free": 142,
 "total": 142
@@ -1778,6 +1860,7 @@
 "lang": "NAP",
 "min": 151,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62661&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22035&mode=thumb",
 "room": 5,
 "free": 148,
 "total": 157
@@ -1790,8 +1873,9 @@
 "lang": "3D, DUB",
 "min": 175,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61986&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22016&mode=thumb",
 "room": 1,
-"free": 89,
+"free": 90,
 "total": 164
 },
 {
@@ -1802,6 +1886,7 @@
 "lang": "NAP",
 "min": 175,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61987&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22017&mode=thumb",
 "room": 2,
 "free": 65,
 "total": 142
@@ -1814,8 +1899,9 @@
 "lang": "NAP",
 "min": 471,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62502&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22032&mode=thumb",
 "room": 5,
-"free": 135,
+"free": 134,
 "total": 157
 },
 {
@@ -1826,6 +1912,7 @@
 "lang": "3D, DUB",
 "min": 175,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61988&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22016&mode=thumb",
 "room": 1,
 "free": 79,
 "total": 164
@@ -1838,6 +1925,7 @@
 "lang": "NAP",
 "min": 175,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61989&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22017&mode=thumb",
 "room": 2,
 "free": 87,
 "total": 142
@@ -1850,6 +1938,7 @@
 "lang": "NAP",
 "min": 170,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61979&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22014&mode=thumb",
 "room": 4,
 "free": 126,
 "total": 142
@@ -1862,8 +1951,9 @@
 "lang": "3D, DUB",
 "min": 175,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61990&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22016&mode=thumb",
 "room": 1,
-"free": 118,
+"free": 116,
 "total": 164
 },
 {
@@ -1874,6 +1964,7 @@
 "lang": "NAP",
 "min": 175,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61991&typetran=0",
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22017&mode=thumb",
 "room": 2,
 "free": 103,
 "total": 142
@@ -3706,42 +3797,6 @@
 "city": "Rzeszów",
 "shows": [
 {
-"id": "46273",
-"date": "2026-12-11",
-"time": "19:30",
-"title": "Holiday 20. rocznica",
-"lang": "NAP",
-"min": 138,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46273&typetran=0",
-"free": 41,
-"total": 44,
-"room": "Niebieska"
-},
-{
-"id": "46268",
-"date": "2026-12-11",
-"time": "20:00",
-"title": "Dzika noc 2",
-"lang": "NAP",
-"min": 110,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46268&typetran=0",
-"free": 42,
-"total": 44,
-"room": "Czerwona"
-},
-{
-"id": "46262",
-"date": "2026-12-11",
-"time": "20:15",
-"title": "Wiklinowy mąż",
-"lang": "NAP",
-"min": 105,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46262&typetran=0",
-"free": 518,
-"total": 518,
-"room": "Widowiskowa"
-},
-{
 "id": "46275",
 "date": "2026-12-12",
 "time": "10:00",
@@ -3749,6 +3804,7 @@
 "lang": "LEK",
 "min": 80,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46275&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2836&mode=thumb",
 "free": 518,
 "total": 518,
 "room": "Widowiskowa"
@@ -3761,6 +3817,7 @@
 "lang": "DUB",
 "min": 86,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46285&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2831&mode=thumb",
 "free": 34,
 "total": 44,
 "room": "Niebieska"
@@ -3773,6 +3830,7 @@
 "lang": "NAP",
 "min": 138,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46279&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2837&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Czerwona"
@@ -3785,7 +3843,8 @@
 "lang": "PL",
 "min": 162,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46276&typetran=0",
-"free": 462,
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2748&mode=thumb",
+"free": 457,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -3797,6 +3856,7 @@
 "lang": "NAP",
 "min": 110,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46286&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2833&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Niebieska"
@@ -3809,6 +3869,7 @@
 "lang": "LEK",
 "min": 80,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46280&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2836&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Czerwona"
@@ -3821,6 +3882,7 @@
 "lang": "DUB",
 "min": 50,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46287&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2832&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Niebieska"
@@ -3833,6 +3895,7 @@
 "lang": "DUB",
 "min": 86,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46277&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2831&mode=thumb",
 "free": 518,
 "total": 518,
 "room": "Widowiskowa"
@@ -3845,6 +3908,7 @@
 "lang": "DUB",
 "min": 50,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46288&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2832&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Niebieska"
@@ -3857,6 +3921,7 @@
 "lang": "LEK",
 "min": 80,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46281&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2836&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Czerwona"
@@ -3869,6 +3934,7 @@
 "lang": "NAP",
 "min": 132,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46289&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2841&mode=thumb",
 "free": 43,
 "total": 44,
 "room": "Niebieska"
@@ -3881,7 +3947,8 @@
 "lang": "LEK",
 "min": 115,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46282&typetran=0",
-"free": 29,
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2834&mode=thumb",
+"free": 27,
 "total": 44,
 "room": "Czerwona"
 },
@@ -3893,7 +3960,8 @@
 "lang": "NAP",
 "min": 144,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45997&typetran=0",
-"free": 491,
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2820&mode=thumb",
+"free": 490,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -3905,6 +3973,7 @@
 "lang": "NAP",
 "min": 138,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46290&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2837&mode=thumb",
 "free": 36,
 "total": 44,
 "room": "Niebieska"
@@ -3917,6 +3986,7 @@
 "lang": "NAP",
 "min": 110,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46283&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2833&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Czerwona"
@@ -3929,6 +3999,7 @@
 "lang": "NAP",
 "min": 105,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46278&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2838&mode=thumb",
 "free": 517,
 "total": 518,
 "room": "Widowiskowa"
@@ -3941,6 +4012,7 @@
 "lang": "DUB",
 "min": 86,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46291&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2831&mode=thumb",
 "free": 518,
 "total": 518,
 "room": "Widowiskowa"
@@ -3953,6 +4025,7 @@
 "lang": "DUB",
 "min": 109,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46300&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2799&mode=thumb",
 "free": 34,
 "total": 44,
 "room": "Niebieska"
@@ -3965,6 +4038,7 @@
 "lang": "NAP",
 "min": 138,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46295&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2837&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Czerwona"
@@ -3977,6 +4051,7 @@
 "lang": "NAP",
 "min": 105,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46292&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2838&mode=thumb",
 "free": 516,
 "total": 518,
 "room": "Widowiskowa"
@@ -3989,6 +4064,7 @@
 "lang": "DUB",
 "min": 86,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46301&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2831&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Niebieska"
@@ -4001,6 +4077,7 @@
 "lang": "LEK",
 "min": 115,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46293&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2834&mode=thumb",
 "free": 517,
 "total": 518,
 "room": "Widowiskowa"
@@ -4013,6 +4090,7 @@
 "lang": "LEK",
 "min": 80,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46296&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2836&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Czerwona"
@@ -4025,6 +4103,7 @@
 "lang": "DUB",
 "min": 50,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46302&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2832&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Niebieska"
@@ -4037,6 +4116,7 @@
 "lang": "LEK",
 "min": 80,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46297&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2836&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Czerwona"
@@ -4049,6 +4129,7 @@
 "lang": "NAP",
 "min": 170,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45254&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2772&mode=thumb",
 "free": 216,
 "total": 518,
 "room": "Widowiskowa"
@@ -4061,6 +4142,7 @@
 "lang": "NAP",
 "min": 110,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46303&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2833&mode=thumb",
 "free": 42,
 "total": 44,
 "room": "Niebieska"
@@ -4073,6 +4155,7 @@
 "lang": "NAP",
 "min": 132,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46298&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2841&mode=thumb",
 "free": 42,
 "total": 44,
 "room": "Czerwona"
@@ -4085,6 +4168,7 @@
 "lang": "NAP",
 "min": 138,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46304&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2837&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Niebieska"
@@ -4097,6 +4181,7 @@
 "lang": "NAP",
 "min": 110,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46299&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2833&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Czerwona"
@@ -4109,6 +4194,7 @@
 "lang": "NAP",
 "min": 105,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46294&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2838&mode=thumb",
 "free": 516,
 "total": 518,
 "room": "Widowiskowa"
@@ -4121,6 +4207,7 @@
 "lang": "LEK",
 "min": 80,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46305&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2836&mode=thumb",
 "free": 518,
 "total": 518,
 "room": "Widowiskowa"
@@ -4133,6 +4220,7 @@
 "lang": "DUB",
 "min": 109,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46310&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2799&mode=thumb",
 "free": 17,
 "total": 44,
 "room": "Czerwona"
@@ -4145,6 +4233,7 @@
 "lang": "PL",
 "min": 162,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46316&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2748&mode=thumb",
 "free": 10,
 "total": 44,
 "room": "Niebieska"
@@ -4157,6 +4246,7 @@
 "lang": "DUB",
 "min": 97,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46311&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2816&mode=thumb",
 "free": 19,
 "total": 44,
 "room": "Czerwona"
@@ -4169,6 +4259,7 @@
 "lang": "NAP",
 "min": 89,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46306&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2835&mode=thumb",
 "free": 518,
 "total": 518,
 "room": "Widowiskowa"
@@ -4181,6 +4272,7 @@
 "lang": "NAP",
 "min": 132,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46317&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2841&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Niebieska"
@@ -4193,6 +4285,7 @@
 "lang": "NAP",
 "min": 105,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46307&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2838&mode=thumb",
 "free": 518,
 "total": 518,
 "room": "Widowiskowa"
@@ -4205,6 +4298,7 @@
 "lang": "LEK",
 "min": 80,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46312&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2836&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Czerwona"
@@ -4217,6 +4311,7 @@
 "lang": "DUB",
 "min": 50,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46318&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2832&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Niebieska"
@@ -4229,6 +4324,7 @@
 "lang": "LEK",
 "min": 115,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46313&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2834&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Czerwona"
@@ -4241,6 +4337,7 @@
 "lang": "DUB",
 "min": 86,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46308&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2831&mode=thumb",
 "free": 518,
 "total": 518,
 "room": "Widowiskowa"
@@ -4253,6 +4350,7 @@
 "lang": "NAP",
 "min": 110,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46319&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2833&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Niebieska"
@@ -4265,7 +4363,8 @@
 "lang": "NAP",
 "min": 115,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46120&typetran=0",
-"free": 510,
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2827&mode=thumb",
+"free": 509,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -4277,6 +4376,7 @@
 "lang": "NAP",
 "min": 138,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46320&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2837&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Niebieska"
@@ -4289,6 +4389,7 @@
 "lang": "NAP",
 "min": 110,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46309&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2833&mode=thumb",
 "free": 518,
 "total": 518,
 "room": "Widowiskowa"
@@ -4301,6 +4402,7 @@
 "lang": "NAP",
 "min": 105,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46315&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2838&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Czerwona"
@@ -4313,6 +4415,7 @@
 "lang": "DUB",
 "min": 75,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46321&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2825&mode=thumb",
 "free": 518,
 "total": 518,
 "room": "Widowiskowa"
@@ -4325,6 +4428,7 @@
 "lang": "DUB",
 "min": 109,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46326&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2799&mode=thumb",
 "free": 27,
 "total": 44,
 "room": "Czerwona"
@@ -4337,6 +4441,7 @@
 "lang": "DUB",
 "min": 109,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46332&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2799&mode=thumb",
 "free": 27,
 "total": 44,
 "room": "Niebieska"
@@ -4349,6 +4454,7 @@
 "lang": "LEK",
 "min": 113,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46327&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2682&mode=thumb",
 "free": 12,
 "total": 44,
 "room": "Czerwona"
@@ -4361,6 +4467,7 @@
 "lang": "DUB",
 "min": 86,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46322&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2831&mode=thumb",
 "free": 518,
 "total": 518,
 "room": "Widowiskowa"
@@ -4373,6 +4480,7 @@
 "lang": "NAP",
 "min": 132,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46333&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2841&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Niebieska"
@@ -4385,6 +4493,7 @@
 "lang": "NAP",
 "min": 105,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46324&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2838&mode=thumb",
 "free": 518,
 "total": 518,
 "room": "Widowiskowa"
@@ -4397,6 +4506,7 @@
 "lang": "DUB",
 "min": 50,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46334&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2832&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Niebieska"
@@ -4409,6 +4519,7 @@
 "lang": "LEK",
 "min": 80,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46328&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2836&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Czerwona"
@@ -4421,6 +4532,7 @@
 "lang": "DUB",
 "min": 86,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46323&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2831&mode=thumb",
 "free": 518,
 "total": 518,
 "room": "Widowiskowa"
@@ -4433,6 +4545,7 @@
 "lang": "NAP",
 "min": 110,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46335&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2833&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Niebieska"
@@ -4445,6 +4558,7 @@
 "lang": "LEK",
 "min": 80,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46329&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2836&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Czerwona"
@@ -4457,6 +4571,7 @@
 "lang": "LEK",
 "min": 115,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46325&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2834&mode=thumb",
 "free": 518,
 "total": 518,
 "room": "Widowiskowa"
@@ -4469,6 +4584,7 @@
 "lang": "NAP",
 "min": 138,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46337&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2837&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Niebieska"
@@ -4481,6 +4597,7 @@
 "lang": "NAP",
 "min": 132,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46330&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2841&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Czerwona"
@@ -4493,6 +4610,7 @@
 "lang": "NAP",
 "min": 170,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46122&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2828&mode=thumb",
 "free": 513,
 "total": 518,
 "room": "Widowiskowa"
@@ -4505,6 +4623,7 @@
 "lang": "NAP",
 "min": 110,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46336&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2833&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Niebieska"
@@ -4517,6 +4636,7 @@
 "lang": "NAP",
 "min": 105,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46331&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2838&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Czerwona"
@@ -4529,6 +4649,7 @@
 "lang": "DUB",
 "min": 75,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46346&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2825&mode=thumb",
 "free": 22,
 "total": 44,
 "room": "Niebieska"
@@ -4541,6 +4662,7 @@
 "lang": "DUB",
 "min": 86,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46340&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2831&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Czerwona"
@@ -4553,6 +4675,7 @@
 "lang": "DUB",
 "min": 81,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46364&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2842&mode=thumb",
 "free": 518,
 "total": 518,
 "room": "Widowiskowa"
@@ -4565,6 +4688,7 @@
 "lang": "DUB",
 "min": 75,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46347&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2825&mode=thumb",
 "free": 21,
 "total": 44,
 "room": "Niebieska"
@@ -4577,6 +4701,7 @@
 "lang": "NAP",
 "min": 138,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46342&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2837&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Czerwona"
@@ -4589,6 +4714,7 @@
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45482&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Niebieska"
@@ -4601,6 +4727,7 @@
 "lang": "DUB",
 "min": 150,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46338&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2840&mode=thumb",
 "free": 518,
 "total": 518,
 "room": "Widowiskowa"
@@ -4613,6 +4740,7 @@
 "lang": "LEK",
 "min": 80,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46343&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2836&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Czerwona"
@@ -4625,6 +4753,7 @@
 "lang": "LEK",
 "min": 115,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46339&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2834&mode=thumb",
 "free": 518,
 "total": 518,
 "room": "Widowiskowa"
@@ -4637,6 +4766,7 @@
 "lang": "DUB",
 "min": 50,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46348&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2832&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Niebieska"
@@ -4649,6 +4779,7 @@
 "lang": "DUB",
 "min": 86,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46341&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2831&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Czerwona"
@@ -4661,6 +4792,7 @@
 "lang": "NAP",
 "min": 110,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46349&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2833&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Niebieska"
@@ -4673,6 +4805,7 @@
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45483&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
 "free": 513,
 "total": 518,
 "room": "Widowiskowa"
@@ -4685,6 +4818,7 @@
 "lang": "NAP",
 "min": 132,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46344&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2841&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Czerwona"
@@ -4697,6 +4831,7 @@
 "lang": "NAP",
 "min": 124,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46121&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2826&mode=thumb",
 "free": 33,
 "total": 44,
 "room": "Niebieska"
@@ -4709,7 +4844,8 @@
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45484&typetran=0",
-"free": 509,
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
+"free": 507,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -4721,6 +4857,7 @@
 "lang": "NAP",
 "min": 105,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46345&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2838&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Czerwona"
@@ -4733,6 +4870,7 @@
 "lang": "NAP",
 "min": 150,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46350&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2839&mode=thumb",
 "free": 33,
 "total": 44,
 "room": "Niebieska"
@@ -4745,6 +4883,7 @@
 "lang": "DUB",
 "min": 86,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46373&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2831&mode=thumb",
 "free": 518,
 "total": 518,
 "room": "Widowiskowa"
@@ -4757,6 +4896,7 @@
 "lang": "DUB",
 "min": 97,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46365&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2816&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Czerwona"
@@ -4769,6 +4909,7 @@
 "lang": "PL",
 "min": 110,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46351&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2791&mode=thumb",
 "free": 518,
 "total": 518,
 "room": "Widowiskowa"
@@ -4781,6 +4922,7 @@
 "lang": "DUB",
 "min": 150,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46366&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2840&mode=thumb",
 "free": 14,
 "total": 44,
 "room": "Niebieska"
@@ -4793,6 +4935,7 @@
 "lang": "PL",
 "min": 125,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46367&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2782&mode=thumb",
 "free": 14,
 "total": 44,
 "room": "Czerwona"
@@ -4805,6 +4948,7 @@
 "lang": "DUB",
 "min": 150,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46352&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2840&mode=thumb",
 "free": 518,
 "total": 518,
 "room": "Widowiskowa"
@@ -4817,6 +4961,7 @@
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45487&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Niebieska"
@@ -4829,6 +4974,7 @@
 "lang": "NAP",
 "min": 138,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46354&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2837&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Czerwona"
@@ -4841,6 +4987,7 @@
 "lang": "LEK",
 "min": 115,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46353&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2834&mode=thumb",
 "free": 518,
 "total": 518,
 "room": "Widowiskowa"
@@ -4853,6 +5000,7 @@
 "lang": "LEK",
 "min": 80,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46355&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2836&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Czerwona"
@@ -4865,6 +5013,7 @@
 "lang": "DUB",
 "min": 50,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46360&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2832&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Niebieska"
@@ -4877,6 +5026,7 @@
 "lang": "NAP",
 "min": 110,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46361&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2833&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Niebieska"
@@ -4889,6 +5039,7 @@
 "lang": "DUB",
 "min": 86,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46356&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2831&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Czerwona"
@@ -4901,7 +5052,8 @@
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45485&typetran=0",
-"free": 515,
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
+"free": 516,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -4913,6 +5065,7 @@
 "lang": "NAP",
 "min": 132,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46357&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2841&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Czerwona"
@@ -4925,6 +5078,7 @@
 "lang": "NAP",
 "min": 150,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46363&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2839&mode=thumb",
 "free": 40,
 "total": 44,
 "room": "Niebieska"
@@ -4937,7 +5091,8 @@
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45486&typetran=0",
-"free": 507,
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
+"free": 505,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -4949,6 +5104,7 @@
 "lang": "NAP",
 "min": 105,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46358&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2838&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Czerwona"
@@ -4961,6 +5117,7 @@
 "lang": "NAP",
 "min": 110,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46362&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2833&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Niebieska"
@@ -4973,6 +5130,7 @@
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45490&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
 "free": 43,
 "total": 44,
 "room": "Niebieska"
@@ -4985,6 +5143,7 @@
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45488&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
 "free": 514,
 "total": 518,
 "room": "Widowiskowa"
@@ -4997,6 +5156,7 @@
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45489&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
 "free": 511,
 "total": 518,
 "room": "Widowiskowa"
@@ -5009,6 +5169,7 @@
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45493&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
 "free": 43,
 "total": 44,
 "room": "Niebieska"
@@ -5021,6 +5182,7 @@
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45491&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
 "free": 505,
 "total": 518,
 "room": "Widowiskowa"
@@ -5033,6 +5195,7 @@
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45492&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
 "free": 518,
 "total": 518,
 "room": "Widowiskowa"
@@ -5045,6 +5208,7 @@
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45496&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
 "free": 42,
 "total": 44,
 "room": "Niebieska"
@@ -5057,6 +5221,7 @@
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45494&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
 "free": 518,
 "total": 518,
 "room": "Widowiskowa"
@@ -5069,6 +5234,7 @@
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45495&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
 "free": 518,
 "total": 518,
 "room": "Widowiskowa"
@@ -5081,6 +5247,7 @@
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45499&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Niebieska"
@@ -5093,6 +5260,7 @@
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45497&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
 "free": 517,
 "total": 518,
 "room": "Widowiskowa"
@@ -5105,6 +5273,7 @@
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45498&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
 "free": 518,
 "total": 518,
 "room": "Widowiskowa"
@@ -5117,6 +5286,7 @@
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45502&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Niebieska"
@@ -5129,6 +5299,7 @@
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45500&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
 "free": 516,
 "total": 518,
 "room": "Widowiskowa"
@@ -5141,6 +5312,7 @@
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45501&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
 "free": 518,
 "total": 518,
 "room": "Widowiskowa"
@@ -5153,6 +5325,7 @@
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45505&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Niebieska"
@@ -5165,6 +5338,7 @@
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45503&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
 "free": 518,
 "total": 518,
 "room": "Widowiskowa"
@@ -5177,6 +5351,7 @@
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45504&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
 "free": 518,
 "total": 518,
 "room": "Widowiskowa"
@@ -5189,6 +5364,7 @@
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45508&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
 "free": 44,
 "total": 44,
 "room": "Niebieska"
@@ -5201,6 +5377,7 @@
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45506&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
 "free": 518,
 "total": 518,
 "room": "Widowiskowa"
@@ -5213,6 +5390,7 @@
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45507&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
 "free": 518,
 "total": 518,
 "room": "Widowiskowa"
@@ -5225,6 +5403,7 @@
 "lang": "NAP",
 "min": 170,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45255&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2772&mode=thumb",
 "free": 484,
 "total": 518,
 "room": "Widowiskowa"
@@ -5237,6 +5416,7 @@
 "lang": "",
 "min": 120,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46368&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2843&mode=thumb",
 "free": 509,
 "total": 518,
 "room": "Widowiskowa"
@@ -5249,6 +5429,7 @@
 "lang": "NAP",
 "min": 135,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46369&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2844&mode=thumb",
 "free": 455,
 "total": 518,
 "room": "Widowiskowa"
@@ -5261,6 +5442,7 @@
 "lang": "PL",
 "min": 108,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46370&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2846&mode=thumb",
 "free": 453,
 "total": 518,
 "room": "Widowiskowa"
@@ -5273,6 +5455,7 @@
 "lang": "NAP",
 "min": 88,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46371&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2845&mode=thumb",
 "free": 455,
 "total": 518,
 "room": "Widowiskowa"
@@ -5285,7 +5468,8 @@
 "lang": "NAP",
 "min": 170,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45256&typetran=0",
-"free": 496,
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2772&mode=thumb",
+"free": 494,
 "total": 518,
 "room": "Widowiskowa"
 }

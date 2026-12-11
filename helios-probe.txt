@@ -1,6 +1,6 @@
 status 200
 content-type text/html; charset=utf-8
-length 513263
+length 513462
 
 -- booking links (bilety.helios.pl/screen/...)
 https://bilety.helios.pl/screen/00e6e6f7-0acd-46b7-a485-7915a48e4022?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=11f0bc4e-eb2e-4e31-bf3f-f753b66b4f57&amp;item_source_id=4432
@@ -95,15 +95,15 @@ https://bilety.helios.pl/screen/f773ac1a-5cbd-446a-acdc-ec201ebd7598?cinemaId=40
 https://bilety.helios.pl/screen/fa38fd9f-7b06-4e9b-96b3-502898c79d30?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=14e591d1-5934-44e3-a0fe-f67dbcb2ed4e&amp;item_source_id=2948
 https://helios.pl/rzeszow/kino-helios-galeria/repertuar
 -- script sources
-/_assets/0c9e36d.js
-/_assets/47c69bc.js
-/_assets/7afe607.js
-/_assets/866847c.js
-/_assets/a9b526f.js
-/_assets/ac1e37a.js
-/_assets/d37fa8b.js
-/_assets/d99d6bc.js
-/_assets/f1d9737.js
+/_assets/0afb0da.modern.js
+/_assets/0ccf58a.modern.js
+/_assets/4dfac37.modern.js
+/_assets/507166b.modern.js
+/_assets/558f2b7.modern.js
+/_assets/6061293.modern.js
+/_assets/a14a34f.modern.js
+/_assets/a3b822b.modern.js
+/_assets/d852c32.modern.js
 https://squid.gazeta.pl/bdtrck/getScript/bluewhale?src=15
 https://www.googletagservices.com/tag/js/gpt.js
 -- __NEXT_DATA__ (first 4000 chars)
