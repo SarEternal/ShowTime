@@ -1,141 +1,11 @@
 {
-"updated": "2026-12-13T00:13:13+00:00",
+"updated": "2026-12-13T13:32:58+00:00",
 "cinemas": {
 "jaroslaw": {
 "name": "Kino na Biegunach",
 "short": "Biegunach",
 "city": "Jarosław",
 "shows": [
-{
-"id": "62550",
-"date": "2026-12-13",
-"time": "10:00",
-"title": "IGRZYSKA ŚMIERCI: WSCHÓD SŁOŃCA W DNIU DOŻYNEK",
-"lang": "DUB",
-"min": 158,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62550&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22018&mode=thumb",
-"room": 1,
-"free": 163,
-"total": 164
-},
-{
-"id": "62554",
-"date": "2026-12-13",
-"time": "10:00",
-"title": "HOKUS: KRÓLESTWO MAGII",
-"lang": "DUB",
-"min": 110,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62554&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22022&mode=thumb",
-"room": 2,
-"free": 137,
-"total": 142
-},
-{
-"id": "62567",
-"date": "2026-12-13",
-"time": "10:00",
-"title": "CHMURKA I BURZA",
-"lang": "DUB",
-"min": 50,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62567&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22031&mode=thumb",
-"room": 5,
-"free": 157,
-"total": 157
-},
-{
-"id": "62559",
-"date": "2026-12-13",
-"time": "10:15",
-"title": "ASTERIKS I OBELIKS: KRÓLESTWO NUBII",
-"lang": "DUB",
-"min": 87,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62559&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
-"room": 3,
-"free": 130,
-"total": 130
-},
-{
-"id": "62564",
-"date": "2026-12-13",
-"time": "10:15",
-"title": "EBENEZER SCROOGE. OPOWIEŚĆ WIGILIJNA",
-"lang": "DUB",
-"min": 116,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62564&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22013&mode=thumb",
-"room": 4,
-"free": 142,
-"total": 142
-},
-{
-"id": "62555",
-"date": "2026-12-13",
-"time": "12:30",
-"title": "HOKUS: KRÓLESTWO MAGII",
-"lang": "DUB",
-"min": 110,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62555&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22022&mode=thumb",
-"room": 2,
-"free": 142,
-"total": 142
-},
-{
-"id": "62565",
-"date": "2026-12-13",
-"time": "12:45",
-"title": "STRUŚ PĘDZIWIATR I ZEMSTA KOJOTA",
-"lang": "DUB",
-"min": 105,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62565&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22020&mode=thumb",
-"room": 4,
-"free": 142,
-"total": 142
-},
-{
-"id": "62568",
-"date": "2026-12-13",
-"time": "12:45",
-"title": "VIOLETTA VILLAS",
-"lang": "ORYG",
-"min": 135,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62568&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22025&mode=thumb",
-"room": 5,
-"free": 155,
-"total": 157
-},
-{
-"id": "62560",
-"date": "2026-12-13",
-"time": "13:15",
-"title": "ASTERIKS I OBELIKS: KRÓLESTWO NUBII",
-"lang": "DUB",
-"min": 87,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62560&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
-"room": 3,
-"free": 130,
-"total": 130
-},
-{
-"id": "62551",
-"date": "2026-12-13",
-"time": "13:30",
-"title": "NARODZENIE KRÓLA. ZERO A.D. 2D LEKTOR",
-"lang": "DUB",
-"min": 115,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62551&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22028&mode=thumb",
-"room": 1,
-"free": 163,
-"total": 164
-},
 {
 "id": "62556",
 "date": "2026-12-13",
@@ -159,7 +29,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61978&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22014&mode=thumb",
 "room": 4,
-"free": 40,
+"free": 34,
 "total": 142
 },
 {
@@ -172,7 +42,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62561&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
 "room": 3,
-"free": 130,
+"free": 105,
 "total": 130
 },
 {
@@ -198,7 +68,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62552&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22013&mode=thumb",
 "room": 1,
-"free": 163,
+"free": 154,
 "total": 164
 },
 {
@@ -211,7 +81,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62570&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=21057&mode=thumb",
 "room": 5,
-"free": 155,
+"free": 153,
 "total": 157
 },
 {
@@ -237,7 +107,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62562&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22028&mode=thumb",
 "room": 3,
-"free": 126,
+"free": 112,
 "total": 130
 },
 {
@@ -250,7 +120,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62553&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22019&mode=thumb",
 "room": 1,
-"free": 163,
+"free": 159,
 "total": 164
 },
 {
@@ -263,7 +133,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62558&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22025&mode=thumb",
 "room": 2,
-"free": 140,
+"free": 136,
 "total": 142
 },
 {
@@ -276,7 +146,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62563&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22029&mode=thumb",
 "room": 3,
-"free": 128,
+"free": 118,
 "total": 130
 },
 {
@@ -367,7 +237,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62581&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
 "room": 3,
-"free": 130,
+"free": 120,
 "total": 130
 },
 {
@@ -419,7 +289,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62582&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
 "room": 3,
-"free": 130,
+"free": 120,
 "total": 130
 },
 {
@@ -471,7 +341,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62583&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
 "room": 3,
-"free": 130,
+"free": 120,
 "total": 130
 },
 {
@@ -536,7 +406,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62584&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22028&mode=thumb",
 "room": 3,
-"free": 130,
+"free": 120,
 "total": 130
 },
 {
@@ -588,7 +458,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62585&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22029&mode=thumb",
 "room": 3,
-"free": 130,
+"free": 120,
 "total": 130
 },
 {
@@ -679,7 +549,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62605&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
 "room": 3,
-"free": 62,
+"free": 52,
 "total": 130
 },
 {
@@ -731,7 +601,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62606&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
 "room": 3,
-"free": 130,
+"free": 120,
 "total": 130
 },
 {
@@ -783,7 +653,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62607&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22033&mode=thumb",
 "room": 3,
-"free": 130,
+"free": 120,
 "total": 130
 },
 {
@@ -848,7 +718,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62608&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22028&mode=thumb",
 "room": 3,
-"free": 130,
+"free": 120,
 "total": 130
 },
 {
@@ -900,7 +770,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62609&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22029&mode=thumb",
 "room": 3,
-"free": 130,
+"free": 120,
 "total": 130
 },
 {
@@ -939,7 +809,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62625&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
 "room": 2,
-"free": 78,
+"free": 76,
 "total": 142
 },
 {
@@ -978,7 +848,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62626&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
 "room": 3,
-"free": 130,
+"free": 120,
 "total": 130
 },
 {
@@ -1030,7 +900,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61980&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
 "room": 2,
-"free": 64,
+"free": 61,
 "total": 142
 },
 {
@@ -1056,7 +926,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62627&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
 "room": 3,
-"free": 130,
+"free": 120,
 "total": 130
 },
 {
@@ -1095,7 +965,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62628&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
 "room": 3,
-"free": 130,
+"free": 120,
 "total": 130
 },
 {
@@ -1134,7 +1004,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62639&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22036&mode=thumb",
 "room": 5,
-"free": 149,
+"free": 143,
 "total": 157
 },
 {
@@ -1160,7 +1030,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62629&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22028&mode=thumb",
 "room": 3,
-"free": 130,
+"free": 120,
 "total": 130
 },
 {
@@ -1186,7 +1056,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62630&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22029&mode=thumb",
 "room": 3,
-"free": 130,
+"free": 120,
 "total": 130
 },
 {
@@ -1199,7 +1069,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61982&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22017&mode=thumb",
 "room": 2,
-"free": 45,
+"free": 46,
 "total": 142
 },
 {
@@ -1238,7 +1108,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62640&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22035&mode=thumb",
 "room": 5,
-"free": 131,
+"free": 130,
 "total": 157
 },
 {
@@ -1277,7 +1147,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62647&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
 "room": 3,
-"free": 56,
+"free": 46,
 "total": 130
 },
 {
@@ -1368,7 +1238,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62648&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
 "room": 3,
-"free": 130,
+"free": 120,
 "total": 130
 },
 {
@@ -1407,7 +1277,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62649&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
 "room": 3,
-"free": 130,
+"free": 120,
 "total": 130
 },
 {
@@ -1433,7 +1303,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61984&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
 "room": 2,
-"free": 93,
+"free": 90,
 "total": 142
 },
 {
@@ -1472,7 +1342,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62650&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22028&mode=thumb",
 "room": 3,
-"free": 130,
+"free": 120,
 "total": 130
 },
 {
@@ -1498,7 +1368,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62651&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22029&mode=thumb",
 "room": 3,
-"free": 130,
+"free": 120,
 "total": 130
 },
 {
@@ -1511,7 +1381,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61985&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22017&mode=thumb",
 "room": 2,
-"free": 76,
+"free": 72,
 "total": 142
 },
 {
@@ -1550,7 +1420,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62661&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22035&mode=thumb",
 "room": 5,
-"free": 146,
+"free": 143,
 "total": 157
 },
 {
@@ -1576,7 +1446,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61987&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22017&mode=thumb",
 "room": 2,
-"free": 59,
+"free": 58,
 "total": 142
 },
 {
@@ -1589,7 +1459,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62502&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22032&mode=thumb",
 "room": 5,
-"free": 133,
+"free": 131,
 "total": 157
 },
 {
@@ -1602,7 +1472,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61988&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22016&mode=thumb",
 "room": 1,
-"free": 70,
+"free": 66,
 "total": 164
 },
 {
@@ -1615,7 +1485,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61989&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22017&mode=thumb",
 "room": 2,
-"free": 82,
+"free": 70,
 "total": 142
 },
 {
@@ -1628,7 +1498,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61979&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22014&mode=thumb",
 "room": 4,
-"free": 126,
+"free": 125,
 "total": 142
 },
 {
@@ -1680,6 +1550,13 @@
 },
 {
 "date": "2026-12-13",
+"time": "15:00",
+"title": "Ebenezer Scrooge. Opowieść wigilijna",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002885/100592"
+},
+{
+"date": "2026-12-13",
 "time": "16:10",
 "title": "Ebenezer Scrooge. Opowieść wigilijna",
 "lang": "DUB",
@@ -1703,7 +1580,7 @@
 "date": "2026-12-13",
 "time": "09:20",
 "title": "Asteriks i Obeliks: Królestwo Nubii",
-"lang": "DUB",
+"lang": "",
 "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002853/100477"
 },
 {
@@ -1787,7 +1664,7 @@
 "date": "2026-12-13",
 "time": "10:25",
 "title": "Hokus: Królestwo magii",
-"lang": "DUB",
+"lang": "",
 "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002827/100537"
 },
 {
@@ -1850,7 +1727,7 @@
 "date": "2026-12-13",
 "time": "09:20",
 "title": "Mój pies Barry",
-"lang": "DUB",
+"lang": "",
 "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003028/100510"
 },
 {
@@ -3247,84 +3124,6 @@
 "city": "Rzeszów",
 "shows": [
 {
-"id": "46291",
-"date": "2026-12-13",
-"time": "10:15",
-"title": "Asteriks i Obeliks: Królestwo Nubii (2D, Dub)",
-"lang": "DUB",
-"min": 86,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46291&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2831&mode=thumb",
-"free": 516,
-"total": 518,
-"room": "Widowiskowa"
-},
-{
-"id": "46300",
-"date": "2026-12-13",
-"time": "10:30",
-"title": "Hokus: Królestwo magii (2D, Dub)",
-"lang": "DUB",
-"min": 109,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46300&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2799&mode=thumb",
-"free": 34,
-"total": 44,
-"room": "Niebieska"
-},
-{
-"id": "46295",
-"date": "2026-12-13",
-"time": "11:50",
-"title": "Holiday 20. rocznica",
-"lang": "NAP",
-"min": 138,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46295&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2837&mode=thumb",
-"free": 44,
-"total": 44,
-"room": "Czerwona"
-},
-{
-"id": "46292",
-"date": "2026-12-13",
-"time": "12:00",
-"title": "Wiklinowy mąż",
-"lang": "NAP",
-"min": 105,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46292&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2838&mode=thumb",
-"free": 514,
-"total": 518,
-"room": "Widowiskowa"
-},
-{
-"id": "46301",
-"date": "2026-12-13",
-"time": "13:00",
-"title": "Asteriks i Obeliks: Królestwo Nubii (2D, Dub)",
-"lang": "DUB",
-"min": 86,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46301&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2831&mode=thumb",
-"free": 36,
-"total": 44,
-"room": "Niebieska"
-},
-{
-"id": "46293",
-"date": "2026-12-13",
-"time": "14:15",
-"title": "Narodzenie Króla. Zero A.D.",
-"lang": "LEK",
-"min": 115,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46293&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2834&mode=thumb",
-"free": 513,
-"total": 518,
-"room": "Widowiskowa"
-},
-{
 "id": "46296",
 "date": "2026-12-13",
 "time": "14:30",
@@ -3333,7 +3132,7 @@
 "min": 80,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46296&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2836&mode=thumb",
-"free": 44,
+"free": 42,
 "total": 44,
 "room": "Czerwona"
 },
@@ -3346,7 +3145,7 @@
 "min": 50,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46302&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2832&mode=thumb",
-"free": 44,
+"free": 41,
 "total": 44,
 "room": "Niebieska"
 },
@@ -3372,7 +3171,7 @@
 "min": 170,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45254&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2772&mode=thumb",
-"free": 203,
+"free": 200,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -3398,7 +3197,7 @@
 "min": 132,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46298&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2841&mode=thumb",
-"free": 41,
+"free": 38,
 "total": 44,
 "room": "Czerwona"
 },
@@ -3437,7 +3236,7 @@
 "min": 105,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46294&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2838&mode=thumb",
-"free": 514,
+"free": 512,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -4646,7 +4445,7 @@
 "min": 170,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45255&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2772&mode=thumb",
-"free": 484,
+"free": 482,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -4672,7 +4471,7 @@
 "min": 135,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46369&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2844&mode=thumb",
-"free": 449,
+"free": 447,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -4685,7 +4484,7 @@
 "min": 108,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46370&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2846&mode=thumb",
-"free": 451,
+"free": 449,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -4698,7 +4497,7 @@
 "min": 88,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46371&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2845&mode=thumb",
-"free": 453,
+"free": 451,
 "total": 518,
 "room": "Widowiskowa"
 },
