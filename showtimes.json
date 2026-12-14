@@ -1,180 +1,11 @@
 {
-"updated": "2026-12-13T13:32:58+00:00",
+"updated": "2026-12-14T05:09:10+00:00",
 "cinemas": {
 "jaroslaw": {
 "name": "Kino na Biegunach",
 "short": "Biegunach",
 "city": "Jarosław",
 "shows": [
-{
-"id": "62556",
-"date": "2026-12-13",
-"time": "14:55",
-"title": "HOKUS: KRÓLESTWO MAGII",
-"lang": "DUB",
-"min": 110,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62556&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22022&mode=thumb",
-"room": 2,
-"free": 139,
-"total": 142
-},
-{
-"id": "61978",
-"date": "2026-12-13",
-"time": "15:00",
-"title": "ANDRE RIEU. PADA ŚNIEG!",
-"lang": "NAP",
-"min": 170,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61978&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22014&mode=thumb",
-"room": 4,
-"free": 34,
-"total": 142
-},
-{
-"id": "62561",
-"date": "2026-12-13",
-"time": "15:30",
-"title": "ASTERIKS I OBELIKS: KRÓLESTWO NUBII",
-"lang": "DUB",
-"min": 87,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62561&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
-"room": 3,
-"free": 105,
-"total": 130
-},
-{
-"id": "62569",
-"date": "2026-12-13",
-"time": "15:40",
-"title": "CHMURKA I BURZA",
-"lang": "DUB",
-"min": 50,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62569&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22031&mode=thumb",
-"room": 5,
-"free": 157,
-"total": 157
-},
-{
-"id": "62552",
-"date": "2026-12-13",
-"time": "16:00",
-"title": "EBENEZER SCROOGE. OPOWIEŚĆ WIGILIJNA",
-"lang": "DUB",
-"min": 116,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62552&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22013&mode=thumb",
-"room": 1,
-"free": 154,
-"total": 164
-},
-{
-"id": "62570",
-"date": "2026-12-13",
-"time": "17:00",
-"title": "DIUNA",
-"lang": "NAP",
-"min": 155,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62570&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=21057&mode=thumb",
-"room": 5,
-"free": 153,
-"total": 157
-},
-{
-"id": "62557",
-"date": "2026-12-13",
-"time": "17:15",
-"title": "HOKUS: KRÓLESTWO MAGII",
-"lang": "DUB",
-"min": 110,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62557&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22022&mode=thumb",
-"room": 2,
-"free": 142,
-"total": 142
-},
-{
-"id": "62562",
-"date": "2026-12-13",
-"time": "17:30",
-"title": "NARODZENIE KRÓLA. ZERO A.D. 2D LEKTOR",
-"lang": "DUB",
-"min": 115,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62562&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22028&mode=thumb",
-"room": 3,
-"free": 112,
-"total": 130
-},
-{
-"id": "62553",
-"date": "2026-12-13",
-"time": "19:30",
-"title": "IGRZYSKA ŚMIERCI: WSCHÓD SŁOŃCA W DNIU DOŻYNEK",
-"lang": "NAP",
-"min": 158,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62553&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22019&mode=thumb",
-"room": 1,
-"free": 159,
-"total": 164
-},
-{
-"id": "62558",
-"date": "2026-12-13",
-"time": "19:45",
-"title": "VIOLETTA VILLAS",
-"lang": "ORYG",
-"min": 135,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62558&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22025&mode=thumb",
-"room": 2,
-"free": 136,
-"total": 142
-},
-{
-"id": "62563",
-"date": "2026-12-13",
-"time": "19:55",
-"title": "NARODZENIE KRÓLA. ZERO A.D.",
-"lang": "NAP",
-"min": 115,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62563&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22029&mode=thumb",
-"room": 3,
-"free": 118,
-"total": 130
-},
-{
-"id": "62566",
-"date": "2026-12-13",
-"time": "20:15",
-"title": "POZNAJ SWOJEGO TEŚCIA",
-"lang": "NAP",
-"min": 106,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62566&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22023&mode=thumb",
-"room": 4,
-"free": 140,
-"total": 142
-},
-{
-"id": "62571",
-"date": "2026-12-13",
-"time": "20:15",
-"title": "DIUNA: CZĘŚĆ DRUGA",
-"lang": "NAP",
-"min": 166,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62571&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=21518&mode=thumb",
-"room": 5,
-"free": 155,
-"total": 157
-},
 {
 "id": "62591",
 "date": "2026-12-14",
@@ -263,7 +94,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62592&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22025&mode=thumb",
 "room": 5,
-"free": 157,
+"free": 155,
 "total": 157
 },
 {
@@ -380,7 +211,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62594&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22023&mode=thumb",
 "room": 5,
-"free": 157,
+"free": 149,
 "total": 157
 },
 {
@@ -406,7 +237,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62584&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22028&mode=thumb",
 "room": 3,
-"free": 120,
+"free": 118,
 "total": 130
 },
 {
@@ -809,7 +640,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62625&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
 "room": 2,
-"free": 76,
+"free": 138,
 "total": 142
 },
 {
@@ -900,7 +731,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61980&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
 "room": 2,
-"free": 61,
+"free": 59,
 "total": 142
 },
 {
@@ -991,7 +822,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61981&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
 "room": 2,
-"free": 49,
+"free": 44,
 "total": 142
 },
 {
@@ -1004,7 +835,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62639&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22036&mode=thumb",
 "room": 5,
-"free": 143,
+"free": 141,
 "total": 157
 },
 {
@@ -1069,7 +900,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61982&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22017&mode=thumb",
 "room": 2,
-"free": 46,
+"free": 41,
 "total": 142
 },
 {
@@ -1108,7 +939,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62640&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22035&mode=thumb",
 "room": 5,
-"free": 130,
+"free": 126,
 "total": 157
 },
 {
@@ -1303,7 +1134,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61984&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
 "room": 2,
-"free": 90,
+"free": 81,
 "total": 142
 },
 {
@@ -1316,7 +1147,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62660&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22036&mode=thumb",
 "room": 5,
-"free": 151,
+"free": 150,
 "total": 157
 },
 {
@@ -1381,7 +1212,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61985&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22017&mode=thumb",
 "room": 2,
-"free": 72,
+"free": 70,
 "total": 142
 },
 {
@@ -1433,7 +1264,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61986&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22016&mode=thumb",
 "room": 1,
-"free": 90,
+"free": 87,
 "total": 164
 },
 {
@@ -1498,7 +1329,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61979&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22014&mode=thumb",
 "room": 4,
-"free": 125,
+"free": 119,
 "total": 142
 },
 {
@@ -1511,7 +1342,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61990&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22016&mode=thumb",
 "room": 1,
-"free": 110,
+"free": 100,
 "total": 164
 },
 {
@@ -1524,7 +1355,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61991&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22017&mode=thumb",
 "room": 2,
-"free": 96,
+"free": 87,
 "total": 142
 }
 ]
@@ -1534,300 +1365,6 @@
 "short": "Multikino",
 "city": "Rzeszów",
 "shows": [
-{
-"date": "2026-12-13",
-"time": "10:00",
-"title": "Ebenezer Scrooge. Opowieść wigilijna",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002885/100307"
-},
-{
-"date": "2026-12-13",
-"time": "13:25",
-"title": "Ebenezer Scrooge. Opowieść wigilijna",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002885/100448"
-},
-{
-"date": "2026-12-13",
-"time": "15:00",
-"title": "Ebenezer Scrooge. Opowieść wigilijna",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002885/100592"
-},
-{
-"date": "2026-12-13",
-"time": "16:10",
-"title": "Ebenezer Scrooge. Opowieść wigilijna",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002885/100450"
-},
-{
-"date": "2026-12-13",
-"time": "18:50",
-"title": "Ebenezer Scrooge. Opowieść wigilijna",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002885/100447"
-},
-{
-"date": "2026-12-13",
-"time": "21:20",
-"title": "Ebenezer Scrooge. Opowieść wigilijna",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002885/100420"
-},
-{
-"date": "2026-12-13",
-"time": "09:20",
-"title": "Asteriks i Obeliks: Królestwo Nubii",
-"lang": "",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002853/100477"
-},
-{
-"date": "2026-12-13",
-"time": "11:30",
-"title": "Asteriks i Obeliks: Królestwo Nubii",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002853/100476"
-},
-{
-"date": "2026-12-13",
-"time": "13:40",
-"title": "Asteriks i Obeliks: Królestwo Nubii",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002853/100474"
-},
-{
-"date": "2026-12-13",
-"time": "15:50",
-"title": "Asteriks i Obeliks: Królestwo Nubii",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002853/100478"
-},
-{
-"date": "2026-12-13",
-"time": "18:00",
-"title": "Asteriks i Obeliks: Królestwo Nubii",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002853/100475"
-},
-{
-"date": "2026-12-13",
-"time": "10:00",
-"title": "Igrzyska śmierci: Wschód słońca w dniu dożynek",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002525/100451"
-},
-{
-"date": "2026-12-13",
-"time": "12:40",
-"title": "Igrzyska śmierci: Wschód słońca w dniu dożynek",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002525/100305"
-},
-{
-"date": "2026-12-13",
-"time": "16:00",
-"title": "Igrzyska śmierci: Wschód słońca w dniu dożynek",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002525/100308"
-},
-{
-"date": "2026-12-13",
-"time": "19:20",
-"title": "Igrzyska śmierci: Wschód słońca w dniu dożynek",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002525/100306"
-},
-{
-"date": "2026-12-13",
-"time": "16:10",
-"title": "Buddy",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003038/100379"
-},
-{
-"date": "2026-12-13",
-"time": "18:30",
-"title": "Buddy",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003038/100381"
-},
-{
-"date": "2026-12-13",
-"time": "21:25",
-"title": "Buddy",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003038/100449"
-},
-{
-"date": "2026-12-13",
-"time": "10:25",
-"title": "Hokus: Królestwo magii",
-"lang": "",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002827/100537"
-},
-{
-"date": "2026-12-13",
-"time": "12:50",
-"title": "Hokus: Królestwo magii",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002827/100538"
-},
-{
-"date": "2026-12-13",
-"time": "14:55",
-"title": "Hokus: Królestwo magii",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002827/100338"
-},
-{
-"date": "2026-12-13",
-"time": "09:50",
-"title": "Struś Pędziwiatr i zemsta Kojota",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002789/100419"
-},
-{
-"date": "2026-12-13",
-"time": "12:20",
-"title": "Struś Pędziwiatr i zemsta Kojota",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002789/100421"
-},
-{
-"date": "2026-12-13",
-"time": "09:30",
-"title": "Pikkuli i Świąteczny Renifer",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003001/100380"
-},
-{
-"date": "2026-12-13",
-"time": "11:40",
-"title": "Pikkuli i Świąteczny Renifer",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003001/100509"
-},
-{
-"date": "2026-12-13",
-"time": "09:30",
-"title": "Chmurka i Burza",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002869/100341"
-},
-{
-"date": "2026-12-13",
-"time": "10:45",
-"title": "Chmurka i Burza",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002869/100342"
-},
-{
-"date": "2026-12-13",
-"time": "09:20",
-"title": "Mój pies Barry",
-"lang": "",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003028/100510"
-},
-{
-"date": "2026-12-13",
-"time": "11:25",
-"title": "Mój pies Barry",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003028/100383"
-},
-{
-"date": "2026-12-13",
-"time": "13:35",
-"title": "Narodzenie Króla. Zero A.D.",
-"lang": "",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002319/100343"
-},
-{
-"date": "2026-12-13",
-"time": "17:15",
-"title": "Narodzenie Króla. Zero A.D.",
-"lang": "",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002319/100339"
-},
-{
-"date": "2026-12-13",
-"time": "14:45",
-"title": "Poznaj swojego teścia",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002739/100382"
-},
-{
-"date": "2026-12-13",
-"time": "20:15",
-"title": "Poznaj swojego teścia",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002739/100479"
-},
-{
-"date": "2026-12-13",
-"time": "12:00",
-"title": "Violetta Villas",
-"lang": "",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002735/100562"
-},
-{
-"date": "2026-12-13",
-"time": "17:15",
-"title": "Violetta Villas",
-"lang": "",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002735/100560"
-},
-{
-"date": "2026-12-13",
-"time": "12:10",
-"title": "Kevin sam w domu",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002534/100558"
-},
-{
-"date": "2026-12-13",
-"time": "15:20",
-"title": "Diuna",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00000684/97792"
-},
-{
-"date": "2026-12-13",
-"time": "20:20",
-"title": "Debiut",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002999/100561"
-},
-{
-"date": "2026-12-13",
-"time": "20:10",
-"title": "Wiklinowy mąż",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003042/100340"
-},
-{
-"date": "2026-12-13",
-"time": "20:50",
-"title": "Dzika noc 2",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003070/100384"
-},
-{
-"date": "2026-12-13",
-"time": "13:30",
-"title": "Spider-Man: Całkiem nowy dzień",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003066/100513"
-},
-{
-"date": "2026-12-13",
-"time": "18:50",
-"title": "Diuna: Część druga",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00001269/97791"
-},
 {
 "date": "2026-12-14",
 "time": "09:20",
@@ -3115,6 +2652,146 @@
 "title": "Avengers: Doomsday",
 "lang": "NAP",
 "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/94160"
+},
+{
+"date": "2026-12-20",
+"time": "10:30",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/96071"
+},
+{
+"date": "2026-12-20",
+"time": "11:30",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/96089"
+},
+{
+"date": "2026-12-20",
+"time": "12:40",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/96080"
+},
+{
+"date": "2026-12-20",
+"time": "13:50",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/96070"
+},
+{
+"date": "2026-12-20",
+"time": "14:50",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/96092"
+},
+{
+"date": "2026-12-20",
+"time": "16:00",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/96081"
+},
+{
+"date": "2026-12-20",
+"time": "17:10",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/96069"
+},
+{
+"date": "2026-12-20",
+"time": "18:10",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/96091"
+},
+{
+"date": "2026-12-20",
+"time": "19:20",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/96082"
+},
+{
+"date": "2026-12-20",
+"time": "20:30",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/96068"
+},
+{
+"date": "2026-12-20",
+"time": "21:30",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/96090"
+},
+{
+"date": "2026-12-20",
+"time": "10:40",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/96104"
+},
+{
+"date": "2026-12-20",
+"time": "11:40",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/96102"
+},
+{
+"date": "2026-12-20",
+"time": "13:20",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/94153"
+},
+{
+"date": "2026-12-20",
+"time": "14:20",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/96105"
+},
+{
+"date": "2026-12-20",
+"time": "15:20",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/94164"
+},
+{
+"date": "2026-12-20",
+"time": "17:00",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/96101"
+},
+{
+"date": "2026-12-20",
+"time": "18:00",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/94145"
+},
+{
+"date": "2026-12-20",
+"time": "19:00",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/94162"
+},
+{
+"date": "2026-12-20",
+"time": "20:40",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/94154"
 }
 ]
 },
@@ -3123,123 +2800,6 @@
 "short": "Zorza",
 "city": "Rzeszów",
 "shows": [
-{
-"id": "46296",
-"date": "2026-12-13",
-"time": "14:30",
-"title": "Mali detektywi i tajemniczy prezent",
-"lang": "LEK",
-"min": 80,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46296&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2836&mode=thumb",
-"free": 42,
-"total": 44,
-"room": "Czerwona"
-},
-{
-"id": "46302",
-"date": "2026-12-13",
-"time": "15:40",
-"title": "Chmurka i Burza (2D, Dub)",
-"lang": "DUB",
-"min": 50,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46302&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2832&mode=thumb",
-"free": 41,
-"total": 44,
-"room": "Niebieska"
-},
-{
-"id": "46297",
-"date": "2026-12-13",
-"time": "16:00",
-"title": "Mali detektywi i tajemniczy prezent",
-"lang": "LEK",
-"min": 80,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46297&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2836&mode=thumb",
-"free": 44,
-"total": 44,
-"room": "Czerwona"
-},
-{
-"id": "45254",
-"date": "2026-12-13",
-"time": "17:00",
-"title": "André Rieu. Pada śnieg!",
-"lang": "NAP",
-"min": 170,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45254&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2772&mode=thumb",
-"free": 200,
-"total": 518,
-"room": "Widowiskowa"
-},
-{
-"id": "46303",
-"date": "2026-12-13",
-"time": "17:00",
-"title": "Dzika noc 2",
-"lang": "NAP",
-"min": 110,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46303&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2833&mode=thumb",
-"free": 42,
-"total": 44,
-"room": "Niebieska"
-},
-{
-"id": "46298",
-"date": "2026-12-13",
-"time": "17:40",
-"title": "Budapeszt 1957",
-"lang": "NAP",
-"min": 132,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46298&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2841&mode=thumb",
-"free": 38,
-"total": 44,
-"room": "Czerwona"
-},
-{
-"id": "46304",
-"date": "2026-12-13",
-"time": "19:30",
-"title": "Holiday 20. rocznica",
-"lang": "NAP",
-"min": 138,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46304&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2837&mode=thumb",
-"free": 38,
-"total": 44,
-"room": "Niebieska"
-},
-{
-"id": "46299",
-"date": "2026-12-13",
-"time": "20:00",
-"title": "Dzika noc 2",
-"lang": "NAP",
-"min": 110,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46299&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2833&mode=thumb",
-"free": 44,
-"total": 44,
-"room": "Czerwona"
-},
-{
-"id": "46294",
-"date": "2026-12-13",
-"time": "20:15",
-"title": "Wiklinowy mąż",
-"lang": "NAP",
-"min": 105,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46294&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2838&mode=thumb",
-"free": 512,
-"total": 518,
-"room": "Widowiskowa"
-},
 {
 "id": "46305",
 "date": "2026-12-14",
@@ -3366,7 +2926,7 @@
 "min": 115,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46313&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2834&mode=thumb",
-"free": 44,
+"free": 39,
 "total": 44,
 "room": "Czerwona"
 },
@@ -3405,7 +2965,7 @@
 "min": 115,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46120&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2827&mode=thumb",
-"free": 509,
+"free": 505,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -3418,7 +2978,7 @@
 "min": 138,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46320&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2837&mode=thumb",
-"free": 44,
+"free": 42,
 "total": 44,
 "room": "Niebieska"
 },
@@ -3496,7 +3056,7 @@
 "min": 113,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46327&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2682&mode=thumb",
-"free": 12,
+"free": 10,
 "total": 44,
 "room": "Czerwona"
 },
@@ -3535,7 +3095,7 @@
 "min": 105,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46324&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2838&mode=thumb",
-"free": 518,
+"free": 516,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -3912,7 +3472,7 @@
 "min": 150,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46350&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2839&mode=thumb",
-"free": 32,
+"free": 30,
 "total": 44,
 "room": "Niebieska"
 },
@@ -4094,7 +3654,7 @@
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45485&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
-"free": 516,
+"free": 513,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -4185,7 +3745,7 @@
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45488&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
-"free": 508,
+"free": 506,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -4224,7 +3784,7 @@
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45491&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
-"free": 505,
+"free": 501,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -4398,45 +3958,6 @@
 "room": "Widowiskowa"
 },
 {
-"id": "45508",
-"date": "2026-12-24",
-"time": "12:00",
-"title": "Diuna: Część trzecia",
-"lang": "NAP",
-"min": 140,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45508&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
-"free": 44,
-"total": 44,
-"room": "Niebieska"
-},
-{
-"id": "45506",
-"date": "2026-12-24",
-"time": "17:00",
-"title": "Diuna: Część trzecia",
-"lang": "NAP",
-"min": 140,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45506&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
-"free": 518,
-"total": 518,
-"room": "Widowiskowa"
-},
-{
-"id": "45507",
-"date": "2026-12-24",
-"time": "20:00",
-"title": "Diuna: Część trzecia",
-"lang": "NAP",
-"min": 140,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45507&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
-"free": 518,
-"total": 518,
-"room": "Widowiskowa"
-},
-{
 "id": "45255",
 "date": "2026-12-27",
 "time": "17:00",
@@ -4445,7 +3966,7 @@
 "min": 170,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45255&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2772&mode=thumb",
-"free": 482,
+"free": 478,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -4458,7 +3979,7 @@
 "min": 120,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46368&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2843&mode=thumb",
-"free": 505,
+"free": 504,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -4471,7 +3992,7 @@
 "min": 135,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46369&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2844&mode=thumb",
-"free": 447,
+"free": 444,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -4484,7 +4005,7 @@
 "min": 108,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46370&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2846&mode=thumb",
-"free": 449,
+"free": 447,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -4521,181 +4042,6 @@
 "short": "Helios",
 "city": "Rzeszów",
 "shows": [
-{
-"date": "2026-12-13",
-"time": "11:45",
-"title": "Ebenezer Scrooge. Opowieść wigilijna",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-13",
-"time": "16:00",
-"title": "Ebenezer Scrooge. Opowieść wigilijna",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-13",
-"time": "18:45",
-"title": "Ebenezer Scrooge. Opowieść wigilijna",
-"lang": "NAP",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-13",
-"time": "21:20",
-"title": "Ebenezer Scrooge. Opowieść wigilijna",
-"lang": "NAP",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-13",
-"time": "11:15",
-"title": "Igrzyska śmierci: Wschód słońca w dniu dożynek",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-13",
-"time": "17:00",
-"title": "Igrzyska śmierci: Wschód słońca w dniu dożynek",
-"lang": "NAP",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-13",
-"time": "19:45",
-"title": "Igrzyska śmierci: Wschód słońca w dniu dożynek",
-"lang": "NAP",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-13",
-"time": "10:15",
-"title": "Asteriks i Obeliks: Królestwo Nubii",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-13",
-"time": "14:45",
-"title": "Asteriks i Obeliks: Królestwo Nubii",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-13",
-"time": "17:30",
-"title": "Asteriks i Obeliks: Królestwo Nubii",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-13",
-"time": "11:00",
-"title": "Violetta Villas",
-"lang": "",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-13",
-"time": "14:30",
-"title": "Violetta Villas",
-"lang": "",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-13",
-"time": "19:00",
-"title": "Violetta Villas",
-"lang": "",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-13",
-"time": "10:45",
-"title": "Hokus: Królestwo magii",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-13",
-"time": "13:20",
-"title": "Hokus: Królestwo magii",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-13",
-"time": "12:30",
-"title": "Diuna",
-"lang": "NAP",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-13",
-"time": "12:00",
-"title": "Holiday",
-"lang": "NAP",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-13",
-"time": "10:30",
-"title": "Chmurka i Burza",
-"lang": "",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-13",
-"time": "14:00",
-"title": "Mój pies Barry",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-13",
-"time": "21:00",
-"title": "Buddy",
-"lang": "NAP",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-13",
-"time": "20:30",
-"title": "Dzika noc 2",
-"lang": "NAP",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-13",
-"time": "18:15",
-"title": "Narodzenie Króla. Zero A.D.",
-"lang": "NAP",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-13",
-"time": "19:15",
-"title": "Poznaj swojego teścia",
-"lang": "NAP",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-13",
-"time": "16:30",
-"title": "Przepis na święta",
-"lang": "",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-13",
-"time": "15:40",
-"title": "Diuna: Część druga",
-"lang": "NAP",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
 {
 "date": "2026-12-14",
 "time": "09:00",
