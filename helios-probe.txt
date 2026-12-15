@@ -1,6 +1,6 @@
 status 200
 content-type text/html; charset=utf-8
-length 439896
+length 479074
 
 -- booking links (bilety.helios.pl/screen/...)
 https://bilety.helios.pl/screen/043d6bf8-d979-403e-bfca-6de469ccb6b7?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=a4c763bc-30f2-4ae6-8f37-9a3d466ffe2e&amp;item_source_id=2944
