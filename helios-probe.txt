@@ -1,12 +1,13 @@
 status 200
 content-type text/html; charset=utf-8
-length 455460
+length 456843
 
 -- booking links (bilety.helios.pl/screen/...)
 https://bilety.helios.pl/screen/1257666b-ca09-40e5-b4b5-3b51ec3075f8?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=7da26747-344d-4ac8-b41c-cea72627feb2&amp;item_source_id=4476
 https://bilety.helios.pl/screen/15a81e71-7d4e-41f0-8049-3772dba59239?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=7da26747-344d-4ac8-b41c-cea72627feb2&amp;item_source_id=4476
 https://bilety.helios.pl/screen/17b1a73d-42ee-4857-af0b-1d79094be7b3?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=bde1304e-51ac-41a0-8f23-1c4ab3151403&amp;item_source_id=4754
 https://bilety.helios.pl/screen/1cffe741-7972-41a7-ab65-4610d1df6a03?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=24ba200a-da3b-4023-91b5-ea12b5442a76&amp;item_source_id=2964
+https://bilety.helios.pl/screen/1d60f552-ecdd-4be6-bed1-3e447cff7395?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=ecfb62ed-8058-4b8c-9e34-ab2d70c2632e&amp;item_source_id=4796
 https://bilety.helios.pl/screen/21e2338f-982a-45d0-a8fb-bfb6d20215a7?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=1479428f-2c33-4c91-9fa0-0a850ab79688&amp;item_source_id=2977
 https://bilety.helios.pl/screen/227a4c21-71ab-4fc7-b658-20115d827115?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=bde1304e-51ac-41a0-8f23-1c4ab3151403&amp;item_source_id=4754
 https://bilety.helios.pl/screen/268e21d1-22e5-405b-b7ec-6959c554940e?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=0c522b32-380e-40db-bd1a-bda3ae512609&amp;item_source_id=2941
@@ -27,7 +28,6 @@ https://bilety.helios.pl/screen/64859c7e-1a76-4206-9299-430f8e7daeca?cinemaId=40
 https://bilety.helios.pl/screen/6b06fed9-35ee-46df-a13a-bbb642dafa39?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=bde1304e-51ac-41a0-8f23-1c4ab3151403&amp;item_source_id=4754
 https://bilety.helios.pl/screen/7203dc32-3312-4591-993a-c9120cd4f3ba?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=bde1304e-51ac-41a0-8f23-1c4ab3151403&amp;item_source_id=4754
 https://bilety.helios.pl/screen/79ad728f-4e7b-4c46-a6c7-d171ebfee416?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=bde1304e-51ac-41a0-8f23-1c4ab3151403&amp;item_source_id=4754
-https://bilety.helios.pl/screen/7ebcf401-e083-4c70-b75b-bc4bc1a58e7d?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=922ba5db-1ae8-426a-9195-a8f2f1847d2d&amp;item_source_id=4770
 https://bilety.helios.pl/screen/84ca76b6-de92-4153-80d8-a873de7a084a?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=bde1304e-51ac-41a0-8f23-1c4ab3151403&amp;item_source_id=4754
 https://bilety.helios.pl/screen/8a0dd2a7-8a83-4164-b394-3180d12d7f3b?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=8e142816-5317-453d-920e-6ea17116ce27&amp;item_source_id=2986
 https://bilety.helios.pl/screen/8faf7de1-45a8-43fb-a851-05f6df3c7e20?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=74d6d935-4f4e-4183-a717-fa176c6b046f&amp;item_source_id=4692
@@ -40,14 +40,15 @@ https://bilety.helios.pl/screen/a962ff28-9f24-4eaf-a3ac-e1c3361db691?cinemaId=40
 https://bilety.helios.pl/screen/ac5bf9e5-cc77-461a-a8b9-1b8aea0a733a?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=59e92d7b-2002-47c5-8681-85c515474bfa&amp;item_source_id=2985
 https://bilety.helios.pl/screen/ad429b36-d557-42aa-8ca9-54fd86138edf?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=95ab740e-6acc-44b9-a56d-39714f1bddcf&amp;item_source_id=4654
 https://bilety.helios.pl/screen/b30f9874-467f-4956-85d8-5876414153de?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=212e8403-1ed7-42c1-8516-c2b6a35ef942&amp;item_source_id=2979
+https://bilety.helios.pl/screen/b3938791-f0f5-48b4-892e-951454f31662?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=cfdf4009-bf88-4b9c-b5ba-ce62a6cb76c6&amp;item_source_id=2996
 https://bilety.helios.pl/screen/c8679ff5-6e1b-4b2e-acea-c83bb70e3b65?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=ab18246e-6fba-416b-b6d3-751e6ee33897&amp;item_source_id=2925
 https://bilety.helios.pl/screen/ca5a95c8-a515-4e18-9b4d-2062e77ca512?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=453fc864-c969-4767-8f6d-dabbe5ea711e&amp;item_source_id=4679
-https://bilety.helios.pl/screen/ce5a34d9-eea0-4258-87b9-f7ede79934e3?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=5ba5b284-ac8d-47e7-a41a-0d9ce3339457&amp;item_source_id=4632
 -- api-looking urls
 https://bilety.helios.pl/screen/1257666b-ca09-40e5-b4b5-3b51ec3075f8?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=7da26747-344d-4ac8-b41c-cea72627feb2&amp;item_source_id=4476
 https://bilety.helios.pl/screen/15a81e71-7d4e-41f0-8049-3772dba59239?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=7da26747-344d-4ac8-b41c-cea72627feb2&amp;item_source_id=4476
 https://bilety.helios.pl/screen/17b1a73d-42ee-4857-af0b-1d79094be7b3?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=bde1304e-51ac-41a0-8f23-1c4ab3151403&amp;item_source_id=4754
 https://bilety.helios.pl/screen/1cffe741-7972-41a7-ab65-4610d1df6a03?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=24ba200a-da3b-4023-91b5-ea12b5442a76&amp;item_source_id=2964
+https://bilety.helios.pl/screen/1d60f552-ecdd-4be6-bed1-3e447cff7395?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=ecfb62ed-8058-4b8c-9e34-ab2d70c2632e&amp;item_source_id=4796
 https://bilety.helios.pl/screen/21e2338f-982a-45d0-a8fb-bfb6d20215a7?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=1479428f-2c33-4c91-9fa0-0a850ab79688&amp;item_source_id=2977
 https://bilety.helios.pl/screen/227a4c21-71ab-4fc7-b658-20115d827115?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=bde1304e-51ac-41a0-8f23-1c4ab3151403&amp;item_source_id=4754
 https://bilety.helios.pl/screen/268e21d1-22e5-405b-b7ec-6959c554940e?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=0c522b32-380e-40db-bd1a-bda3ae512609&amp;item_source_id=2941
@@ -68,7 +69,6 @@ https://bilety.helios.pl/screen/64859c7e-1a76-4206-9299-430f8e7daeca?cinemaId=40
 https://bilety.helios.pl/screen/6b06fed9-35ee-46df-a13a-bbb642dafa39?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=bde1304e-51ac-41a0-8f23-1c4ab3151403&amp;item_source_id=4754
 https://bilety.helios.pl/screen/7203dc32-3312-4591-993a-c9120cd4f3ba?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=bde1304e-51ac-41a0-8f23-1c4ab3151403&amp;item_source_id=4754
 https://bilety.helios.pl/screen/79ad728f-4e7b-4c46-a6c7-d171ebfee416?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=bde1304e-51ac-41a0-8f23-1c4ab3151403&amp;item_source_id=4754
-https://bilety.helios.pl/screen/7ebcf401-e083-4c70-b75b-bc4bc1a58e7d?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=922ba5db-1ae8-426a-9195-a8f2f1847d2d&amp;item_source_id=4770
 https://bilety.helios.pl/screen/84ca76b6-de92-4153-80d8-a873de7a084a?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=bde1304e-51ac-41a0-8f23-1c4ab3151403&amp;item_source_id=4754
 https://bilety.helios.pl/screen/8a0dd2a7-8a83-4164-b394-3180d12d7f3b?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=8e142816-5317-453d-920e-6ea17116ce27&amp;item_source_id=2986
 https://bilety.helios.pl/screen/8faf7de1-45a8-43fb-a851-05f6df3c7e20?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=74d6d935-4f4e-4183-a717-fa176c6b046f&amp;item_source_id=4692
@@ -81,11 +81,11 @@ https://bilety.helios.pl/screen/a962ff28-9f24-4eaf-a3ac-e1c3361db691?cinemaId=40
 https://bilety.helios.pl/screen/ac5bf9e5-cc77-461a-a8b9-1b8aea0a733a?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=59e92d7b-2002-47c5-8681-85c515474bfa&amp;item_source_id=2985
 https://bilety.helios.pl/screen/ad429b36-d557-42aa-8ca9-54fd86138edf?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=95ab740e-6acc-44b9-a56d-39714f1bddcf&amp;item_source_id=4654
 https://bilety.helios.pl/screen/b30f9874-467f-4956-85d8-5876414153de?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=212e8403-1ed7-42c1-8516-c2b6a35ef942&amp;item_source_id=2979
+https://bilety.helios.pl/screen/b3938791-f0f5-48b4-892e-951454f31662?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=cfdf4009-bf88-4b9c-b5ba-ce62a6cb76c6&amp;item_source_id=2996
 https://bilety.helios.pl/screen/c8679ff5-6e1b-4b2e-acea-c83bb70e3b65?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=ab18246e-6fba-416b-b6d3-751e6ee33897&amp;item_source_id=2925
 https://bilety.helios.pl/screen/ca5a95c8-a515-4e18-9b4d-2062e77ca512?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=453fc864-c969-4767-8f6d-dabbe5ea711e&amp;item_source_id=4679
 https://bilety.helios.pl/screen/ce5a34d9-eea0-4258-87b9-f7ede79934e3?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=5ba5b284-ac8d-47e7-a41a-0d9ce3339457&amp;item_source_id=4632
 https://bilety.helios.pl/screen/d25141d2-249e-4b6c-a1be-88ff71dce37d?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=7da26747-344d-4ac8-b41c-cea72627feb2&amp;item_source_id=4476
-https://bilety.helios.pl/screen/d28c5a6b-29b3-45f1-8b09-1db15a6151ed?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=ecfb62ed-8058-4b8c-9e34-ab2d70c2632e&amp;item_source_id=4796
 https://bilety.helios.pl/screen/d59bbc41-754c-425f-b724-e14cd486f5a0?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=6534155c-59e8-495e-ae15-c8d07c2c4321&amp;item_source_id=2934
 https://bilety.helios.pl/screen/d723e50c-e8bd-45c7-90cf-69579e288a24?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=a1cb5432-3a67-4168-9d85-8e7a0665cee5&amp;item_source_id=2992
 https://bilety.helios.pl/screen/d7c6d08c-a660-460d-8366-a228f1a0bcc3?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=5ba5b284-ac8d-47e7-a41a-0d9ce3339457&amp;item_source_id=4632
@@ -95,17 +95,18 @@ https://bilety.helios.pl/screen/e2dedf45-670b-4e2e-91c2-5995eab54ba7?cinemaId=40
 https://bilety.helios.pl/screen/ec4f9611-433f-4ced-a2ac-0508a96fe03d?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=7033cbe0-3c53-4392-b7bb-9805055b3eae&amp;item_source_id=2976
 https://bilety.helios.pl/screen/f773ac1a-5cbd-446a-acdc-ec201ebd7598?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=5ba5b284-ac8d-47e7-a41a-0d9ce3339457&amp;item_source_id=4632
 https://bilety.helios.pl/screen/faac255d-2c5b-4740-a426-acf23cb6faf2?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=f12f0280-ce2e-4776-928e-222d038b4955&amp;item_source_id=4626
+https://bilety.helios.pl/screen/fe52c2f1-786b-4225-a3ce-f3fba8da29fb?cinemaId=409eac78-9718-4fa3-b590-d1e1fb60892d&amp;backUrl=https%3A%2F%2Fhelios.pl%2Frzeszow%2Fkino-helios-galeria%2Frepertuar&amp;item_id=bde1304e-51ac-41a0-8f23-1c4ab3151403&amp;item_source_id=4754
 https://helios.pl/rzeszow/kino-helios-galeria/repertuar
 -- script sources
-/_assets/0c9e36d.js
-/_assets/47c69bc.js
-/_assets/7afe607.js
-/_assets/7ea4679.js
-/_assets/866847c.js
-/_assets/a9b526f.js
-/_assets/ac1e37a.js
-/_assets/d37fa8b.js
-/_assets/d99d6bc.js
+/_assets/0ccf58a.modern.js
+/_assets/4dfac37.modern.js
+/_assets/507166b.modern.js
+/_assets/558f2b7.modern.js
+/_assets/6061293.modern.js
+/_assets/a14a34f.modern.js
+/_assets/a16ff96.modern.js
+/_assets/a3b822b.modern.js
+/_assets/d852c32.modern.js
 https://squid.gazeta.pl/bdtrck/getScript/bluewhale?src=15
 https://www.googletagservices.com/tag/js/gpt.js
 -- __NEXT_DATA__ (first 4000 chars)
