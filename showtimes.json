@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T01:34:34+00:00",
+"updated": "2026-12-17T08:34:02+00:00",
 "cinemas": {
 "jaroslaw": {
 "name": "Kino na Biegunach",
@@ -42,7 +42,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62647&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
 "room": 3,
-"free": 46,
+"free": 51,
 "total": 130
 },
 {
@@ -1576,7 +1576,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62744&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
 "room": 2,
-"free": 141,
+"free": 140,
 "total": 142
 },
 {
@@ -1901,7 +1901,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62775&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22036&mode=thumb",
 "room": 4,
-"free": 140,
+"free": 142,
 "total": 142
 },
 {
@@ -3854,32 +3854,6 @@
 "city": "Rzeszów",
 "shows": [
 {
-"id": "46373",
-"date": "2026-12-17",
-"time": "08:30",
-"title": "Asteriks i Obeliks: Królestwo Nubii (2D, Dub)",
-"lang": "DUB",
-"min": 86,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46373&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2831&mode=thumb",
-"free": 518,
-"total": 518,
-"room": "Widowiskowa"
-},
-{
-"id": "46365",
-"date": "2026-12-17",
-"time": "09:00",
-"title": "Mój pies Barry (2D, Dub)",
-"lang": "DUB",
-"min": 97,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46365&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2816&mode=thumb",
-"free": 16,
-"total": 44,
-"room": "Czerwona"
-},
-{
 "id": "46351",
 "date": "2026-12-17",
 "time": "10:00",
@@ -3888,9 +3862,22 @@
 "min": 110,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46351&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2791&mode=thumb",
-"free": 518,
+"free": 517,
 "total": 518,
 "room": "Widowiskowa"
+},
+{
+"id": "46366",
+"date": "2026-12-17",
+"time": "10:00",
+"title": "Avengers: Doomsday (2D, Dub)",
+"lang": "DUB",
+"min": 150,
+"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46366&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2848&mode=thumb",
+"free": 20,
+"total": 44,
+"room": "Niebieska"
 },
 {
 "id": "46367",
@@ -4070,7 +4057,7 @@
 "min": 105,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46358&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2838&mode=thumb",
-"free": 44,
+"free": 42,
 "total": 44,
 "room": "Czerwona"
 },
@@ -4629,7 +4616,7 @@
 "min": 150,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46413&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2848&mode=thumb",
-"free": 41,
+"free": 39,
 "total": 44,
 "room": "Niebieska"
 },
