@@ -1,154 +1,11 @@
 {
-"updated": "2026-12-18T08:19:18+00:00",
+"updated": "2026-12-18T15:07:36+00:00",
 "cinemas": {
 "jaroslaw": {
 "name": "Kino na Biegunach",
 "short": "Biegunach",
 "city": "Jarosław",
 "shows": [
-{
-"id": "62668",
-"date": "2026-12-18",
-"time": "09:15",
-"title": "IGRZYSKA ŚMIERCI: WSCHÓD SŁOŃCA W DNIU DOŻYNEK",
-"lang": "DUB",
-"min": 158,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62668&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22018&mode=thumb",
-"room": 3,
-"free": 95,
-"total": 130
-},
-{
-"id": "62662",
-"date": "2026-12-18",
-"time": "10:00",
-"title": "AVENGERS: DOOMSDAY",
-"lang": "3D, DUB",
-"min": 175,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62662&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22016&mode=thumb",
-"room": 1,
-"free": 163,
-"total": 164
-},
-{
-"id": "62678",
-"date": "2026-12-18",
-"time": "10:00",
-"title": "DIUNA: CZĘŚĆ TRZECIA",
-"lang": "DUB",
-"min": 151,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62678&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22036&mode=thumb",
-"room": 5,
-"free": 156,
-"total": 157
-},
-{
-"id": "62665",
-"date": "2026-12-18",
-"time": "10:15",
-"title": "HOKUS: KRÓLESTWO MAGII",
-"lang": "DUB",
-"min": 110,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62665&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22022&mode=thumb",
-"room": 2,
-"free": 142,
-"total": 142
-},
-{
-"id": "62674",
-"date": "2026-12-18",
-"time": "12:30",
-"title": "STRUŚ PĘDZIWIATR I ZEMSTA KOJOTA",
-"lang": "DUB",
-"min": 105,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62674&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22020&mode=thumb",
-"room": 4,
-"free": 142,
-"total": 142
-},
-{
-"id": "62666",
-"date": "2026-12-18",
-"time": "12:45",
-"title": "AVENGERS: DOOMSDAY",
-"lang": "NAP",
-"min": 175,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62666&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22017&mode=thumb",
-"room": 2,
-"free": 135,
-"total": 142
-},
-{
-"id": "62669",
-"date": "2026-12-18",
-"time": "13:15",
-"title": "CHMURKA I BURZA",
-"lang": "DUB",
-"min": 50,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62669&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22031&mode=thumb",
-"room": 3,
-"free": 120,
-"total": 130
-},
-{
-"id": "62679",
-"date": "2026-12-18",
-"time": "13:30",
-"title": "DIUNA: CZĘŚĆ TRZECIA",
-"lang": "DUB",
-"min": 151,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62679&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22036&mode=thumb",
-"room": 5,
-"free": 150,
-"total": 157
-},
-{
-"id": "62663",
-"date": "2026-12-18",
-"time": "13:45",
-"title": "AVENGERS: DOOMSDAY",
-"lang": "3D, DUB",
-"min": 175,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62663&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22016&mode=thumb",
-"room": 1,
-"free": 158,
-"total": 164
-},
-{
-"id": "62670",
-"date": "2026-12-18",
-"time": "14:45",
-"title": "ASTERIKS I OBELIKS: KRÓLESTWO NUBII",
-"lang": "DUB",
-"min": 87,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62670&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22030&mode=thumb",
-"room": 3,
-"free": 120,
-"total": 130
-},
-{
-"id": "62675",
-"date": "2026-12-18",
-"time": "16:00",
-"title": "EBENEZER SCROOGE. OPOWIEŚĆ WIGILIJNA",
-"lang": "DUB",
-"min": 116,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62675&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22013&mode=thumb",
-"room": 4,
-"free": 140,
-"total": 142
-},
 {
 "id": "62667",
 "date": "2026-12-18",
@@ -159,7 +16,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62667&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
 "room": 2,
-"free": 109,
+"free": 74,
 "total": 142
 },
 {
@@ -185,7 +42,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62680&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22035&mode=thumb",
 "room": 5,
-"free": 142,
+"free": 135,
 "total": 157
 },
 {
@@ -198,7 +55,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61986&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22016&mode=thumb",
 "room": 1,
-"free": 58,
+"free": 42,
 "total": 164
 },
 {
@@ -224,7 +81,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61987&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22017&mode=thumb",
 "room": 2,
-"free": 51,
+"free": 46,
 "total": 142
 },
 {
@@ -250,7 +107,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62672&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22035&mode=thumb",
 "room": 3,
-"free": 118,
+"free": 117,
 "total": 130
 },
 {
@@ -263,7 +120,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62664&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
 "room": 1,
-"free": 126,
+"free": 112,
 "total": 164
 },
 {
@@ -276,7 +133,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62677&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22017&mode=thumb",
 "room": 4,
-"free": 124,
+"free": 121,
 "total": 142
 },
 {
@@ -367,7 +224,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62685&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22017&mode=thumb",
 "room": 2,
-"free": 135,
+"free": 132,
 "total": 142
 },
 {
@@ -393,7 +250,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62697&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22036&mode=thumb",
 "room": 5,
-"free": 152,
+"free": 151,
 "total": 157
 },
 {
@@ -406,7 +263,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62682&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22016&mode=thumb",
 "room": 1,
-"free": 152,
+"free": 150,
 "total": 164
 },
 {
@@ -445,7 +302,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62686&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
 "room": 2,
-"free": 125,
+"free": 118,
 "total": 142
 },
 {
@@ -510,7 +367,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61989&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22017&mode=thumb",
 "room": 2,
-"free": 58,
+"free": 55,
 "total": 142
 },
 {
@@ -549,7 +406,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62683&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
 "room": 1,
-"free": 141,
+"free": 137,
 "total": 164
 },
 {
@@ -640,7 +497,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62704&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22017&mode=thumb",
 "room": 2,
-"free": 136,
+"free": 134,
 "total": 142
 },
 {
@@ -679,7 +536,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62701&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22016&mode=thumb",
 "room": 1,
-"free": 150,
+"free": 147,
 "total": 164
 },
 {
@@ -705,7 +562,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61979&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22014&mode=thumb",
 "room": 4,
-"free": 112,
+"free": 107,
 "total": 142
 },
 {
@@ -783,7 +640,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=61991&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22017&mode=thumb",
 "room": 2,
-"free": 76,
+"free": 74,
 "total": 142
 },
 {
@@ -835,7 +692,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62730&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22020&mode=thumb",
 "room": 4,
-"free": 73,
+"free": 68,
 "total": 142
 },
 {
@@ -874,7 +731,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62725&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22013&mode=thumb",
 "room": 3,
-"free": 23,
+"free": 12,
 "total": 130
 },
 {
@@ -1251,7 +1108,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62744&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
 "room": 2,
-"free": 140,
+"free": 138,
 "total": 142
 },
 {
@@ -1602,7 +1459,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62779&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22035&mode=thumb",
 "room": 5,
-"free": 154,
+"free": 152,
 "total": 157
 },
 {
@@ -1615,7 +1472,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62771&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22013&mode=thumb",
 "room": 3,
-"free": 120,
+"free": 118,
 "total": 130
 },
 {
@@ -1628,7 +1485,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62762&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
 "room": 1,
-"free": 159,
+"free": 161,
 "total": 164
 }
 ]
@@ -2363,7 +2220,7 @@
 "date": "2026-12-20",
 "time": "20:30",
 "title": "Diuna: Część trzecia",
-"lang": "DUB",
+"lang": "NAP",
 "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/100768"
 },
 {
@@ -3284,123 +3141,6 @@
 "city": "Rzeszów",
 "shows": [
 {
-"id": "46376",
-"date": "2026-12-18",
-"time": "09:30",
-"title": "Warsztat Świętego Mikołaja (2D, Dub)",
-"lang": "DUB",
-"min": 75,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46376&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2825&mode=thumb",
-"free": 433,
-"total": 518,
-"room": "Widowiskowa"
-},
-{
-"id": "46380",
-"date": "2026-12-18",
-"time": "10:00",
-"title": "Przepis na święta",
-"lang": "PL",
-"min": 110,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46380&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2791&mode=thumb",
-"free": 19,
-"total": 44,
-"room": "Czerwona"
-},
-{
-"id": "46377",
-"date": "2026-12-18",
-"time": "11:00",
-"title": "Warsztat Świętego Mikołaja (2D, Dub)",
-"lang": "DUB",
-"min": 75,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46377&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2825&mode=thumb",
-"free": 518,
-"total": 518,
-"room": "Widowiskowa"
-},
-{
-"id": "45490",
-"date": "2026-12-18",
-"time": "12:00",
-"title": "Diuna: Część trzecia",
-"lang": "NAP",
-"min": 140,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45490&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
-"free": 43,
-"total": 44,
-"room": "Niebieska"
-},
-{
-"id": "46382",
-"date": "2026-12-18",
-"time": "12:15",
-"title": "Odwilż",
-"lang": "NAP",
-"min": 108,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46382&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2847&mode=thumb",
-"free": 43,
-"total": 44,
-"room": "Czerwona"
-},
-{
-"id": "46379",
-"date": "2026-12-18",
-"time": "12:30",
-"title": "Avengers: Doomsday (2D, Dub)",
-"lang": "DUB",
-"min": 150,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46379&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2848&mode=thumb",
-"free": 518,
-"total": 518,
-"room": "Widowiskowa"
-},
-{
-"id": "46384",
-"date": "2026-12-18",
-"time": "14:30",
-"title": "Pikkuli i Świąteczny Renifer (2D, Dub)",
-"lang": "DUB",
-"min": 80,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46384&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2818&mode=thumb",
-"free": 44,
-"total": 44,
-"room": "Czerwona"
-},
-{
-"id": "46387",
-"date": "2026-12-18",
-"time": "14:40",
-"title": "Wiklinowy mąż",
-"lang": "NAP",
-"min": 105,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46387&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2838&mode=thumb",
-"free": 42,
-"total": 44,
-"room": "Niebieska"
-},
-{
-"id": "46378",
-"date": "2026-12-18",
-"time": "15:00",
-"title": "Warsztat Świętego Mikołaja (2D, Dub)",
-"lang": "DUB",
-"min": 75,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46378&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2825&mode=thumb",
-"free": 518,
-"total": 518,
-"room": "Widowiskowa"
-},
-{
 "id": "46385",
 "date": "2026-12-18",
 "time": "16:15",
@@ -3409,7 +3149,7 @@
 "min": 105,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46385&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2838&mode=thumb",
-"free": 40,
+"free": 35,
 "total": 44,
 "room": "Czerwona"
 },
@@ -3430,12 +3170,12 @@
 "id": "45488",
 "date": "2026-12-18",
 "time": "17:00",
-"title": "Diuna: Część trzecia",
+"title": "Diuna: Część trzecia (Napisy)",
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45488&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
-"free": 502,
+"free": 500,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -3461,7 +3201,7 @@
 "min": 150,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46389&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2849&mode=thumb",
-"free": 30,
+"free": 25,
 "total": 44,
 "room": "Niebieska"
 },
@@ -3469,12 +3209,12 @@
 "id": "45489",
 "date": "2026-12-18",
 "time": "20:00",
-"title": "Diuna: Część trzecia",
+"title": "Diuna: Część trzecia (Napisy)",
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45489&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
-"free": 486,
+"free": 484,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -3534,7 +3274,7 @@
 "id": "45493",
 "date": "2026-12-19",
 "time": "12:00",
-"title": "Diuna: Część trzecia",
+"title": "Diuna: Część trzecia (Napisy)",
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45493&typetran=0",
@@ -3612,12 +3352,12 @@
 "id": "45491",
 "date": "2026-12-19",
 "time": "17:00",
-"title": "Diuna: Część trzecia",
+"title": "Diuna: Część trzecia (Napisy)",
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45491&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
-"free": 474,
+"free": 464,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -3643,7 +3383,7 @@
 "min": 150,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46402&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2849&mode=thumb",
-"free": 23,
+"free": 21,
 "total": 44,
 "room": "Niebieska"
 },
@@ -3664,12 +3404,12 @@
 "id": "46400",
 "date": "2026-12-19",
 "time": "20:30",
-"title": "Diuna: Część trzecia",
+"title": "Diuna: Część trzecia (Napisy)",
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46400&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
-"free": 42,
+"free": 39,
 "total": 44,
 "room": "Niebieska"
 },
@@ -3729,7 +3469,7 @@
 "id": "45496",
 "date": "2026-12-20",
 "time": "12:00",
-"title": "Diuna: Część trzecia",
+"title": "Diuna: Część trzecia (Napisy)",
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45496&typetran=0",
@@ -3820,7 +3560,7 @@
 "id": "45494",
 "date": "2026-12-20",
 "time": "17:00",
-"title": "Diuna: Część trzecia",
+"title": "Diuna: Część trzecia (Napisy)",
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45494&typetran=0",
@@ -3859,7 +3599,7 @@
 "id": "45495",
 "date": "2026-12-20",
 "time": "20:00",
-"title": "Diuna: Część trzecia",
+"title": "Diuna: Część trzecia (Napisy)",
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45495&typetran=0",
@@ -3911,7 +3651,7 @@
 "id": "45499",
 "date": "2026-12-21",
 "time": "12:00",
-"title": "Diuna: Część trzecia",
+"title": "Diuna: Część trzecia (Napisy)",
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45499&typetran=0",
@@ -4015,7 +3755,7 @@
 "id": "45497",
 "date": "2026-12-21",
 "time": "17:00",
-"title": "Diuna: Część trzecia",
+"title": "Diuna: Część trzecia (Napisy)",
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45497&typetran=0",
@@ -4054,7 +3794,7 @@
 "id": "45498",
 "date": "2026-12-21",
 "time": "20:00",
-"title": "Diuna: Część trzecia",
+"title": "Diuna: Część trzecia (Napisy)",
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45498&typetran=0",
@@ -4119,7 +3859,7 @@
 "id": "45502",
 "date": "2026-12-22",
 "time": "12:00",
-"title": "Diuna: Część trzecia",
+"title": "Diuna: Część trzecia (Napisy)",
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45502&typetran=0",
@@ -4210,7 +3950,7 @@
 "id": "45500",
 "date": "2026-12-22",
 "time": "17:00",
-"title": "Diuna: Część trzecia",
+"title": "Diuna: Część trzecia (Napisy)",
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45500&typetran=0",
@@ -4249,7 +3989,7 @@
 "id": "45501",
 "date": "2026-12-22",
 "time": "20:00",
-"title": "Diuna: Część trzecia",
+"title": "Diuna: Część trzecia (Napisy)",
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45501&typetran=0",
@@ -4314,7 +4054,7 @@
 "id": "45505",
 "date": "2026-12-23",
 "time": "12:00",
-"title": "Diuna: Część trzecia",
+"title": "Diuna: Część trzecia (Napisy)",
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45505&typetran=0",
@@ -4405,7 +4145,7 @@
 "id": "45503",
 "date": "2026-12-23",
 "time": "17:00",
-"title": "Diuna: Część trzecia",
+"title": "Diuna: Część trzecia (Napisy)",
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45503&typetran=0",
@@ -4444,7 +4184,7 @@
 "id": "45504",
 "date": "2026-12-23",
 "time": "20:00",
-"title": "Diuna: Część trzecia",
+"title": "Diuna: Część trzecia (Napisy)",
 "lang": "NAP",
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45504&typetran=0",
@@ -4488,7 +4228,7 @@
 "min": 120,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46368&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2843&mode=thumb",
-"free": 498,
+"free": 496,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -4514,7 +4254,7 @@
 "min": 108,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46370&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2846&mode=thumb",
-"free": 430,
+"free": 428,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -4527,7 +4267,7 @@
 "min": 88,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46371&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2845&mode=thumb",
-"free": 443,
+"free": 439,
 "total": 518,
 "room": "Widowiskowa"
 },
