@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T21:38:11+00:00",
+"updated": "2026-12-21T01:18:47+00:00",
 "cinemas": {
 "jaroslaw": {
 "name": "Kino na Biegunach",
@@ -510,7 +510,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62758&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22035&mode=thumb",
 "room": 5,
-"free": 148,
+"free": 146,
 "total": 157
 },
 {
@@ -627,7 +627,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62764&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22017&mode=thumb",
 "room": 2,
-"free": 140,
+"free": 138,
 "total": 142
 },
 {
@@ -731,7 +731,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62778&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22035&mode=thumb",
 "room": 5,
-"free": 145,
+"free": 144,
 "total": 157
 },
 {
@@ -783,7 +783,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62779&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22035&mode=thumb",
 "room": 5,
-"free": 144,
+"free": 142,
 "total": 157
 },
 {
@@ -819,286 +819,6 @@
 "short": "Multikino",
 "city": "Rzeszów",
 "shows": [
-{
-"date": "2026-12-20",
-"time": "09:20",
-"title": "Avengers: Doomsday",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/100828"
-},
-{
-"date": "2026-12-20",
-"time": "09:30",
-"title": "Avengers: Doomsday",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/100782"
-},
-{
-"date": "2026-12-20",
-"time": "10:40",
-"title": "Avengers: Doomsday",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/96104"
-},
-{
-"date": "2026-12-20",
-"time": "11:50",
-"title": "Avengers: Doomsday",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/96102"
-},
-{
-"date": "2026-12-20",
-"time": "12:50",
-"title": "Avengers: Doomsday",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/100783"
-},
-{
-"date": "2026-12-20",
-"time": "13:30",
-"title": "Avengers: Doomsday",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/94153"
-},
-{
-"date": "2026-12-20",
-"time": "14:20",
-"title": "Avengers: Doomsday",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/96105"
-},
-{
-"date": "2026-12-20",
-"time": "15:20",
-"title": "Avengers: Doomsday",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/94164"
-},
-{
-"date": "2026-12-20",
-"time": "16:10",
-"title": "Avengers: Doomsday",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/100785"
-},
-{
-"date": "2026-12-20",
-"time": "16:50",
-"title": "Avengers: Doomsday",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/100854"
-},
-{
-"date": "2026-12-20",
-"time": "17:00",
-"title": "Avengers: Doomsday",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/96101"
-},
-{
-"date": "2026-12-20",
-"time": "18:00",
-"title": "Avengers: Doomsday",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/94145"
-},
-{
-"date": "2026-12-20",
-"time": "19:00",
-"title": "Avengers: Doomsday",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/94162"
-},
-{
-"date": "2026-12-20",
-"time": "19:30",
-"title": "Avengers: Doomsday",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/100784"
-},
-{
-"date": "2026-12-20",
-"time": "20:10",
-"title": "Avengers: Doomsday",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/100855"
-},
-{
-"date": "2026-12-20",
-"time": "20:40",
-"title": "Avengers: Doomsday",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/94154"
-},
-{
-"date": "2026-12-20",
-"time": "21:25",
-"title": "Avengers: Doomsday",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/100817"
-},
-{
-"date": "2026-12-20",
-"time": "10:30",
-"title": "Diuna: Część trzecia",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/96071"
-},
-{
-"date": "2026-12-20",
-"time": "11:30",
-"title": "Diuna: Część trzecia",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/96089"
-},
-{
-"date": "2026-12-20",
-"time": "12:40",
-"title": "Diuna: Część trzecia",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/96080"
-},
-{
-"date": "2026-12-20",
-"time": "13:50",
-"title": "Diuna: Część trzecia",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/96070"
-},
-{
-"date": "2026-12-20",
-"time": "14:50",
-"title": "Diuna: Część trzecia",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/96092"
-},
-{
-"date": "2026-12-20",
-"time": "16:00",
-"title": "Diuna: Część trzecia",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/96081"
-},
-{
-"date": "2026-12-20",
-"time": "17:10",
-"title": "Diuna: Część trzecia",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/96069"
-},
-{
-"date": "2026-12-20",
-"time": "18:10",
-"title": "Diuna: Część trzecia",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/96091"
-},
-{
-"date": "2026-12-20",
-"time": "19:20",
-"title": "Diuna: Część trzecia",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/96082"
-},
-{
-"date": "2026-12-20",
-"time": "19:45",
-"title": "Diuna: Część trzecia",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/100882"
-},
-{
-"date": "2026-12-20",
-"time": "20:30",
-"title": "Diuna: Część trzecia",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/100768"
-},
-{
-"date": "2026-12-20",
-"time": "21:30",
-"title": "Diuna: Część trzecia",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/100804"
-},
-{
-"date": "2026-12-20",
-"time": "09:10",
-"title": "Ebenezer Scrooge. Opowieść wigilijna",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002885/100841"
-},
-{
-"date": "2026-12-20",
-"time": "11:20",
-"title": "Ebenezer Scrooge. Opowieść wigilijna",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002885/100853"
-},
-{
-"date": "2026-12-20",
-"time": "14:05",
-"title": "Ebenezer Scrooge. Opowieść wigilijna",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002885/100856"
-},
-{
-"date": "2026-12-20",
-"time": "09:05",
-"title": "Hokus: Królestwo magii",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002827/100805"
-},
-{
-"date": "2026-12-20",
-"time": "12:00",
-"title": "Hokus: Królestwo magii",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002827/100881"
-},
-{
-"date": "2026-12-20",
-"time": "09:45",
-"title": "Asteriks i Obeliks: Królestwo Nubii",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002853/100884"
-},
-{
-"date": "2026-12-20",
-"time": "14:30",
-"title": "Asteriks i Obeliks: Królestwo Nubii",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002853/100885"
-},
-{
-"date": "2026-12-20",
-"time": "09:25",
-"title": "Pikkuli i Świąteczny Renifer",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003001/100852"
-},
-{
-"date": "2026-12-20",
-"time": "09:15",
-"title": "Chmurka i Burza",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002869/100767"
-},
-{
-"date": "2026-12-20",
-"time": "10:00",
-"title": "Igrzyska śmierci: Wschód słońca w dniu dożynek",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002525/100752"
-},
-{
-"date": "2026-12-20",
-"time": "16:40",
-"title": "Violetta Villas",
-"lang": "",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002735/100883"
-},
 {
 "date": "2026-12-21",
 "time": "09:20",
@@ -2260,6 +1980,209 @@
 "title": "Adam",
 "lang": "",
 "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002876/99888"
+},
+{
+"date": "2026-12-27",
+"time": "10:20",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/99819"
+},
+{
+"date": "2026-12-27",
+"time": "11:20",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/99842"
+},
+{
+"date": "2026-12-27",
+"time": "12:30",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/99871"
+},
+{
+"date": "2026-12-27",
+"time": "13:40",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/99820"
+},
+{
+"date": "2026-12-27",
+"time": "14:40",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/99843"
+},
+{
+"date": "2026-12-27",
+"time": "15:50",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/99872"
+},
+{
+"date": "2026-12-27",
+"time": "17:00",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/99821"
+},
+{
+"date": "2026-12-27",
+"time": "18:00",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/99844"
+},
+{
+"date": "2026-12-27",
+"time": "19:10",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/99873"
+},
+{
+"date": "2026-12-27",
+"time": "20:20",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/99822"
+},
+{
+"date": "2026-12-27",
+"time": "21:20",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/99845"
+},
+{
+"date": "2026-12-27",
+"time": "10:45",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/99830"
+},
+{
+"date": "2026-12-27",
+"time": "11:45",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/99864"
+},
+{
+"date": "2026-12-27",
+"time": "13:00",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/99879"
+},
+{
+"date": "2026-12-27",
+"time": "14:10",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/99831"
+},
+{
+"date": "2026-12-27",
+"time": "16:20",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/99880"
+},
+{
+"date": "2026-12-27",
+"time": "17:30",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/99832"
+},
+{
+"date": "2026-12-27",
+"time": "18:30",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/99865"
+},
+{
+"date": "2026-12-27",
+"time": "19:40",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/99881"
+},
+{
+"date": "2026-12-27",
+"time": "20:50",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/99833"
+},
+{
+"date": "2026-12-27",
+"time": "10:00",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/99809"
+},
+{
+"date": "2026-12-27",
+"time": "11:35",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/99853"
+},
+{
+"date": "2026-12-27",
+"time": "12:45",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/99810"
+},
+{
+"date": "2026-12-27",
+"time": "14:25",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/99854"
+},
+{
+"date": "2026-12-27",
+"time": "15:30",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/99811"
+},
+{
+"date": "2026-12-27",
+"time": "17:15",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/99855"
+},
+{
+"date": "2026-12-27",
+"time": "18:15",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/99812"
+},
+{
+"date": "2026-12-27",
+"time": "20:00",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/99856"
+},
+{
+"date": "2026-12-27",
+"time": "15:15",
+"title": "Adam",
+"lang": "",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002876/99887"
 }
 ]
 },
@@ -2420,7 +2343,7 @@
 "min": 105,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46423&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2838&mode=thumb",
-"free": 37,
+"free": 36,
 "total": 44,
 "room": "Czerwona"
 },
@@ -2951,174 +2874,6 @@
 "short": "Helios",
 "city": "Rzeszów",
 "shows": [
-{
-"date": "2026-12-20",
-"time": "10:00",
-"title": "Avengers: Doomsday",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-20",
-"time": "10:20",
-"title": "Avengers: Doomsday",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-20",
-"time": "12:00",
-"title": "Avengers: Doomsday",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-20",
-"time": "14:30",
-"title": "Avengers: Doomsday",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-20",
-"time": "15:15",
-"title": "Avengers: Doomsday",
-"lang": "NAP",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-20",
-"time": "16:30",
-"title": "Avengers: Doomsday",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-20",
-"time": "17:00",
-"title": "Avengers: Doomsday",
-"lang": "NAP",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-20",
-"time": "18:30",
-"title": "Avengers: Doomsday",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-20",
-"time": "19:45",
-"title": "Avengers: Doomsday",
-"lang": "NAP",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-20",
-"time": "21:00",
-"title": "Avengers: Doomsday",
-"lang": "NAP",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-20",
-"time": "11:20",
-"title": "Diuna: Część trzecia",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-20",
-"time": "12:30",
-"title": "Diuna: Część trzecia",
-"lang": "NAP",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-20",
-"time": "13:15",
-"title": "Diuna: Część trzecia",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-20",
-"time": "13:50",
-"title": "Diuna: Część trzecia",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-20",
-"time": "15:45",
-"title": "Diuna: Część trzecia",
-"lang": "NAP",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-20",
-"time": "17:50",
-"title": "Diuna: Część trzecia",
-"lang": "NAP",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-20",
-"time": "19:00",
-"title": "Diuna: Część trzecia",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-20",
-"time": "20:30",
-"title": "Diuna: Część trzecia",
-"lang": "NAP",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-20",
-"time": "10:30",
-"title": "Chmurka i Burza",
-"lang": "",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-20",
-"time": "10:30",
-"title": "Warsztat Świętego Mikołaja",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-20",
-"time": "18:15",
-"title": "Ebenezer Scrooge. Opowieść wigilijna",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-20",
-"time": "12:20",
-"title": "Hokus: Królestwo magii",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-20",
-"time": "20:50",
-"title": "Igrzyska śmierci: Wschód słońca w dniu dożynek",
-"lang": "NAP",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-20",
-"time": "10:10",
-"title": "Asteriks i Obeliks: Królestwo Nubii",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
 {
 "date": "2026-12-21",
 "time": "08:15",
