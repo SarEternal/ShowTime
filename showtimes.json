@@ -1,24 +1,11 @@
 {
-"updated": "2026-12-21T01:18:47+00:00",
+"updated": "2026-12-21T08:54:29+00:00",
 "cinemas": {
 "jaroslaw": {
 "name": "Kino na Biegunach",
 "short": "Biegunach",
 "city": "Jarosław",
 "shows": [
-{
-"id": "62730",
-"date": "2026-12-21",
-"time": "09:00",
-"title": "STRUŚ PĘDZIWIATR I ZEMSTA KOJOTA",
-"lang": "DUB",
-"min": 105,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62730&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22020&mode=thumb",
-"room": 4,
-"free": 68,
-"total": 142
-},
 {
 "id": "62718",
 "date": "2026-12-21",
@@ -29,7 +16,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62718&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22016&mode=thumb",
 "room": 1,
-"free": 158,
+"free": 151,
 "total": 164
 },
 {
@@ -68,7 +55,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62722&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
 "room": 2,
-"free": 89,
+"free": 86,
 "total": 142
 },
 {
@@ -263,7 +250,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62721&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
 "room": 1,
-"free": 147,
+"free": 145,
 "total": 164
 },
 {
@@ -497,7 +484,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62745&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22017&mode=thumb",
 "room": 2,
-"free": 121,
+"free": 118,
 "total": 142
 },
 {
@@ -705,7 +692,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62765&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
 "room": 2,
-"free": 135,
+"free": 133,
 "total": 142
 },
 {
@@ -2192,19 +2179,6 @@
 "city": "Rzeszów",
 "shows": [
 {
-"id": "46418",
-"date": "2026-12-21",
-"time": "09:30",
-"title": "Mój pies Barry (2D, Dub)",
-"lang": "DUB",
-"min": 97,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46418&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2816&mode=thumb",
-"free": 27,
-"total": 44,
-"room": "Czerwona"
-},
-{
 "id": "46415",
 "date": "2026-12-21",
 "time": "11:00",
@@ -2356,7 +2330,7 @@
 "min": 150,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46426&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2849&mode=thumb",
-"free": 27,
+"free": 26,
 "total": 44,
 "room": "Niebieska"
 },
@@ -2564,7 +2538,7 @@
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45501&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
-"free": 516,
+"free": 512,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -2837,7 +2811,7 @@
 "min": 108,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46370&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2846&mode=thumb",
-"free": 424,
+"free": 422,
 "total": 518,
 "room": "Widowiskowa"
 },
