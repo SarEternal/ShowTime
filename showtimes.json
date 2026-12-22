@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T02:11:59+00:00",
+"updated": "2026-12-22T08:54:07+00:00",
 "cinemas": {
 "jaroslaw": {
 "name": "Kino na Biegunach",
@@ -16,7 +16,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62738&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22016&mode=thumb",
 "room": 1,
-"free": 156,
+"free": 148,
 "total": 164
 },
 {
@@ -94,7 +94,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62743&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22017&mode=thumb",
 "room": 2,
-"free": 135,
+"free": 127,
 "total": 142
 },
 {
@@ -172,7 +172,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62744&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
 "room": 2,
-"free": 117,
+"free": 112,
 "total": 142
 },
 {
@@ -224,7 +224,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62754&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22036&mode=thumb",
 "room": 4,
-"free": 142,
+"free": 140,
 "total": 142
 },
 {
@@ -237,7 +237,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62745&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22017&mode=thumb",
 "room": 2,
-"free": 109,
+"free": 105,
 "total": 142
 },
 {
@@ -276,7 +276,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62741&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
 "room": 1,
-"free": 158,
+"free": 123,
 "total": 164
 },
 {
@@ -445,7 +445,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62765&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
 "room": 2,
-"free": 133,
+"free": 129,
 "total": 142
 },
 {
@@ -1652,19 +1652,6 @@
 "city": "Rzeszów",
 "shows": [
 {
-"id": "46437",
-"date": "2026-12-22",
-"time": "09:00",
-"title": "Hokus: Królestwo magii (2D, Dub)",
-"lang": "DUB",
-"min": 109,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46437&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2799&mode=thumb",
-"free": 518,
-"total": 518,
-"room": "Widowiskowa"
-},
-{
 "id": "46454",
 "date": "2026-12-22",
 "time": "10:00",
@@ -1673,7 +1660,7 @@
 "min": 126,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46454&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2792&mode=thumb",
-"free": 24,
+"free": 39,
 "total": 44,
 "room": "Niebieska"
 },
@@ -2063,7 +2050,7 @@
 "min": 170,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45255&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2772&mode=thumb",
-"free": 448,
+"free": 446,
 "total": 518,
 "room": "Widowiskowa"
 },
