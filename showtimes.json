@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T17:26:15+00:00",
+"updated": "2026-12-24T23:02:37+00:00",
 "cinemas": {
 "jaroslaw": {
 "name": "Kino na Biegunach",
@@ -55,7 +55,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62786&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22035&mode=thumb",
 "room": 4,
-"free": 135,
+"free": 134,
 "total": 142
 },
 {
@@ -94,7 +94,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62783&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
 "room": 2,
-"free": 142,
+"free": 136,
 "total": 142
 },
 {
@@ -211,7 +211,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62799&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22013&mode=thumb",
 "room": 3,
-"free": 128,
+"free": 123,
 "total": 130
 },
 {
@@ -367,7 +367,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62802&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22036&mode=thumb",
 "room": 3,
-"free": 130,
+"free": 128,
 "total": 130
 },
 {
@@ -406,7 +406,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62811&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22039&mode=thumb",
 "room": 5,
-"free": 154,
+"free": 151,
 "total": 157
 },
 {
@@ -1498,7 +1498,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62898&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22038&mode=thumb",
 "room": 5,
-"free": 156,
+"free": 153,
 "total": 157
 },
 {
@@ -3444,7 +3444,7 @@
 "min": 105,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46459&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2853&mode=thumb",
-"free": 43,
+"free": 37,
 "total": 44,
 "room": "Czerwona"
 },
@@ -3509,7 +3509,7 @@
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46457&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
-"free": 518,
+"free": 515,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -3678,7 +3678,7 @@
 "min": 126,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46477&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2854&mode=thumb",
-"free": 44,
+"free": 39,
 "total": 44,
 "room": "Niebieska"
 },
@@ -3743,7 +3743,7 @@
 "min": 150,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46482&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2849&mode=thumb",
-"free": 38,
+"free": 32,
 "total": 44,
 "room": "Niebieska"
 },
@@ -4458,7 +4458,7 @@
 "min": 88,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46371&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2845&mode=thumb",
-"free": 420,
+"free": 415,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -6917,6 +6917,160 @@
 {
 "date": "2026-12-30",
 "time": "13:50",
+"title": "Hokus: Królestwo magii",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2026-12-31",
+"time": "10:30",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2026-12-31",
+"time": "11:00",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2026-12-31",
+"time": "12:45",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2026-12-31",
+"time": "13:20",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2026-12-31",
+"time": "16:00",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2026-12-31",
+"time": "18:45",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2026-12-31",
+"time": "19:15",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2026-12-31",
+"time": "10:00",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2026-12-31",
+"time": "11:45",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2026-12-31",
+"time": "14:30",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2026-12-31",
+"time": "17:00",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2026-12-31",
+"time": "10:10",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2026-12-31",
+"time": "13:50",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2026-12-31",
+"time": "15:40",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2026-12-31",
+"time": "18:00",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2026-12-31",
+"time": "10:15",
+"title": "Wanda i jej banda",
+"lang": "",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2026-12-31",
+"time": "14:10",
+"title": "Chmurka i Burza",
+"lang": "",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2026-12-31",
+"time": "17:15",
+"title": "Debiut",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2026-12-31",
+"time": "15:30",
+"title": "Adam",
+"lang": "",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2026-12-31",
+"time": "12:50",
+"title": "Ebenezer Scrooge. Opowieść wigilijna",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2026-12-31",
+"time": "21:10",
+"title": "Òpi",
+"lang": "",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2026-12-31",
+"time": "10:20",
 "title": "Hokus: Królestwo magii",
 "lang": "DUB",
 "url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
