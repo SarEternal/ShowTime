@@ -1,141 +1,11 @@
 {
-"updated": "2026-12-25T13:52:59+00:00",
+"updated": "2026-12-25T19:59:36+00:00",
 "cinemas": {
 "jaroslaw": {
 "name": "Kino na Biegunach",
 "short": "Biegunach",
 "city": "Jarosław",
 "shows": [
-{
-"id": "62784",
-"date": "2026-12-25",
-"time": "15:15",
-"title": "EBENEZER SCROOGE. OPOWIEŚĆ WIGILIJNA",
-"lang": "DUB",
-"min": 116,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62784&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22013&mode=thumb",
-"room": 3,
-"free": 128,
-"total": 130
-},
-{
-"id": "62782",
-"date": "2026-12-25",
-"time": "15:30",
-"title": "WANDA I JEJ BANDA",
-"lang": "DUB",
-"min": 47,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62782&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22037&mode=thumb",
-"room": 2,
-"free": 142,
-"total": 142
-},
-{
-"id": "62780",
-"date": "2026-12-25",
-"time": "15:45",
-"title": "AVENGERS: DOOMSDAY",
-"lang": "3D, DUB",
-"min": 175,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62780&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22016&mode=thumb",
-"room": 1,
-"free": 161,
-"total": 164
-},
-{
-"id": "62786",
-"date": "2026-12-25",
-"time": "16:00",
-"title": "DIUNA: CZĘŚĆ TRZECIA",
-"lang": "NAP",
-"min": 151,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62786&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22035&mode=thumb",
-"room": 4,
-"free": 128,
-"total": 142
-},
-{
-"id": "62788",
-"date": "2026-12-25",
-"time": "16:30",
-"title": "JUMANJI: WIELKA UCIECZKA",
-"lang": "DUB",
-"min": 121,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62788&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22038&mode=thumb",
-"room": 5,
-"free": 147,
-"total": 157
-},
-{
-"id": "62785",
-"date": "2026-12-25",
-"time": "17:45",
-"title": "DIUNA: CZĘŚĆ TRZECIA",
-"lang": "DUB",
-"min": 151,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62785&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22036&mode=thumb",
-"room": 3,
-"free": 130,
-"total": 130
-},
-{
-"id": "62783",
-"date": "2026-12-25",
-"time": "18:00",
-"title": "AVENGERS: DOOMSDAY",
-"lang": "DUB",
-"min": 175,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62783&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
-"room": 2,
-"free": 133,
-"total": 142
-},
-{
-"id": "62781",
-"date": "2026-12-25",
-"time": "19:00",
-"title": "AVENGERS: DOOMSDAY",
-"lang": "NAP",
-"min": 175,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62781&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22017&mode=thumb",
-"room": 1,
-"free": 162,
-"total": 164
-},
-{
-"id": "62787",
-"date": "2026-12-25",
-"time": "19:15",
-"title": "DIUNA: CZĘŚĆ TRZECIA",
-"lang": "NAP",
-"min": 151,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62787&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22035&mode=thumb",
-"room": 4,
-"free": 136,
-"total": 142
-},
-{
-"id": "62789",
-"date": "2026-12-25",
-"time": "19:30",
-"title": "JUMANJI: WIELKA UCIECZKA",
-"lang": "NAP",
-"min": 121,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62789&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22039&mode=thumb",
-"room": 5,
-"free": 156,
-"total": 157
-},
 {
 "id": "62790",
 "date": "2026-12-26",
@@ -211,7 +81,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62799&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22013&mode=thumb",
 "room": 3,
-"free": 123,
+"free": 119,
 "total": 130
 },
 {
@@ -237,7 +107,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62795&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22017&mode=thumb",
 "room": 2,
-"free": 139,
+"free": 137,
 "total": 142
 },
 {
@@ -263,7 +133,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62791&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22016&mode=thumb",
 "room": 1,
-"free": 160,
+"free": 157,
 "total": 164
 },
 {
@@ -289,7 +159,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62809&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22038&mode=thumb",
 "room": 5,
-"free": 152,
+"free": 146,
 "total": 157
 },
 {
@@ -367,7 +237,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62802&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22036&mode=thumb",
 "room": 3,
-"free": 127,
+"free": 125,
 "total": 130
 },
 {
@@ -549,7 +419,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62813&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22016&mode=thumb",
 "room": 1,
-"free": 159,
+"free": 154,
 "total": 164
 },
 {
@@ -627,7 +497,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62814&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22016&mode=thumb",
 "room": 1,
-"free": 160,
+"free": 156,
 "total": 164
 },
 {
@@ -900,7 +770,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62849&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22035&mode=thumb",
 "room": 4,
-"free": 142,
+"free": 138,
 "total": 142
 },
 {
@@ -1537,7 +1407,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62894&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22035&mode=thumb",
 "room": 4,
-"free": 138,
+"free": 137,
 "total": 142
 },
 {
@@ -3628,97 +3498,6 @@
 "city": "Rzeszów",
 "shows": [
 {
-"id": "46455",
-"date": "2026-12-25",
-"time": "15:00",
-"title": "Kroniki lasu. Wildwood (2D, Dub)",
-"lang": "DUB",
-"min": 132,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46455&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2855&mode=thumb",
-"free": 518,
-"total": 518,
-"room": "Widowiskowa"
-},
-{
-"id": "46459",
-"date": "2026-12-25",
-"time": "16:30",
-"title": "Debiut",
-"lang": "NAP",
-"min": 105,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46459&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2853&mode=thumb",
-"free": 36,
-"total": 44,
-"room": "Czerwona"
-},
-{
-"id": "46463",
-"date": "2026-12-25",
-"time": "17:00",
-"title": "Avengers: Doomsday (2D, Dub)",
-"lang": "DUB",
-"min": 150,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46463&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2848&mode=thumb",
-"free": 44,
-"total": 44,
-"room": "Niebieska"
-},
-{
-"id": "46456",
-"date": "2026-12-25",
-"time": "17:30",
-"title": "Jumanji: Wielka ucieczka (2D, Dub)",
-"lang": "DUB",
-"min": 126,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46456&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2854&mode=thumb",
-"free": 515,
-"total": 518,
-"room": "Widowiskowa"
-},
-{
-"id": "46460",
-"date": "2026-12-25",
-"time": "18:30",
-"title": "Behemot!",
-"lang": "NAP",
-"min": 124,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46460&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2852&mode=thumb",
-"free": 43,
-"total": 44,
-"room": "Czerwona"
-},
-{
-"id": "46462",
-"date": "2026-12-25",
-"time": "19:45",
-"title": "Adam",
-"lang": "PL",
-"min": 110,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46462&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2851&mode=thumb",
-"free": 44,
-"total": 44,
-"room": "Niebieska"
-},
-{
-"id": "46457",
-"date": "2026-12-25",
-"time": "20:00",
-"title": "Diuna: Część trzecia (Napisy)",
-"lang": "NAP",
-"min": 140,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46457&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
-"free": 511,
-"total": 518,
-"room": "Widowiskowa"
-},
-{
 "id": "46464",
 "date": "2026-12-26",
 "time": "14:30",
@@ -3766,7 +3545,7 @@
 "min": 105,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46467&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2853&mode=thumb",
-"free": 42,
+"free": 40,
 "total": 44,
 "room": "Czerwona"
 },
@@ -3831,7 +3610,7 @@
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46472&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
-"free": 509,
+"free": 498,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -3870,7 +3649,7 @@
 "min": 132,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46475&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2855&mode=thumb",
-"free": 518,
+"free": 516,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -3961,7 +3740,7 @@
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46481&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
-"free": 518,
+"free": 514,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -4624,7 +4403,7 @@
 "min": 108,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46370&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2846&mode=thumb",
-"free": 404,
+"free": 400,
 "total": 518,
 "room": "Widowiskowa"
 },
