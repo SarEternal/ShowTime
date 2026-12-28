@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T23:57:46+00:00",
+"updated": "2026-12-28T06:29:45+00:00",
 "cinemas": {
 "jaroslaw": {
 "name": "Kino na Biegunach",
@@ -2328,7 +2328,7 @@
 "min": 120,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46368&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2843&mode=thumb",
-"free": 440,
+"free": 438,
 "total": 518,
 "room": "Widowiskowa"
 },
