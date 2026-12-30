@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T21:23:52+00:00",
+"updated": "2026-12-30T02:53:42+00:00",
 "cinemas": {
 "jaroslaw": {
 "name": "Kino na Biegunach",
@@ -29,7 +29,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62886&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22037&mode=thumb",
 "room": 3,
-"free": 127,
+"free": 128,
 "total": 130
 },
 {
@@ -68,7 +68,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62882&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22022&mode=thumb",
 "room": 2,
-"free": 136,
+"free": 133,
 "total": 142
 },
 {
@@ -250,7 +250,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62885&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22017&mode=thumb",
 "room": 2,
-"free": 133,
+"free": 130,
 "total": 142
 },
 {
@@ -289,7 +289,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62881&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
 "room": 1,
-"free": 164,
+"free": 162,
 "total": 164
 },
 {
@@ -523,7 +523,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62900&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22041&mode=thumb",
 "room": 1,
-"free": 158,
+"free": 156,
 "total": 164
 },
 {
@@ -1368,7 +1368,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62992&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22036&mode=thumb",
 "room": 4,
-"free": 142,
+"free": 141,
 "total": 142
 },
 {
@@ -2510,279 +2510,6 @@
 "city": "Rzeszów",
 "shows": [
 {
-"date": "2026-12-29",
-"time": "09:10",
-"title": "Avengers: Doomsday",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101404"
-},
-{
-"date": "2026-12-29",
-"time": "10:25",
-"title": "Avengers: Doomsday",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101427"
-},
-{
-"date": "2026-12-29",
-"time": "12:30",
-"title": "Avengers: Doomsday",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101403"
-},
-{
-"date": "2026-12-29",
-"time": "13:40",
-"title": "Avengers: Doomsday",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101423"
-},
-{
-"date": "2026-12-29",
-"time": "14:40",
-"title": "Avengers: Doomsday",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101306"
-},
-{
-"date": "2026-12-29",
-"time": "15:50",
-"title": "Avengers: Doomsday",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101405"
-},
-{
-"date": "2026-12-29",
-"time": "17:00",
-"title": "Avengers: Doomsday",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101425"
-},
-{
-"date": "2026-12-29",
-"time": "18:00",
-"title": "Avengers: Doomsday",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101307"
-},
-{
-"date": "2026-12-29",
-"time": "19:10",
-"title": "Avengers: Doomsday",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101402"
-},
-{
-"date": "2026-12-29",
-"time": "21:00",
-"title": "Avengers: Doomsday",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101449"
-},
-{
-"date": "2026-12-29",
-"time": "11:00",
-"title": "Diuna: Część trzecia",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101382"
-},
-{
-"date": "2026-12-29",
-"time": "11:40",
-"title": "Diuna: Część trzecia",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002938/101351"
-},
-{
-"date": "2026-12-29",
-"time": "13:00",
-"title": "Diuna: Część trzecia",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101281"
-},
-{
-"date": "2026-12-29",
-"time": "14:20",
-"title": "Diuna: Część trzecia",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101379"
-},
-{
-"date": "2026-12-29",
-"time": "14:50",
-"title": "Diuna: Część trzecia",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101353"
-},
-{
-"date": "2026-12-29",
-"time": "16:20",
-"title": "Diuna: Część trzecia",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101284"
-},
-{
-"date": "2026-12-29",
-"time": "17:10",
-"title": "Diuna: Część trzecia",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101325"
-},
-{
-"date": "2026-12-29",
-"time": "19:40",
-"title": "Diuna: Część trzecia",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101283"
-},
-{
-"date": "2026-12-29",
-"time": "20:25",
-"title": "Diuna: Część trzecia",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101327"
-},
-{
-"date": "2026-12-29",
-"time": "09:00",
-"title": "Jumanji: Wielka ucieczka",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101258"
-},
-{
-"date": "2026-12-29",
-"time": "11:45",
-"title": "Jumanji: Wielka ucieczka",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101257"
-},
-{
-"date": "2026-12-29",
-"time": "12:45",
-"title": "Jumanji: Wielka ucieczka",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101447"
-},
-{
-"date": "2026-12-29",
-"time": "14:30",
-"title": "Jumanji: Wielka ucieczka",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101261"
-},
-{
-"date": "2026-12-29",
-"time": "15:30",
-"title": "Jumanji: Wielka ucieczka",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101450"
-},
-{
-"date": "2026-12-29",
-"time": "17:20",
-"title": "Jumanji: Wielka ucieczka",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101259"
-},
-{
-"date": "2026-12-29",
-"time": "18:15",
-"title": "Jumanji: Wielka ucieczka",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101448"
-},
-{
-"date": "2026-12-29",
-"time": "20:05",
-"title": "Jumanji: Wielka ucieczka",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101260"
-},
-{
-"date": "2026-12-29",
-"time": "09:10",
-"title": "Asteriks i Obeliks: Królestwo Nubii",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002853/101308"
-},
-{
-"date": "2026-12-29",
-"time": "10:50",
-"title": "Asteriks i Obeliks: Królestwo Nubii",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002853/101280"
-},
-{
-"date": "2026-12-29",
-"time": "09:40",
-"title": "Wanda i jej banda",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003064/101381"
-},
-{
-"date": "2026-12-29",
-"time": "09:10",
-"title": "Chmurka i Burza",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002869/101424"
-},
-{
-"date": "2026-12-29",
-"time": "20:00",
-"title": "Debiut",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002999/101354"
-},
-{
-"date": "2026-12-29",
-"time": "20:15",
-"title": "Ostatni Hamlet",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003054/101426"
-},
-{
-"date": "2026-12-29",
-"time": "09:00",
-"title": "Ebenezer Scrooge. Opowieść wigilijna",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002885/101355"
-},
-{
-"date": "2026-12-29",
-"time": "20:35",
-"title": "Tabloid",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003012/101383"
-},
-{
-"date": "2026-12-29",
-"time": "21:15",
-"title": "Òpi",
-"lang": "",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002950/101309"
-},
-{
-"date": "2026-12-29",
-"time": "10:10",
-"title": "Hokus: Królestwo magii",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002827/101326"
-},
-{
-"date": "2026-12-29",
-"time": "18:00",
-"title": "Ciemna strona Mount Everest",
-"lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003040/101352"
-},
-{
-"date": "2026-12-29",
-"time": "17:40",
-"title": "Kroniki lasu. Wildwood",
-"lang": "DUB",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002949/101380"
-},
-{
 "date": "2026-12-30",
 "time": "09:00",
 "title": "Jumanji: Wielka ucieczka",
@@ -2802,6 +2529,13 @@
 "title": "Jumanji: Wielka ucieczka",
 "lang": "DUB",
 "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101264"
+},
+{
+"date": "2026-12-30",
+"time": "12:45",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003071/101454"
 },
 {
 "date": "2026-12-30",
@@ -3078,6 +2812,13 @@
 },
 {
 "date": "2026-12-31",
+"time": "10:35",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003071/101459"
+},
+{
+"date": "2026-12-31",
 "time": "12:45",
 "title": "Jumanji: Wielka ucieczka",
 "lang": "DUB",
@@ -3294,11 +3035,1418 @@
 "url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002853/101316"
 },
 {
+"date": "2027-01-01",
+"time": "14:10",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101838"
+},
+{
+"date": "2027-01-01",
+"time": "14:45",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101866"
+},
+{
+"date": "2027-01-01",
+"time": "17:30",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101837"
+},
+{
+"date": "2027-01-01",
+"time": "18:00",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101867"
+},
+{
+"date": "2027-01-01",
+"time": "20:25",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/102002"
+},
+{
+"date": "2027-01-01",
+"time": "20:45",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101836"
+},
+{
+"date": "2027-01-01",
+"time": "21:15",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101868"
+},
+{
+"date": "2027-01-01",
+"time": "14:00",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101928"
+},
+{
+"date": "2027-01-01",
+"time": "14:25",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101776"
+},
+{
+"date": "2027-01-01",
+"time": "17:20",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101927"
+},
+{
+"date": "2027-01-01",
+"time": "17:40",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101775"
+},
+{
+"date": "2027-01-01",
+"time": "20:35",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101926"
+},
+{
+"date": "2027-01-01",
+"time": "20:55",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101777"
+},
+{
+"date": "2027-01-01",
+"time": "14:30",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101898"
+},
+{
+"date": "2027-01-01",
+"time": "15:15",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003071/102000"
+},
+{
+"date": "2027-01-01",
+"time": "17:15",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101897"
+},
+{
+"date": "2027-01-01",
+"time": "18:20",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101807"
+},
+{
+"date": "2027-01-01",
+"time": "20:00",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101896"
+},
+{
+"date": "2027-01-01",
+"time": "15:00",
+"title": "Kroniki lasu. Wildwood",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002949/102035"
+},
+{
+"date": "2027-01-01",
+"time": "18:00",
+"title": "Kroniki lasu. Wildwood",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002949/102036"
+},
+{
+"date": "2027-01-01",
+"time": "14:20",
+"title": "Wanda i jej banda",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003064/101959"
+},
+{
+"date": "2027-01-01",
+"time": "14:00",
+"title": "Chmurka i Burza",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002869/102001"
+},
+{
+"date": "2027-01-01",
+"time": "18:00",
+"title": "Debiut",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002999/101999"
+},
+{
+"date": "2027-01-01",
+"time": "20:55",
+"title": "Club Kid",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003016/102037"
+},
+{
+"date": "2027-01-01",
+"time": "18:10",
+"title": "Adam",
+"lang": "",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002876/101962"
+},
+{
+"date": "2027-01-01",
+"time": "21:00",
+"title": "Òpi",
+"lang": "",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002950/101806"
+},
+{
+"date": "2027-01-01",
+"time": "20:45",
+"title": "Przez ścianę",
+"lang": "",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003047/101961"
+},
+{
+"date": "2027-01-01",
+"time": "15:40",
+"title": "Król królów",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002916/101960"
+},
+{
+"date": "2027-01-02",
+"time": "09:00",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101903"
+},
+{
+"date": "2027-01-02",
+"time": "09:30",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101810"
+},
+{
+"date": "2027-01-02",
+"time": "11:45",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101901"
+},
+{
+"date": "2027-01-02",
+"time": "12:15",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003071/101811"
+},
+{
+"date": "2027-01-02",
+"time": "14:30",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101902"
+},
+{
+"date": "2027-01-02",
+"time": "15:20",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/102008"
+},
+{
+"date": "2027-01-02",
+"time": "17:15",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101900"
+},
+{
+"date": "2027-01-02",
+"time": "17:50",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101809"
+},
+{
+"date": "2027-01-02",
+"time": "20:00",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101899"
+},
+{
+"date": "2027-01-02",
+"time": "10:50",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101839"
+},
+{
+"date": "2027-01-02",
+"time": "13:20",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101870"
+},
+{
+"date": "2027-01-02",
+"time": "14:10",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101842"
+},
+{
+"date": "2027-01-02",
+"time": "16:35",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101871"
+},
+{
+"date": "2027-01-02",
+"time": "17:30",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101840"
+},
+{
+"date": "2027-01-02",
+"time": "19:50",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101869"
+},
+{
+"date": "2027-01-02",
+"time": "20:20",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101968"
+},
+{
+"date": "2027-01-02",
+"time": "20:45",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101841"
+},
+{
+"date": "2027-01-02",
+"time": "09:10",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101930"
+},
+{
+"date": "2027-01-02",
+"time": "11:10",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101780"
+},
+{
+"date": "2027-01-02",
+"time": "12:30",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101929"
+},
+{
+"date": "2027-01-02",
+"time": "14:25",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101778"
+},
+{
+"date": "2027-01-02",
+"time": "15:50",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101932"
+},
+{
+"date": "2027-01-02",
+"time": "17:40",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101779"
+},
+{
+"date": "2027-01-02",
+"time": "19:10",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101931"
+},
+{
+"date": "2027-01-02",
+"time": "20:55",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101781"
+},
+{
+"date": "2027-01-02",
+"time": "09:05",
+"title": "Kroniki lasu. Wildwood",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002949/102041"
+},
+{
+"date": "2027-01-02",
+"time": "12:00",
+"title": "Kroniki lasu. Wildwood",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002949/102039"
+},
+{
+"date": "2027-01-02",
+"time": "14:55",
+"title": "Kroniki lasu. Wildwood",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002949/102042"
+},
+{
+"date": "2027-01-02",
+"time": "17:50",
+"title": "Kroniki lasu. Wildwood",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002949/102038"
+},
+{
+"date": "2027-01-02",
+"time": "12:50",
+"title": "Debiut",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002999/102005"
+},
+{
+"date": "2027-01-02",
+"time": "18:10",
+"title": "Debiut",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002999/102003"
+},
+{
+"date": "2027-01-02",
+"time": "15:25",
+"title": "Przez ścianę",
+"lang": "",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003047/101965"
+},
+{
+"date": "2027-01-02",
+"time": "20:30",
+"title": "Przez ścianę",
+"lang": "",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003047/101808"
+},
+{
+"date": "2027-01-02",
+"time": "09:30",
+"title": "Wanda i jej banda",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003064/101843"
+},
+{
+"date": "2027-01-02",
+"time": "09:00",
+"title": "Chmurka i Burza",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002869/102007"
+},
+{
+"date": "2027-01-02",
+"time": "10:40",
+"title": "Piesiul",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003013/101966"
+},
+{
+"date": "2027-01-02",
+"time": "20:35",
+"title": "Club Kid",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003016/102006"
+},
+{
+"date": "2027-01-02",
+"time": "11:00",
+"title": "Angry Birds 3 Film",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002841/101872"
+},
+{
+"date": "2027-01-02",
+"time": "10:15",
+"title": "Ebenezer Scrooge. Opowieść wigilijna",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002885/102004"
+},
+{
+"date": "2027-01-02",
+"time": "18:00",
+"title": "Òpi",
+"lang": "",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002950/101964"
+},
+{
+"date": "2027-01-02",
+"time": "20:45",
+"title": "Werwulf",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002870/102040"
+},
+{
+"date": "2027-01-02",
+"time": "13:00",
+"title": "Król królów",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002916/101967"
+},
+{
+"date": "2027-01-02",
+"time": "09:00",
+"title": "Asteriks i Obeliks: Królestwo Nubii",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002853/101782"
+},
+{
+"date": "2027-01-03",
+"time": "09:00",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101905"
+},
+{
+"date": "2027-01-03",
+"time": "09:30",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101815"
+},
+{
+"date": "2027-01-03",
+"time": "11:45",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101904"
+},
+{
+"date": "2027-01-03",
+"time": "12:15",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003071/101812"
+},
+{
+"date": "2027-01-03",
+"time": "14:30",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101907"
+},
+{
+"date": "2027-01-03",
+"time": "15:15",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/102013"
+},
+{
+"date": "2027-01-03",
+"time": "17:15",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101906"
+},
+{
+"date": "2027-01-03",
+"time": "18:00",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/102009"
+},
+{
+"date": "2027-01-03",
+"time": "20:00",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101908"
+},
+{
+"date": "2027-01-03",
+"time": "10:50",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101847"
+},
+{
+"date": "2027-01-03",
+"time": "13:20",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101875"
+},
+{
+"date": "2027-01-03",
+"time": "14:15",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101848"
+},
+{
+"date": "2027-01-03",
+"time": "16:35",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101876"
+},
+{
+"date": "2027-01-03",
+"time": "17:30",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101846"
+},
+{
+"date": "2027-01-03",
+"time": "19:50",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101873"
+},
+{
+"date": "2027-01-03",
+"time": "20:20",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101969"
+},
+{
+"date": "2027-01-03",
+"time": "20:45",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101844"
+},
+{
+"date": "2027-01-03",
+"time": "09:10",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101935"
+},
+{
+"date": "2027-01-03",
+"time": "11:10",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101786"
+},
+{
+"date": "2027-01-03",
+"time": "12:30",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101933"
+},
+{
+"date": "2027-01-03",
+"time": "14:25",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101785"
+},
+{
+"date": "2027-01-03",
+"time": "15:50",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101936"
+},
+{
+"date": "2027-01-03",
+"time": "17:40",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101784"
+},
+{
+"date": "2027-01-03",
+"time": "19:10",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101934"
+},
+{
+"date": "2027-01-03",
+"time": "20:50",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101814"
+},
+{
+"date": "2027-01-03",
+"time": "09:05",
+"title": "Kroniki lasu. Wildwood",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002949/102045"
+},
+{
+"date": "2027-01-03",
+"time": "12:00",
+"title": "Kroniki lasu. Wildwood",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002949/102047"
+},
+{
+"date": "2027-01-03",
+"time": "14:55",
+"title": "Kroniki lasu. Wildwood",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002949/102044"
+},
+{
+"date": "2027-01-03",
+"time": "17:50",
+"title": "Kroniki lasu. Wildwood",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002949/102046"
+},
+{
+"date": "2027-01-03",
+"time": "12:50",
+"title": "Debiut",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002999/102014"
+},
+{
+"date": "2027-01-03",
+"time": "18:20",
+"title": "Debiut",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002999/101813"
+},
+{
+"date": "2027-01-03",
+"time": "15:25",
+"title": "Przez ścianę",
+"lang": "",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003047/101971"
+},
+{
+"date": "2027-01-03",
+"time": "20:40",
+"title": "Przez ścianę",
+"lang": "",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003047/102012"
+},
+{
+"date": "2027-01-03",
+"time": "09:30",
+"title": "Wanda i jej banda",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003064/101845"
+},
+{
+"date": "2027-01-03",
+"time": "09:00",
+"title": "Chmurka i Burza",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002869/102010"
+},
+{
+"date": "2027-01-03",
+"time": "10:40",
+"title": "Piesiul",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003013/101974"
+},
+{
+"date": "2027-01-03",
+"time": "21:00",
+"title": "Club Kid",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003016/101783"
+},
+{
+"date": "2027-01-03",
+"time": "11:00",
+"title": "Angry Birds 3 Film",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002841/101874"
+},
+{
+"date": "2027-01-03",
+"time": "10:15",
+"title": "Ebenezer Scrooge. Opowieść wigilijna",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002885/102011"
+},
+{
+"date": "2027-01-03",
+"time": "18:00",
+"title": "Òpi",
+"lang": "",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002950/101972"
+},
+{
+"date": "2027-01-03",
+"time": "20:45",
+"title": "Werwulf",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002870/102043"
+},
+{
+"date": "2027-01-03",
+"time": "13:00",
+"title": "Król królów",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002916/101973"
+},
+{
+"date": "2027-01-03",
+"time": "09:00",
+"title": "Asteriks i Obeliks: Królestwo Nubii",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002853/101787"
+},
+{
+"date": "2027-01-04",
+"time": "09:00",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101800"
+},
+{
+"date": "2027-01-04",
+"time": "10:00",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101887"
+},
+{
+"date": "2027-01-04",
+"time": "11:45",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003071/101798"
+},
+{
+"date": "2027-01-04",
+"time": "12:45",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101886"
+},
+{
+"date": "2027-01-04",
+"time": "14:30",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101797"
+},
+{
+"date": "2027-01-04",
+"time": "15:30",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101888"
+},
+{
+"date": "2027-01-04",
+"time": "17:15",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101799"
+},
+{
+"date": "2027-01-04",
+"time": "18:15",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101889"
+},
+{
+"date": "2027-01-04",
+"time": "20:45",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101827"
+},
+{
+"date": "2027-01-04",
+"time": "09:50",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101859"
+},
+{
+"date": "2027-01-04",
+"time": "11:00",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101828"
+},
+{
+"date": "2027-01-04",
+"time": "13:10",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101860"
+},
+{
+"date": "2027-01-04",
+"time": "14:15",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101829"
+},
+{
+"date": "2027-01-04",
+"time": "16:30",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101858"
+},
+{
+"date": "2027-01-04",
+"time": "17:30",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101830"
+},
+{
+"date": "2027-01-04",
+"time": "18:00",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101992"
+},
+{
+"date": "2027-01-04",
+"time": "19:45",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101861"
+},
+{
+"date": "2027-01-04",
+"time": "21:00",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101890"
+},
+{
+"date": "2027-01-04",
+"time": "09:10",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101921"
+},
+{
+"date": "2027-01-04",
+"time": "11:10",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101766"
+},
+{
+"date": "2027-01-04",
+"time": "12:30",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101919"
+},
+{
+"date": "2027-01-04",
+"time": "14:25",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101767"
+},
+{
+"date": "2027-01-04",
+"time": "15:50",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101920"
+},
+{
+"date": "2027-01-04",
+"time": "17:40",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101769"
+},
+{
+"date": "2027-01-04",
+"time": "19:10",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101918"
+},
+{
+"date": "2027-01-04",
+"time": "20:55",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101768"
+},
+{
+"date": "2027-01-04",
+"time": "09:10",
+"title": "Kroniki lasu. Wildwood",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002949/102028"
+},
+{
+"date": "2027-01-04",
+"time": "12:05",
+"title": "Kroniki lasu. Wildwood",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002949/102026"
+},
+{
+"date": "2027-01-04",
+"time": "15:00",
+"title": "Kroniki lasu. Wildwood",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002949/102025"
+},
+{
+"date": "2027-01-04",
+"time": "18:00",
+"title": "Kroniki lasu. Wildwood",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002949/102029"
+},
+{
+"date": "2027-01-04",
+"time": "13:20",
+"title": "Debiut",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002999/101952"
+},
+{
+"date": "2027-01-04",
+"time": "18:10",
+"title": "Debiut",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002999/101951"
+},
+{
+"date": "2027-01-04",
+"time": "15:50",
+"title": "Òpi",
+"lang": "",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002950/101950"
+},
+{
+"date": "2027-01-04",
+"time": "20:50",
+"title": "Òpi",
+"lang": "",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002950/102027"
+},
+{
+"date": "2027-01-04",
+"time": "15:25",
+"title": "Przez ścianę",
+"lang": "",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003047/101991"
+},
+{
+"date": "2027-01-04",
+"time": "20:35",
+"title": "Przez ścianę",
+"lang": "",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003047/101947"
+},
+{
+"date": "2027-01-04",
+"time": "09:40",
+"title": "Wanda i jej banda",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003064/101826"
+},
+{
+"date": "2027-01-04",
+"time": "09:25",
+"title": "Chmurka i Burza",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002869/101949"
+},
+{
+"date": "2027-01-04",
+"time": "21:10",
+"title": "Club Kid",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003016/101990"
+},
+{
 "date": "2027-01-04",
 "time": "20:00",
 "title": "W te święta mam cię na oku",
 "lang": "NAP",
-"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003094/100584"
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003094/101801"
+},
+{
+"date": "2027-01-04",
+"time": "10:40",
+"title": "Ebenezer Scrooge. Opowieść wigilijna",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002885/101948"
+},
+{
+"date": "2027-01-04",
+"time": "10:35",
+"title": "Hokus: Królestwo magii",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002827/101987"
+},
+{
+"date": "2027-01-04",
+"time": "13:00",
+"title": "Król królów",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002916/101989"
+},
+{
+"date": "2027-01-04",
+"time": "09:00",
+"title": "Asteriks i Obeliks: Królestwo Nubii",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002853/101765"
+},
+{
+"date": "2027-01-05",
+"time": "09:00",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101913"
+},
+{
+"date": "2027-01-05",
+"time": "10:00",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101816"
+},
+{
+"date": "2027-01-05",
+"time": "11:45",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101910"
+},
+{
+"date": "2027-01-05",
+"time": "12:45",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003071/101820"
+},
+{
+"date": "2027-01-05",
+"time": "14:30",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101912"
+},
+{
+"date": "2027-01-05",
+"time": "15:30",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101818"
+},
+{
+"date": "2027-01-05",
+"time": "17:15",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101911"
+},
+{
+"date": "2027-01-05",
+"time": "18:20",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101819"
+},
+{
+"date": "2027-01-05",
+"time": "20:00",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002889/101909"
+},
+{
+"date": "2027-01-05",
+"time": "09:50",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101877"
+},
+{
+"date": "2027-01-05",
+"time": "11:00",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101853"
+},
+{
+"date": "2027-01-05",
+"time": "13:10",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101879"
+},
+{
+"date": "2027-01-05",
+"time": "14:15",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101852"
+},
+{
+"date": "2027-01-05",
+"time": "16:30",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101878"
+},
+{
+"date": "2027-01-05",
+"time": "17:30",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101851"
+},
+{
+"date": "2027-01-05",
+"time": "19:45",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101880"
+},
+{
+"date": "2027-01-05",
+"time": "20:00",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/102048"
+},
+{
+"date": "2027-01-05",
+"time": "20:45",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002571/101850"
+},
+{
+"date": "2027-01-05",
+"time": "09:10",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101940"
+},
+{
+"date": "2027-01-05",
+"time": "11:10",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101791"
+},
+{
+"date": "2027-01-05",
+"time": "12:30",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101937"
+},
+{
+"date": "2027-01-05",
+"time": "14:25",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101790"
+},
+{
+"date": "2027-01-05",
+"time": "15:50",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101939"
+},
+{
+"date": "2027-01-05",
+"time": "17:40",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101792"
+},
+{
+"date": "2027-01-05",
+"time": "19:10",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101938"
+},
+{
+"date": "2027-01-05",
+"time": "20:55",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002550/101788"
+},
+{
+"date": "2027-01-05",
+"time": "09:10",
+"title": "Kroniki lasu. Wildwood",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002949/102016"
+},
+{
+"date": "2027-01-05",
+"time": "12:05",
+"title": "Kroniki lasu. Wildwood",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002949/102017"
+},
+{
+"date": "2027-01-05",
+"time": "15:00",
+"title": "Kroniki lasu. Wildwood",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002949/102015"
+},
+{
+"date": "2027-01-05",
+"time": "18:00",
+"title": "Kroniki lasu. Wildwood",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002949/102018"
+},
+{
+"date": "2027-01-05",
+"time": "13:20",
+"title": "Debiut",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002999/101977"
+},
+{
+"date": "2027-01-05",
+"time": "18:10",
+"title": "Debiut",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002999/101980"
+},
+{
+"date": "2027-01-05",
+"time": "15:50",
+"title": "Òpi",
+"lang": "",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002950/101978"
+},
+{
+"date": "2027-01-05",
+"time": "21:00",
+"title": "Òpi",
+"lang": "",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002950/101817"
+},
+{
+"date": "2027-01-05",
+"time": "15:25",
+"title": "Przez ścianę",
+"lang": "",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003047/102050"
+},
+{
+"date": "2027-01-05",
+"time": "20:35",
+"title": "Przez ścianę",
+"lang": "",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003047/101976"
+},
+{
+"date": "2027-01-05",
+"time": "09:40",
+"title": "Wanda i jej banda",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003064/101849"
+},
+{
+"date": "2027-01-05",
+"time": "09:25",
+"title": "Chmurka i Burza",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002869/101975"
+},
+{
+"date": "2027-01-05",
+"time": "20:55",
+"title": "Club Kid",
+"lang": "NAP",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003016/102019"
+},
+{
+"date": "2027-01-05",
+"time": "18:00",
+"title": "Mali detektywi i tajemniczy prezent",
+"lang": "",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00003067/102053"
+},
+{
+"date": "2027-01-05",
+"time": "10:40",
+"title": "Ebenezer Scrooge. Opowieść wigilijna",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002885/101979"
+},
+{
+"date": "2027-01-05",
+"time": "10:35",
+"title": "Hokus: Królestwo magii",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002827/102052"
+},
+{
+"date": "2027-01-05",
+"time": "13:00",
+"title": "Król królów",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002916/102051"
+},
+{
+"date": "2027-01-05",
+"time": "09:00",
+"title": "Asteriks i Obeliks: Królestwo Nubii",
+"lang": "DUB",
+"url": "https://www.multikino.pl/rezerwacja-biletow/podsumowanie/0028/HO00002853/101789"
 }
 ]
 },
@@ -3628,7 +4776,7 @@
 "min": 108,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46370&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2846&mode=thumb",
-"free": 359,
+"free": 353,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -3667,7 +4815,7 @@
 "min": 88,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46371&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2845&mode=thumb",
-"free": 387,
+"free": 383,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -5017,195 +6165,6 @@
 "short": "Helios",
 "city": "Rzeszów",
 "shows": [
-{
-"date": "2026-12-29",
-"time": "10:50",
-"title": "Avengers: Doomsday",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-29",
-"time": "12:20",
-"title": "Avengers: Doomsday",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-29",
-"time": "14:00",
-"title": "Avengers: Doomsday",
-"lang": "NAP",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-29",
-"time": "15:30",
-"title": "Avengers: Doomsday",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-29",
-"time": "16:30",
-"title": "Avengers: Doomsday",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-29",
-"time": "17:20",
-"title": "Avengers: Doomsday",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-29",
-"time": "18:45",
-"title": "Avengers: Doomsday",
-"lang": "NAP",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-29",
-"time": "21:15",
-"title": "Avengers: Doomsday",
-"lang": "NAP",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-29",
-"time": "11:00",
-"title": "Jumanji: Wielka ucieczka",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-29",
-"time": "11:30",
-"title": "Jumanji: Wielka ucieczka",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-29",
-"time": "14:15",
-"title": "Jumanji: Wielka ucieczka",
-"lang": "NAP",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-29",
-"time": "17:00",
-"title": "Jumanji: Wielka ucieczka",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-29",
-"time": "19:50",
-"title": "Jumanji: Wielka ucieczka",
-"lang": "NAP",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-29",
-"time": "11:20",
-"title": "Diuna: Część trzecia",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-29",
-"time": "14:40",
-"title": "Diuna: Część trzecia",
-"lang": "NAP",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-29",
-"time": "18:00",
-"title": "Diuna: Część trzecia",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-29",
-"time": "19:40",
-"title": "Diuna: Część trzecia",
-"lang": "NAP",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-29",
-"time": "20:30",
-"title": "Diuna: Część trzecia",
-"lang": "NAP",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-29",
-"time": "10:40",
-"title": "Ebenezer Scrooge. Opowieść wigilijna",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-29",
-"time": "17:40",
-"title": "Ebenezer Scrooge. Opowieść wigilijna",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-29",
-"time": "10:10",
-"title": "Asteriks i Obeliks: Królestwo Nubii",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-29",
-"time": "13:15",
-"title": "Asteriks i Obeliks: Królestwo Nubii",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-29",
-"time": "10:00",
-"title": "Wanda i jej banda",
-"lang": "",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-29",
-"time": "10:00",
-"title": "Chmurka i Burza",
-"lang": "",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-29",
-"time": "20:15",
-"title": "Debiut",
-"lang": "NAP",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-29",
-"time": "15:15",
-"title": "Òpi",
-"lang": "",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
-{
-"date": "2026-12-29",
-"time": "13:50",
-"title": "Hokus: Królestwo magii",
-"lang": "DUB",
-"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
-},
 {
 "date": "2026-12-30",
 "time": "10:50",
