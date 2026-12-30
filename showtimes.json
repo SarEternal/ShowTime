@@ -1,180 +1,11 @@
 {
-"updated": "2026-12-30T12:02:22+00:00",
+"updated": "2026-12-30T19:39:34+00:00",
 "cinemas": {
 "jaroslaw": {
 "name": "Kino na Biegunach",
 "short": "Biegunach",
 "city": "Jarosław",
 "shows": [
-{
-"id": "62892",
-"date": "2026-12-30",
-"time": "13:30",
-"title": "DIUNA: CZĘŚĆ TRZECIA",
-"lang": "DUB",
-"min": 151,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62892&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22036&mode=thumb",
-"room": 4,
-"free": 137,
-"total": 142
-},
-{
-"id": "62879",
-"date": "2026-12-30",
-"time": "13:45",
-"title": "AVENGERS: DOOMSDAY",
-"lang": "3D, DUB",
-"min": 175,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62879&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22016&mode=thumb",
-"room": 1,
-"free": 139,
-"total": 164
-},
-{
-"id": "62888",
-"date": "2026-12-30",
-"time": "14:30",
-"title": "WANDA I JEJ BANDA",
-"lang": "DUB",
-"min": 47,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62888&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22037&mode=thumb",
-"room": 3,
-"free": 130,
-"total": 130
-},
-{
-"id": "62897",
-"date": "2026-12-30",
-"time": "15:05",
-"title": "JUMANJI: WIELKA UCIECZKA",
-"lang": "DUB",
-"min": 121,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62897&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22038&mode=thumb",
-"room": 5,
-"free": 143,
-"total": 157
-},
-{
-"id": "62889",
-"date": "2026-12-30",
-"time": "16:00",
-"title": "EBENEZER SCROOGE. OPOWIEŚĆ WIGILIJNA",
-"lang": "DUB",
-"min": 116,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62889&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22013&mode=thumb",
-"room": 3,
-"free": 124,
-"total": 130
-},
-{
-"id": "62884",
-"date": "2026-12-30",
-"time": "16:15",
-"title": "AVENGERS: DOOMSDAY",
-"lang": "DUB",
-"min": 175,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62884&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
-"room": 2,
-"free": 117,
-"total": 142
-},
-{
-"id": "62893",
-"date": "2026-12-30",
-"time": "17:00",
-"title": "DIUNA: CZĘŚĆ TRZECIA",
-"lang": "NAP",
-"min": 151,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62893&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22035&mode=thumb",
-"room": 4,
-"free": 138,
-"total": 142
-},
-{
-"id": "62880",
-"date": "2026-12-30",
-"time": "17:15",
-"title": "AVENGERS: DOOMSDAY",
-"lang": "3D, DUB",
-"min": 175,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62880&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22016&mode=thumb",
-"room": 1,
-"free": 145,
-"total": 164
-},
-{
-"id": "62898",
-"date": "2026-12-30",
-"time": "17:40",
-"title": "JUMANJI: WIELKA UCIECZKA",
-"lang": "DUB",
-"min": 121,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62898&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22038&mode=thumb",
-"room": 5,
-"free": 117,
-"total": 157
-},
-{
-"id": "62890",
-"date": "2026-12-30",
-"time": "18:45",
-"title": "DIUNA: CZĘŚĆ TRZECIA",
-"lang": "DUB",
-"min": 151,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62890&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22036&mode=thumb",
-"room": 3,
-"free": 121,
-"total": 130
-},
-{
-"id": "62885",
-"date": "2026-12-30",
-"time": "19:45",
-"title": "AVENGERS: DOOMSDAY",
-"lang": "NAP",
-"min": 175,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62885&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22017&mode=thumb",
-"room": 2,
-"free": 128,
-"total": 142
-},
-{
-"id": "62894",
-"date": "2026-12-30",
-"time": "20:05",
-"title": "DIUNA: CZĘŚĆ TRZECIA",
-"lang": "NAP",
-"min": 151,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62894&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22035&mode=thumb",
-"room": 4,
-"free": 135,
-"total": 142
-},
-{
-"id": "62899",
-"date": "2026-12-30",
-"time": "20:15",
-"title": "JUMANJI: WIELKA UCIECZKA",
-"lang": "NAP",
-"min": 121,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62899&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22039&mode=thumb",
-"room": 5,
-"free": 152,
-"total": 157
-},
 {
 "id": "62881",
 "date": "2026-12-30",
@@ -185,7 +16,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62881&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
 "room": 1,
-"free": 162,
+"free": 137,
 "total": 164
 },
 {
@@ -198,7 +29,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62901&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22016&mode=thumb",
 "room": 1,
-"free": 163,
+"free": 160,
 "total": 164
 },
 {
@@ -276,7 +107,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62915&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22038&mode=thumb",
 "room": 5,
-"free": 153,
+"free": 150,
 "total": 157
 },
 {
@@ -328,7 +159,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62909&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22037&mode=thumb",
 "room": 3,
-"free": 130,
+"free": 126,
 "total": 130
 },
 {
@@ -367,7 +198,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62906&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
 "room": 2,
-"free": 141,
+"free": 138,
 "total": 142
 },
 {
@@ -393,7 +224,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62903&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22017&mode=thumb",
 "room": 1,
-"free": 159,
+"free": 156,
 "total": 164
 },
 {
@@ -419,7 +250,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62900&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22041&mode=thumb",
 "room": 1,
-"free": 155,
+"free": 153,
 "total": 164
 },
 {
@@ -523,7 +354,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62921&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22046&mode=thumb",
 "room": 2,
-"free": 142,
+"free": 140,
 "total": 142
 },
 {
@@ -575,7 +406,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62928&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22035&mode=thumb",
 "room": 4,
-"free": 142,
+"free": 140,
 "total": 142
 },
 {
@@ -809,7 +640,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62939&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22046&mode=thumb",
 "room": 2,
-"free": 142,
+"free": 136,
 "total": 142
 },
 {
@@ -874,7 +705,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62945&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22045&mode=thumb",
 "room": 3,
-"free": 130,
+"free": 128,
 "total": 130
 },
 {
@@ -4352,123 +4183,6 @@
 "city": "Rzeszów",
 "shows": [
 {
-"id": "46521",
-"date": "2026-12-30",
-"time": "13:45",
-"title": "Diuna: Część trzecia (Napisy)",
-"lang": "NAP",
-"min": 140,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46521&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
-"free": 36,
-"total": 44,
-"room": "Niebieska"
-},
-{
-"id": "46516",
-"date": "2026-12-30",
-"time": "14:30",
-"title": "Król królów (2D, Dub)",
-"lang": "DUB",
-"min": 100,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46516&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2856&mode=thumb",
-"free": 41,
-"total": 44,
-"room": "Czerwona"
-},
-{
-"id": "46512",
-"date": "2026-12-30",
-"time": "15:00",
-"title": "Kroniki lasu. Wildwood (2D, Dub)",
-"lang": "DUB",
-"min": 132,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46512&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2855&mode=thumb",
-"free": 513,
-"total": 518,
-"room": "Widowiskowa"
-},
-{
-"id": "46515",
-"date": "2026-12-30",
-"time": "16:30",
-"title": "Debiut",
-"lang": "NAP",
-"min": 105,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46515&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2853&mode=thumb",
-"free": 43,
-"total": 44,
-"room": "Czerwona"
-},
-{
-"id": "46519",
-"date": "2026-12-30",
-"time": "16:30",
-"title": "Avengers: Doomsday (2D, Dub)",
-"lang": "DUB",
-"min": 150,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46519&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2848&mode=thumb",
-"free": 42,
-"total": 44,
-"room": "Niebieska"
-},
-{
-"id": "46511",
-"date": "2026-12-30",
-"time": "17:30",
-"title": "Jumanji: Wielka ucieczka (2D, Dub)",
-"lang": "DUB",
-"min": 126,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46511&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2854&mode=thumb",
-"free": 516,
-"total": 518,
-"room": "Widowiskowa"
-},
-{
-"id": "46517",
-"date": "2026-12-30",
-"time": "18:30",
-"title": "Behemot!",
-"lang": "NAP",
-"min": 124,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46517&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2852&mode=thumb",
-"free": 35,
-"total": 44,
-"room": "Czerwona"
-},
-{
-"id": "46520",
-"date": "2026-12-30",
-"time": "19:30",
-"title": "Avengers: Doomsday (2D, Nap)",
-"lang": "NAP",
-"min": 150,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46520&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2849&mode=thumb",
-"free": 32,
-"total": 44,
-"room": "Niebieska"
-},
-{
-"id": "46513",
-"date": "2026-12-30",
-"time": "20:00",
-"title": "Diuna: Część trzecia (Napisy)",
-"lang": "NAP",
-"min": 140,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46513&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
-"free": 497,
-"total": 518,
-"room": "Widowiskowa"
-},
-{
 "id": "46526",
 "date": "2026-12-31",
 "time": "11:00",
@@ -4477,7 +4191,7 @@
 "min": 100,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46526&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2856&mode=thumb",
-"free": 44,
+"free": 35,
 "total": 44,
 "room": "Niebieska"
 },
@@ -4503,7 +4217,7 @@
 "min": 150,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46522&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2848&mode=thumb",
-"free": 516,
+"free": 514,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -4516,7 +4230,7 @@
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46527&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
-"free": 41,
+"free": 40,
 "total": 44,
 "room": "Niebieska"
 },
@@ -4542,7 +4256,7 @@
 "min": 132,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46523&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2855&mode=thumb",
-"free": 516,
+"free": 513,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -4555,7 +4269,7 @@
 "min": 150,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46525&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2849&mode=thumb",
-"free": 39,
+"free": 35,
 "total": 44,
 "room": "Czerwona"
 },
@@ -4568,7 +4282,7 @@
 "min": 110,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46528&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2851&mode=thumb",
-"free": 43,
+"free": 38,
 "total": 44,
 "room": "Niebieska"
 },
@@ -4581,7 +4295,7 @@
 "min": 135,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46369&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2844&mode=thumb",
-"free": 349,
+"free": 331,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -4594,7 +4308,7 @@
 "min": 140,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46531&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2786&mode=thumb",
-"free": 40,
+"free": 32,
 "total": 44,
 "room": "Niebieska"
 },
@@ -4607,7 +4321,7 @@
 "min": 105,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46529&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2853&mode=thumb",
-"free": 29,
+"free": 21,
 "total": 44,
 "room": "Czerwona"
 },
@@ -4620,7 +4334,7 @@
 "min": 108,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46370&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2846&mode=thumb",
-"free": 323,
+"free": 299,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -4646,7 +4360,7 @@
 "min": 110,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46532&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2851&mode=thumb",
-"free": 40,
+"free": 38,
 "total": 44,
 "room": "Niebieska"
 },
@@ -4659,7 +4373,7 @@
 "min": 88,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46371&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2845&mode=thumb",
-"free": 353,
+"free": 347,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -4815,7 +4529,7 @@
 "min": 100,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46550&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2856&mode=thumb",
-"free": 44,
+"free": 40,
 "total": 44,
 "room": "Czerwona"
 },
@@ -4958,7 +4672,7 @@
 "min": 113,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46558&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2682&mode=thumb",
-"free": 32,
+"free": 30,
 "total": 44,
 "room": "Niebieska"
 },
@@ -5348,7 +5062,7 @@
 "min": 113,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46589&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2682&mode=thumb",
-"free": 44,
+"free": 43,
 "total": 44,
 "room": "Niebieska"
 },
@@ -5725,7 +5439,7 @@
 "min": 170,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45256&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2772&mode=thumb",
-"free": 468,
+"free": 453,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -5979,12 +5693,38 @@
 {
 "id": "46533",
 "date": "2027-01-13",
-"time": "19:40",
+"time": "20:00",
 "title": "Między słowami",
 "lang": "NAP",
 "min": 102,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46533&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2857&mode=thumb",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2864&mode=thumb",
+"free": 518,
+"total": 518,
+"room": "Widowiskowa"
+},
+{
+"id": "46639",
+"date": "2027-01-19",
+"time": "19:00",
+"title": "Nagi lunch - wersja odrestaurowana 4K",
+"lang": "NAP",
+"min": 115,
+"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46639&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2863&mode=thumb",
+"free": 518,
+"total": 518,
+"room": "Widowiskowa"
+},
+{
+"id": "46640",
+"date": "2027-01-20",
+"time": "18:30",
+"title": "Narzeczony na niby 2",
+"lang": "PL",
+"min": 108,
+"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46640&typetran=0",
+"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2846&mode=thumb",
 "free": 518,
 "total": 518,
 "room": "Widowiskowa"
@@ -6350,6 +6090,930 @@
 "time": "10:20",
 "title": "Hokus: Królestwo magii",
 "lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-01",
+"time": "11:40",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-01",
+"time": "14:30",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-01",
+"time": "15:20",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-01",
+"time": "18:50",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-01",
+"time": "12:10",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-01",
+"time": "17:30",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-01",
+"time": "20:45",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-01",
+"time": "21:15",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-01",
+"time": "13:45",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-01",
+"time": "17:00",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-01",
+"time": "18:00",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-01",
+"time": "20:15",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-01",
+"time": "16:30",
+"title": "Òpi",
+"lang": "",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-01",
+"time": "21:30",
+"title": "Òpi",
+"lang": "",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-01",
+"time": "12:00",
+"title": "Kroniki lasu. Wildwood",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-01",
+"time": "17:10",
+"title": "Kroniki lasu. Wildwood",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-01",
+"time": "11:50",
+"title": "Król królów",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-01",
+"time": "14:30",
+"title": "Król królów",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-01",
+"time": "12:10",
+"title": "Wanda i jej banda",
+"lang": "",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-01",
+"time": "21:00",
+"title": "Debiut",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-01",
+"time": "12:30",
+"title": "Angry Birds 3 Film",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-01",
+"time": "14:50",
+"title": "Adam",
+"lang": "",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-01",
+"time": "18:15",
+"title": "Werwulf",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-01",
+"time": "20:00",
+"title": "Przez ścianę",
+"lang": "",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-02",
+"time": "11:30",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-02",
+"time": "13:00",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-02",
+"time": "15:00",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-02",
+"time": "17:30",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-02",
+"time": "19:30",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-02",
+"time": "20:45",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-02",
+"time": "10:20",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-02",
+"time": "13:40",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-02",
+"time": "16:15",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-02",
+"time": "17:00",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-02",
+"time": "20:15",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-02",
+"time": "11:45",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-02",
+"time": "14:45",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-02",
+"time": "18:45",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-02",
+"time": "10:00",
+"title": "Angry Birds 3 Film",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-02",
+"time": "12:30",
+"title": "Angry Birds 3 Film",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-02",
+"time": "17:15",
+"title": "Òpi",
+"lang": "",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-02",
+"time": "21:30",
+"title": "Òpi",
+"lang": "",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-02",
+"time": "10:30",
+"title": "Kroniki lasu. Wildwood",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-02",
+"time": "15:45",
+"title": "Kroniki lasu. Wildwood",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-02",
+"time": "10:40",
+"title": "Król królów",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-02",
+"time": "13:20",
+"title": "Król królów",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-02",
+"time": "10:10",
+"title": "Wanda i jej banda",
+"lang": "",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-02",
+"time": "21:00",
+"title": "Debiut",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-02",
+"time": "14:30",
+"title": "Ebenezer Scrooge. Opowieść wigilijna",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-02",
+"time": "18:15",
+"title": "Werwulf",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-02",
+"time": "19:45",
+"title": "Przez ścianę",
+"lang": "",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-03",
+"time": "11:30",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-03",
+"time": "13:00",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-03",
+"time": "15:00",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-03",
+"time": "17:30",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-03",
+"time": "19:30",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-03",
+"time": "20:45",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-03",
+"time": "13:40",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-03",
+"time": "16:15",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-03",
+"time": "17:00",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-03",
+"time": "20:15",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-03",
+"time": "11:45",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-03",
+"time": "14:45",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-03",
+"time": "18:45",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-03",
+"time": "10:00",
+"title": "Angry Birds 3 Film",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-03",
+"time": "12:30",
+"title": "Angry Birds 3 Film",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-03",
+"time": "17:15",
+"title": "Òpi",
+"lang": "",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-03",
+"time": "21:30",
+"title": "Òpi",
+"lang": "",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-03",
+"time": "10:30",
+"title": "Kroniki lasu. Wildwood",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-03",
+"time": "15:45",
+"title": "Kroniki lasu. Wildwood",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-03",
+"time": "10:40",
+"title": "Król królów",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-03",
+"time": "13:20",
+"title": "Król królów",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-03",
+"time": "10:10",
+"title": "Wanda i jej banda",
+"lang": "",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-03",
+"time": "21:00",
+"title": "Debiut",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-03",
+"time": "14:30",
+"title": "Ebenezer Scrooge. Opowieść wigilijna",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-03",
+"time": "18:15",
+"title": "Werwulf",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-03",
+"time": "19:45",
+"title": "Przez ścianę",
+"lang": "",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-04",
+"time": "13:00",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-04",
+"time": "14:15",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-04",
+"time": "17:30",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-04",
+"time": "19:30",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-04",
+"time": "20:45",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-04",
+"time": "11:00",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-04",
+"time": "13:45",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-04",
+"time": "16:15",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-04",
+"time": "17:00",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-04",
+"time": "20:15",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-04",
+"time": "10:10",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-04",
+"time": "11:40",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-04",
+"time": "14:30",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-04",
+"time": "18:45",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-04",
+"time": "09:00",
+"title": "Ebenezer Scrooge. Opowieść wigilijna",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-04",
+"time": "10:00",
+"title": "Ebenezer Scrooge. Opowieść wigilijna",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-04",
+"time": "12:40",
+"title": "Ebenezer Scrooge. Opowieść wigilijna",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-04",
+"time": "10:40",
+"title": "Wanda i jej banda",
+"lang": "",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-04",
+"time": "12:10",
+"title": "Wanda i jej banda",
+"lang": "",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-04",
+"time": "17:15",
+"title": "Òpi",
+"lang": "",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-04",
+"time": "21:30",
+"title": "Òpi",
+"lang": "",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-04",
+"time": "12:50",
+"title": "Kroniki lasu. Wildwood",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-04",
+"time": "15:45",
+"title": "Kroniki lasu. Wildwood",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-04",
+"time": "10:30",
+"title": "Król królów",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-04",
+"time": "15:30",
+"title": "Król królów",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-04",
+"time": "20:00",
+"title": "Debiut",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-04",
+"time": "18:00",
+"title": "Krótka historia o miłości",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-04",
+"time": "19:45",
+"title": "Przez ścianę",
+"lang": "",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-05",
+"time": "09:30",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-05",
+"time": "10:45",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-05",
+"time": "14:00",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-05",
+"time": "16:15",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-05",
+"time": "17:15",
+"title": "Avengers: Doomsday",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-05",
+"time": "20:30",
+"title": "Avengers: Doomsday",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-05",
+"time": "13:00",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-05",
+"time": "14:30",
+"title": "Diuna: Część trzecia",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-05",
+"time": "17:45",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-05",
+"time": "19:30",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-05",
+"time": "21:00",
+"title": "Diuna: Część trzecia",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-05",
+"time": "10:00",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-05",
+"time": "11:30",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-05",
+"time": "14:20",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-05",
+"time": "18:45",
+"title": "Jumanji: Wielka ucieczka",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-05",
+"time": "10:00",
+"title": "Ebenezer Scrooge. Opowieść wigilijna",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-05",
+"time": "12:40",
+"title": "Ebenezer Scrooge. Opowieść wigilijna",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-05",
+"time": "18:00",
+"title": "Òpi",
+"lang": "",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-05",
+"time": "21:30",
+"title": "Òpi",
+"lang": "",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-05",
+"time": "12:50",
+"title": "Kroniki lasu. Wildwood",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-05",
+"time": "15:45",
+"title": "Kroniki lasu. Wildwood",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-05",
+"time": "12:00",
+"title": "Król królów",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-05",
+"time": "15:30",
+"title": "Król królów",
+"lang": "DUB",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-05",
+"time": "11:15",
+"title": "Wanda i jej banda",
+"lang": "",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-05",
+"time": "20:45",
+"title": "Debiut",
+"lang": "NAP",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-05",
+"time": "09:30",
+"title": "Nie martw się, nic mi nie jest",
+"lang": "LEK",
+"url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
+},
+{
+"date": "2027-01-05",
+"time": "20:15",
+"title": "Przez ścianę",
+"lang": "",
 "url": "https://helios.pl/rzeszow/kino-helios-galeria/repertuar"
 }
 ]
