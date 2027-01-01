@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T23:42:23+00:00",
+"updated": "2027-01-01T06:57:26+00:00",
 "cinemas": {
 "jaroslaw": {
 "name": "Kino na Biegunach",
@@ -146,7 +146,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62922&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22017&mode=thumb",
 "room": 2,
-"free": 140,
+"free": 139,
 "total": 142
 },
 {
@@ -4275,7 +4275,7 @@
 "min": 120,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46557&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2809&mode=thumb",
-"free": 35,
+"free": 34,
 "total": 44,
 "room": "Niebieska"
 },
