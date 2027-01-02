@@ -1,167 +1,11 @@
 {
-"updated": "2027-01-02T13:48:42+00:00",
+"updated": "2027-01-02T19:33:20+00:00",
 "cinemas": {
 "jaroslaw": {
 "name": "Kino na Biegunach",
 "short": "Biegunach",
 "city": "Jarosław",
 "shows": [
-{
-"id": "62938",
-"date": "2027-01-02",
-"time": "15:00",
-"title": "KRÓL KRÓLÓW",
-"lang": "DUB",
-"min": 103,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62938&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22042&mode=thumb",
-"room": 2,
-"free": 109,
-"total": 142
-},
-{
-"id": "62952",
-"date": "2027-01-02",
-"time": "15:05",
-"title": "JUMANJI: WIELKA UCIECZKA",
-"lang": "DUB",
-"min": 121,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62952&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22038&mode=thumb",
-"room": 5,
-"free": 141,
-"total": 157
-},
-{
-"id": "62943",
-"date": "2027-01-02",
-"time": "15:45",
-"title": "WANDA I JEJ BANDA",
-"lang": "DUB",
-"min": 47,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62943&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22037&mode=thumb",
-"room": 3,
-"free": 128,
-"total": 130
-},
-{
-"id": "62948",
-"date": "2027-01-02",
-"time": "17:00",
-"title": "DIUNA: CZĘŚĆ TRZECIA",
-"lang": "DUB",
-"min": 151,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62948&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22036&mode=thumb",
-"room": 4,
-"free": 125,
-"total": 142
-},
-{
-"id": "62934",
-"date": "2027-01-02",
-"time": "17:10",
-"title": "AVENGERS: DOOMSDAY",
-"lang": "3D, DUB",
-"min": 175,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62934&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22016&mode=thumb",
-"room": 1,
-"free": 150,
-"total": 164
-},
-{
-"id": "62939",
-"date": "2027-01-02",
-"time": "17:20",
-"title": "ANGRY BIRDS 3 FILM",
-"lang": "DUB",
-"min": 98,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62939&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22046&mode=thumb",
-"room": 2,
-"free": 101,
-"total": 142
-},
-{
-"id": "62944",
-"date": "2027-01-02",
-"time": "17:30",
-"title": "KRONIKI LASU. WILDWOOD",
-"lang": "DUB",
-"min": 132,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62944&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22044&mode=thumb",
-"room": 3,
-"free": 128,
-"total": 130
-},
-{
-"id": "62953",
-"date": "2027-01-02",
-"time": "17:40",
-"title": "JUMANJI: WIELKA UCIECZKA",
-"lang": "DUB",
-"min": 121,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62953&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22038&mode=thumb",
-"room": 5,
-"free": 135,
-"total": 157
-},
-{
-"id": "62940",
-"date": "2027-01-02",
-"time": "19:30",
-"title": "AVENGERS: DOOMSDAY",
-"lang": "NAP",
-"min": 175,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62940&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22017&mode=thumb",
-"room": 2,
-"free": 138,
-"total": 142
-},
-{
-"id": "62949",
-"date": "2027-01-02",
-"time": "20:05",
-"title": "DIUNA: CZĘŚĆ TRZECIA",
-"lang": "NAP",
-"min": 151,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62949&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22035&mode=thumb",
-"room": 4,
-"free": 134,
-"total": 142
-},
-{
-"id": "62945",
-"date": "2027-01-02",
-"time": "20:15",
-"title": "ÓPI",
-"lang": "PL",
-"min": 96,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62945&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22045&mode=thumb",
-"room": 3,
-"free": 119,
-"total": 130
-},
-{
-"id": "62954",
-"date": "2027-01-02",
-"time": "20:15",
-"title": "JUMANJI: WIELKA UCIECZKA",
-"lang": "NAP",
-"min": 121,
-"url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62954&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22039&mode=thumb",
-"room": 5,
-"free": 156,
-"total": 157
-},
 {
 "id": "62935",
 "date": "2027-01-02",
@@ -172,7 +16,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62935&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
 "room": 1,
-"free": 157,
+"free": 133,
 "total": 164
 },
 {
@@ -237,7 +81,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62969&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22036&mode=thumb",
 "room": 4,
-"free": 142,
+"free": 137,
 "total": 142
 },
 {
@@ -263,7 +107,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62960&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22046&mode=thumb",
 "room": 2,
-"free": 142,
+"free": 137,
 "total": 142
 },
 {
@@ -328,7 +172,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62975&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22038&mode=thumb",
 "room": 5,
-"free": 148,
+"free": 137,
 "total": 157
 },
 {
@@ -354,7 +198,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62971&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22036&mode=thumb",
 "room": 4,
-"free": 135,
+"free": 137,
 "total": 142
 },
 {
@@ -367,7 +211,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62957&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22016&mode=thumb",
 "room": 1,
-"free": 153,
+"free": 146,
 "total": 164
 },
 {
@@ -380,7 +224,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62962&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22046&mode=thumb",
 "room": 2,
-"free": 140,
+"free": 138,
 "total": 142
 },
 {
@@ -406,7 +250,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62976&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22038&mode=thumb",
 "room": 5,
-"free": 156,
+"free": 152,
 "total": 157
 },
 {
@@ -432,7 +276,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62972&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22035&mode=thumb",
 "room": 4,
-"free": 142,
+"free": 140,
 "total": 142
 },
 {
@@ -456,7 +300,10 @@
 "lang": "NAP",
 "min": 121,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62977&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22039&mode=thumb"
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22039&mode=thumb",
+"room": 5,
+"free": 156,
+"total": 157
 },
 {
 "id": "62958",
@@ -466,7 +313,10 @@
 "lang": "DUB",
 "min": 175,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62958&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb"
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22015&mode=thumb",
+"room": 1,
+"free": 161,
+"total": 164
 },
 {
 "id": "62978",
@@ -476,7 +326,10 @@
 "lang": "3D, DUB",
 "min": 175,
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62978&typetran=0",
-"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22016&mode=thumb"
+"poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22016&mode=thumb",
+"room": 1,
+"free": 163,
+"total": 164
 },
 {
 "id": "62982",
@@ -657,7 +510,7 @@
 "url": "http://jaroslaw.kinonabiegunach.pl/MSI/OrderTickets.aspx?event_id=62980&typetran=0",
 "poster": "http://jaroslaw.kinonabiegunach.pl/MSI/ImageData.ashx?id=22016&mode=thumb",
 "room": 1,
-"free": 163,
+"free": 161,
 "total": 164
 },
 {
@@ -3573,123 +3426,6 @@
 "city": "Rzeszów",
 "shows": [
 {
-"id": "46551",
-"date": "2027-01-02",
-"time": "15:00",
-"title": "Król królów (2D, Dub)",
-"lang": "DUB",
-"min": 100,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46551&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2856&mode=thumb",
-"free": 29,
-"total": 44,
-"room": "Czerwona"
-},
-{
-"id": "46548",
-"date": "2027-01-02",
-"time": "16:00",
-"title": "Angry Birds 3 Film (2D, Dub)",
-"lang": "DUB",
-"min": 97,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46548&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2860&mode=thumb",
-"free": 512,
-"total": 518,
-"room": "Widowiskowa"
-},
-{
-"id": "46557",
-"date": "2027-01-02",
-"time": "16:00",
-"title": "Przez ścianę",
-"lang": "PL",
-"min": 120,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46557&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2809&mode=thumb",
-"free": 17,
-"total": 44,
-"room": "Niebieska"
-},
-{
-"id": "46554",
-"date": "2027-01-02",
-"time": "17:00",
-"title": "Kroniki lasu. Wildwood (2D, Dub)",
-"lang": "DUB",
-"min": 132,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46554&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2855&mode=thumb",
-"free": 41,
-"total": 44,
-"room": "Czerwona"
-},
-{
-"id": "46549",
-"date": "2027-01-02",
-"time": "18:00",
-"title": "Debiut",
-"lang": "NAP",
-"min": 105,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46549&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2853&mode=thumb",
-"free": 509,
-"total": 518,
-"room": "Widowiskowa"
-},
-{
-"id": "46558",
-"date": "2027-01-02",
-"time": "18:30",
-"title": "Camino dla opornych",
-"lang": "LEK",
-"min": 113,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46558&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2682&mode=thumb",
-"free": 1,
-"total": 44,
-"room": "Niebieska"
-},
-{
-"id": "46553",
-"date": "2027-01-02",
-"time": "19:30",
-"title": "Natura miłości",
-"lang": "NAP",
-"min": 135,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46553&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2858&mode=thumb",
-"free": 32,
-"total": 44,
-"room": "Czerwona"
-},
-{
-"id": "46546",
-"date": "2027-01-02",
-"time": "20:15",
-"title": "Przez ścianę",
-"lang": "PL",
-"min": 120,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46546&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2809&mode=thumb",
-"free": 513,
-"total": 518,
-"room": "Widowiskowa"
-},
-{
-"id": "46559",
-"date": "2027-01-02",
-"time": "20:30",
-"title": "Òpi",
-"lang": "PL",
-"min": 95,
-"url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46559&typetran=0",
-"poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2859&mode=thumb",
-"free": 44,
-"total": 44,
-"room": "Niebieska"
-},
-{
 "id": "46560",
 "date": "2027-01-03",
 "time": "10:30",
@@ -3711,7 +3447,7 @@
 "min": 120,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46561&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2809&mode=thumb",
-"free": 514,
+"free": 512,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -3724,7 +3460,7 @@
 "min": 105,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46562&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2853&mode=thumb",
-"free": 44,
+"free": 43,
 "total": 44,
 "room": "Niebieska"
 },
@@ -3776,7 +3512,7 @@
 "min": 100,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46566&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2856&mode=thumb",
-"free": 40,
+"free": 34,
 "total": 44,
 "room": "Czerwona"
 },
@@ -3802,7 +3538,7 @@
 "min": 120,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46568&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2809&mode=thumb",
-"free": 24,
+"free": 22,
 "total": 44,
 "room": "Niebieska"
 },
@@ -3841,7 +3577,7 @@
 "min": 113,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46571&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2682&mode=thumb",
-"free": 11,
+"free": 2,
 "total": 44,
 "room": "Niebieska"
 },
@@ -3971,7 +3707,7 @@
 "min": 100,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46581&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2856&mode=thumb",
-"free": 44,
+"free": 42,
 "total": 44,
 "room": "Czerwona"
 },
@@ -4023,7 +3759,7 @@
 "min": 105,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46579&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2853&mode=thumb",
-"free": 518,
+"free": 514,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -4166,7 +3902,7 @@
 "min": 105,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46595&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2853&mode=thumb",
-"free": 516,
+"free": 515,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -4244,7 +3980,7 @@
 "min": 113,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46601&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2682&mode=thumb",
-"free": 42,
+"free": 40,
 "total": 44,
 "room": "Niebieska"
 },
@@ -4309,7 +4045,7 @@
 "min": 113,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46608&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2682&mode=thumb",
-"free": 518,
+"free": 513,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -4413,7 +4149,7 @@
 "min": 170,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=45256&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2772&mode=thumb",
-"free": 441,
+"free": 438,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -4582,7 +4318,7 @@
 "min": 120,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46629&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2809&mode=thumb",
-"free": 518,
+"free": 517,
 "total": 518,
 "room": "Widowiskowa"
 },
@@ -4595,7 +4331,7 @@
 "min": 113,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46630&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2682&mode=thumb",
-"free": 44,
+"free": 40,
 "total": 44,
 "room": "Niebieska"
 },
@@ -4673,7 +4409,7 @@
 "min": 102,
 "url": "https://bilety.kinozorza.pl/MSI/OrderTickets.aspx?event_id=46533&typetran=0",
 "poster": "https://bilety.kinozorza.pl/MSI/ImageData.ashx?id=2864&mode=thumb",
-"free": 518,
+"free": 517,
 "total": 518,
 "room": "Widowiskowa"
 },
